@@ -1150,6 +1150,74 @@ body.kiosk-join .tv-jform .btn.primary{font-size:22px;padding:16px}
 @media print{body.ec-printing>*:not(#ecPrint){display:none!important}body.ec-printing{background:#fff!important}body.ec-printing #ecPrint{display:block!important}#ecPrint,#ecPrint *{color:#111!important}#ecPrint .ec-env{color:#fff!important}
  .ep-page{page-break-after:always;break-after:page;padding:0 4mm}.ep-page .ec-doc{font-size:14pt}.ep-page .ec-dh h4{font-size:18pt}.ep-page .ec-doc{box-shadow:none;background:#fff;border:1px solid #999}
  .ep-cover h1,.ep-env h1{font:800 32px Georgia,serif;margin-top:30mm}.ep-env{text-align:center}.ep-env h1{margin-top:80mm;border:4px double #000;padding:10mm}}
+/* [LANTAARNMOORDEN] */
+.lt-book{--lp:#f1e6cc;--li:#2a1f16;--lm:#6b5a45;--lr:#8a1c1c;--lr2:#c9b48c;color:var(--li);font-family:Georgia,'Times New Roman',serif;max-width:720px;margin:0 auto}
+.lt-cover{background:#1d1610;border-radius:6px 6px 0 0;padding:14px 14px 18px;text-align:center;box-shadow:inset 0 0 0 3px #3a2d20,inset 0 0 0 5px #b8975a}
+.lt-cover .lt-svg{border:2px solid #b8975a}
+.lt-cover h2{font:700 30px/1.1 Georgia,serif;color:#e9d29a;letter-spacing:1px;margin:12px 0 2px;font-variant:small-caps}
+.lt-sub{color:#cdb98e;margin:0;font-style:italic;letter-spacing:2px;font-size:14px}
+.lt-svg{display:block;width:100%;height:auto;border-radius:2px}
+.lt-paper{background:var(--lp);background-image:radial-gradient(ellipse at 20% 10%,rgba(255,255,255,.35),transparent 60%),radial-gradient(ellipse at 90% 100%,rgba(120,80,30,.12),transparent 55%);padding:18px 18px 26px;border-radius:0 0 6px 6px;box-shadow:0 2px 0 #d8c69e,0 8px 22px rgba(0,0,0,.18);font-size:17px;line-height:1.6}
+.lt-paper p{margin:0 0 .8em}.lt-paper ul,.lt-paper ol{margin:0 0 .9em;padding-left:1.3em}.lt-paper li{margin:.25em 0}
+.lt-drop::first-letter{float:left;font-size:3.3em;line-height:.85;padding:4px 6px 0 0;color:var(--lr);font-weight:700}
+.lt-warn{font-size:14px;color:var(--lr);font-style:italic;border-top:1px solid var(--lr2);border-bottom:1px solid var(--lr2);padding:6px 0;text-align:center}
+.lt-tabs{display:flex;grid-gap:8px;gap:8px;align-items:center;flex-wrap:wrap;margin:10px 0}.lt-tabs span{margin-left:auto;font-size:14px;color:var(--lm);font-style:italic}
+.lt-book .btn{background:#fbf5e6;color:var(--li);border:1.5px solid var(--li);font-family:Georgia,serif}.lt-book .btn.primary{background:var(--lr);color:#fbf1dc;border-color:var(--lr)}
+.lt-toc{list-style:none;padding:0!important;margin:14px 0 0!important;border-top:2px double var(--li)}
+.lt-toc li{margin:0!important;border-bottom:1px dotted var(--lm)}
+.lt-tc{display:flex;align-items:center;grid-gap:12px;gap:12px;width:100%;background:none;border:0;padding:10px 4px;text-align:left;font:inherit;color:var(--li);cursor:pointer}
+.lt-tc:disabled,.lt-lock{opacity:.5;cursor:default}
+.lt-n{font:700 22px Georgia,serif;color:var(--lr);width:28px;text-align:center}
+.lt-tt{flex:1;display:flex;flex-direction:column}.lt-tt b{font-size:17px}.lt-tt small{color:var(--lm);font-style:italic;font-size:13px}
+.lt-st{font-size:14px;color:var(--lr);white-space:nowrap}
+.lt-bar{display:flex;grid-gap:8px;gap:8px;align-items:center;background:#1d1610;color:#e9d29a;padding:8px 10px;border-radius:6px 6px 0 0;font-size:14px}.lt-bar span{flex:1;font-style:italic}
+.lt-kicker{text-align:center;letter-spacing:4px;text-transform:uppercase;font-size:13px;color:var(--lr);margin:4px 0 0!important}
+.lt-title{text-align:center;font:700 28px/1.15 Georgia,serif;margin:2px 0 12px;font-variant:small-caps}
+.lt-title:after{content:'❦';display:block;font-size:20px;color:var(--lr);margin-top:4px}
+.lt-intro{font-style:italic;color:#3d3022;border-left:3px solid var(--lr2);padding-left:12px;margin-bottom:14px}
+.lt-part{margin-top:22px;padding-top:12px;border-top:2px double var(--li)}
+.lt-ph{text-align:center;margin-bottom:10px}.lt-ph span{font-size:12px;letter-spacing:3px;text-transform:uppercase;color:var(--lm)}.lt-ph h3{font:700 22px Georgia,serif;margin:2px 0 0}
+.lt-fig{margin:0 0 12px;border:1.5px solid var(--li);padding:4px;background:#e8d9b8}
+.lt-text>p:first-child::first-letter{float:left;font-size:2.9em;line-height:.85;padding:4px 6px 0 0;color:var(--lr);font-weight:700}
+.lt-v{background:rgba(255,255,255,.35);border-left:3px solid var(--lm);padding:6px 10px}
+.lt-letters{display:grid;grid-gap:12px;gap:12px;margin:12px 0}
+.lt-letter{background:#faf3df;border:1px solid #c9b48c;box-shadow:2px 3px 0 rgba(60,40,20,.15);padding:12px 14px;font-family:Caveat,'Bradley Hand','Segoe Script',cursive;font-size:22px;line-height:1.35;transform:rotate(-.4deg)}
+.lt-letter:nth-child(2n){transform:rotate(.5deg)}
+.lt-ll{display:block;font-family:Georgia,serif;font-size:13px;letter-spacing:2px;text-transform:uppercase;color:var(--lr);margin-bottom:4px}
+.lt-sig{text-align:right;font-style:italic;margin:0!important}
+.lt-cipher{margin:12px 0}.lt-code{font-family:'Courier New',monospace;font-weight:700;font-size:20px;letter-spacing:3px;text-align:center;color:var(--lr);word-spacing:6px}
+.lt-strook{background:#e8d9b8;border:1.5px solid var(--li);padding:8px;margin:0 0 12px;overflow-x:auto}
+.lt-sk{display:flex;align-items:center;grid-gap:10px;gap:10px;justify-content:center;margin-bottom:6px;font-size:15px}
+.lt-row{display:grid;grid-template-columns:52px repeat(26,minmax(14px,1fr));font:700 13px 'Courier New',monospace;text-align:center;min-width:420px}
+.lt-row i{font:italic 11px Georgia,serif;text-align:left;align-self:center}.lt-row span{border:1px solid #b8a27a;padding:2px 0;background:#faf3df}.lt-pl span{color:var(--lr);background:#f3e3c0}
+.lt-q{margin-top:14px;background:#fbf5e6;border:2px solid var(--li);padding:12px 14px;border-radius:2px;position:relative}
+.lt-q.lt-ok{border-color:#3d6a3a;background:#eef1dc}
+.lt-qq{font-weight:700;font-size:18px;margin-bottom:10px!important}
+.lt-opts{display:grid;grid-gap:8px;gap:8px}
+.lt-opt{font:inherit;font-size:16px;text-align:left;padding:10px 12px;background:#f1e6cc;color:var(--li);border:1.5px solid var(--lm);border-radius:2px;cursor:pointer}
+.lt-opt:hover,.lt-opt:focus-visible{background:#e6d6b0;border-color:var(--li)}
+.lt-msg{color:var(--lr);font-style:italic;margin:10px 0 0!important}
+.lt-hint{background:#f3e3c0;border-left:3px solid var(--lr2);padding:6px 10px;margin:8px 0 0!important;font-size:15px}
+.lt-qbar{display:flex;grid-gap:8px;gap:8px;flex-wrap:wrap;margin-top:10px;align-items:center}
+.lt-shake{animation:ltShake .35s}@keyframes ltShake{25%{transform:translateX(-6px)}75%{transform:translateX(6px)}}
+.lt-stars{text-align:center;font-size:32px;color:#b8862a;margin:6px 0 0!important;letter-spacing:4px}.lt-small{text-align:center;font-size:14px;color:var(--lm);font-style:italic}
+.lt-end .lt-qbar{justify-content:center}
+.lt-dos{background:#faf3df;border:1.5px solid var(--li);padding:10px 14px;margin:10px 0 14px}
+.lt-dos h3{margin:0 0 6px;font-size:19px}.lt-dos h4{margin:10px 0 4px;font-size:15px}
+.lt-dos ul{list-style:none;padding:0!important}.lt-dos li{padding:5px 0;border-bottom:1px dotted #c9b48c;font-size:15px}
+.lt-dos li span{display:inline-block;font-size:11px;letter-spacing:1px;text-transform:uppercase;background:var(--lr);color:#fbf1dc;padding:1px 6px;margin-right:6px;border-radius:2px}
+.lt-dos textarea{width:100%;box-sizing:border-box;font:16px Georgia,serif;background:#fffaf0;color:var(--li);border:1px solid var(--lm);padding:8px;margin-bottom:8px}
+.lt-doc{margin:12px 0;overflow-x:auto}
+.lt-tab{width:100%;border-collapse:collapse;background:#faf3df;font-size:15px;border:1.5px solid var(--li)}
+.lt-tab caption{font-weight:700;font-variant:small-caps;letter-spacing:1px;padding:4px 0 6px;text-align:left}
+.lt-tab th,.lt-tab td{border:1px solid #b8a27a;padding:5px 7px;text-align:left;vertical-align:top}.lt-tab th{background:#e8d9b8}
+.lt-trh td{background:#efe2c2;font-style:italic;font-weight:700}
+.lt-num p{font-family:Georgia,serif;font-size:16px;line-height:2.1}.lt-num span{white-space:nowrap}.lt-num sup{font-size:10px;color:var(--lr);font-weight:700;margin-right:2px}
+.lt-hws{display:grid;grid-gap:10px;gap:10px}
+.lt-hwf{margin:0;background:#faf3df;border:1px solid #c9b48c;padding:8px 12px}.lt-hwf figcaption{font-size:12px;letter-spacing:1px;text-transform:uppercase;color:var(--lr);font-weight:700}
+.lt-hw{font-family:Caveat,'Bradley Hand','Segoe Script',cursive;font-size:25px;margin:4px 0!important;display:inline-block}
+.lt-hw-l{transform:skewX(16deg)}.lt-hw-r{transform:skewX(-16deg)}.lt-hw-u{font-family:Georgia,serif;font-style:italic;font-size:20px;letter-spacing:1px}
+.lt-hwf small{display:block;font-size:13px;color:var(--lm);font-style:italic}
 /* [FAMILIEARCHIEF] */
 .fa-tv{--ink:#f3ead2;--muted:#cdbfa4;--card:#2a1d14;--rule:#6a5038;--page:#1e150e;color:#f3ead2;font-size:20px}
 .fa-tvbar{display:flex;align-items:center;grid-gap:20px;gap:20px;padding:14px 26px 8px}.fa-tvbar b{font:700 32px Georgia,serif;color:#f0c060}.fa-tvbar span{margin-left:auto;font-size:18px;opacity:.75}
@@ -1247,6 +1315,7 @@ body.kiosk-join .tv-jform .btn.primary{font-size:22px;padding:16px}
     <button role="tab" type="button" data-g="tv"><b><svg class="gi" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="5" width="20" height="13" rx="2" fill="currentColor"/><rect x="4" y="7" width="16" height="9" rx="1" fill="var(--card)"/><path d="M8 21h8M12 18v3M8 2l4 3 4-3" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M11 9.5v4l3.4-2z" fill="currentColor"/></svg>Tv-dossier</b><span>Samen op de tv, met QR-codes</span></button>
     <button role="tab" type="button" data-g="echt"><b><svg class="gi" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 6h7l2 2h11v12H2z" fill="currentColor"/><circle cx="13" cy="13.5" r="3.6" fill="none" stroke="var(--card)" stroke-width="1.8"/><path d="M15.6 16.1l2.6 2.6" stroke="var(--card)" stroke-width="2" stroke-linecap="round"/></svg>Echte zaak</b><span>Dossier, internet en een rechercheur</span></button>
     <button role="tab" type="button" data-g="archief"><b><svg class="gi" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="5" r="3" fill="currentColor"/><circle cx="5" cy="17" r="3" fill="currentColor"/><circle cx="19" cy="17" r="3" fill="currentColor"/><path d="M12 8v4M5 14v-2h14v2" stroke="currentColor" stroke-width="2" fill="none"/></svg>Familiearchief</b><span>Vind de voorouder in oude archieven</span></button>
+    <button role="tab" type="button" data-g="lantaarn"><b><svg class="gi" viewBox="0 0 24 24" aria-hidden="true"><path d="M11 22V9h2v13z" fill="currentColor"/><path d="M8 9h8l-1.5-5h-5z" fill="currentColor"/><path d="M8 4h8l-4-3z" fill="currentColor"/><path d="M13 13h4" stroke="currentColor" stroke-width="1.8"/></svg>Lantaarnmoorden</b><span>Moorddossiers in boekvorm · 1891</span></button>
   </div>
   <div class="stats" id="stats"></div>
 
@@ -1320,6 +1389,7 @@ body.kiosk-join .tv-jform .btn.primary{font-size:22px;padding:16px}
   <section class="pane" id="pTv" hidden></section>
   <section class="pane" id="pEcht" hidden></section>
   <section class="pane" id="pArchief" hidden></section>
+  <section class="pane" id="pLantaarn" hidden></section>
   <section class="pane" id="pUitleg" hidden></section>
   <section class="pane" id="pPas" hidden></section>
 
@@ -20786,6 +20856,15 @@ const HELP = [
     extra: () => "Elke dag een nieuwe zaak in drie niveaus."
   },
   {
+    g: "lantaarn",
+    name: "Lantaarnmoorden",
+    insp: "Moorddossiers in boekvorm · eigen verhaal in een Victoriaanse havenstad (1891)",
+    what: "Een puzzelboek in de app. In de mistige havenstad Grauwhaven is de Lantaarnman terug. Met hoofdinspecteur Wolfaert los je tien zaken op. Elke zaak heeft drie delen, en elk deel eindigt met een vraag. Pas als je die goed hebt, lees je verder. Samen vormen de zaken één groot mysterie.",
+    steps: ["Kies in de <b>inhoud</b> de eerste zaak.", "Lees het deel goed: elk detail kan belangrijk zijn.", "Beantwoord de vraag onderaan. Fout? Probeer opnieuw of neem een <b>hint</b>.", "Alles wat je ontdekt, komt in het <b>dossier</b> (📁). Eigen vermoedens schrijf je bij <b>notities</b> (✎).", "Een opgeloste zaak opent de volgende."],
+    tips: ["Lees tijden en het weer heel precies.", "Wat de politie geheimhoudt, weet alleen de dader.", "Geen hints en geen fouten geeft drie sterren."],
+    extra: () => "".concat(LTCASES.length, " van de 10 zaken staan klaar.")
+  },
+  {
     g: "tijdlijn",
     name: "De Tijdlijn",
     insp: "Tijdlijnpuzzel · eigen spel: reken de tijden uit en vind wie de gelegenheid had",
@@ -21897,6 +21976,697 @@ function faSpatial(e) {
 addEventListener("keydown", (e) => {
   if (window.MDKIOSK === "tv" && typeof tvScr !== "undefined" && tvScr === "archief") faSpatial(e);
 });
+const LTKEY = "md-lantaarn";
+let LTS = store.get(LTKEY) || { cur: null, c: {}, notes: "", tab: "verhaal" };
+function ltSave() {
+  store.set(LTKEY, LTS);
+}
+function ltCs(id) {
+  return LTS.c[id] || (LTS.c[id] = { p: 0, w: [0, 0, 0], h: [0, 0, 0], msg: "", done: false });
+}
+const LTCAST = [["Hieronymus Wolfaert", "hoofdinspecteur, leidt de speciale eenheid"], ["Matthijs Kesteloo", "brigadier, kent elke steeg van de Ketelbuurt"], ["dr. Servaas Grevelink", "politiearts"], ["Popko Molegraaf", "lantaarnopsteker van de Ketelkade"], ["Arnoldus Schellinger", "hoofdredacteur van de Grauwhavensche Courant"]];
+const LTINK = "#2a1f16", LTRED = "#8a1c1c";
+function ltLamp(x, y, s, on) {
+  return '<g transform="translate('.concat(x, " ").concat(y, ") scale(").concat(s, ')"><rect x="-3" y="-150" width="6" height="150" fill="').concat(LTINK, '"/><path d="M-12 0h24l-4-10h-16z" fill="').concat(LTINK, '"/><path d="M-9 -150h18l-3 -26h-12z" fill="').concat(on ? "#f3d58a" : "#5a5048", '" stroke="').concat(LTINK, '" stroke-width="2.5"/><path d="M-12 -176h24l-12 -12z" fill="').concat(LTINK, '"/><path d="M-3 -150v-4M3 -150v-4" stroke="').concat(LTINK, '"/><path d="M3 -118h16" stroke="').concat(LTINK, '" stroke-width="3"/>').concat(on ? '<circle cx="0" cy="-163" r="40" fill="#f3d58a" opacity=".22"/>' : "", "</g>");
+}
+function ltHatch(id, c, a) {
+  return '<pattern id="'.concat(id, '" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(').concat(a || 45, ')"><path d="M0 0v5" stroke="').concat(c, '" stroke-width="1.1"/></pattern>');
+}
+const LTIMG = {
+  cover: () => '<svg viewBox="0 0 360 240" class="lt-svg" role="img" aria-label="Een gaslantaarn op de kade in de mist, met een man met een hoge hoed en een lange stok"><defs>'.concat(ltHatch("lth1", "#3b2d20", 45)).concat(ltHatch("lth2", "#3b2d20", -45), '<radialGradient id="ltg1" cx=".5" cy=".35" r=".6"><stop offset="0" stop-color="#f6e7c1"/><stop offset="1" stop-color="#c9b48c"/></radialGradient></defs>\n  <rect width="360" height="240" fill="url(#ltg1)"/><path d="M0 170h360v70H0z" fill="url(#lth1)" opacity=".55"/><path d="M0 168h360" stroke="').concat(LTINK, '" stroke-width="2"/>\n  <g fill="').concat(LTINK, '" opacity=".55"><path d="M20 168v-60h30v-20h20v80zM78 168v-90l25-18 25 18v90zM250 168v-70h22v-24h18v94zM300 168v-50h50v50z"/><rect x="290" y="80" width="4" height="40"/></g>\n  <g fill="#f3d58a" opacity=".8"><rect x="88" y="100" width="6" height="9"/><rect x="108" y="120" width="6" height="9"/><rect x="258" y="110" width="6" height="9"/></g>\n  <path d="M0 140c60-10 120 8 180 0s120-12 180-2v30H0z" fill="#efe2c2" opacity=".55"/>\n  ').concat(ltLamp(176, 168, 1, true), '\n  <g fill="').concat(LTINK, '"><path d="M226 168l6-56h18l6 56h-6l-4-34h-10l-4 34z"/><rect x="229" y="96" width="24" height="22" rx="5"/><rect x="232" y="64" width="18" height="22"/><rect x="226" y="84" width="30" height="4"/><circle cx="241" cy="94" r="8"/><path d="M252 104l40-92" stroke="').concat(LTINK, '" stroke-width="3"/><path d="M290 10l6-6 3 4-6 4" fill="none" stroke="').concat(LTINK, '" stroke-width="2.5"/></g>\n  <path d="M0 196c70-12 150 10 220 2s100-8 140 0v42H0z" fill="#efe2c2" opacity=".5"/><text x="180" y="226" text-anchor="middle" font-family="Georgia,serif" font-size="13" letter-spacing="3" fill="').concat(LTINK, '">GRAUWHAVEN · 1891</text></svg>'),
+  kade: () => '<svg viewBox="0 0 360 220" class="lt-svg" role="img" aria-label="Lantaarn 17 op de Ketelkade, gedoofd, in de mist"><defs>'.concat(ltHatch("lth3", "#3b2d20", 30), '<linearGradient id="ltg2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d8c8a6"/><stop offset="1" stop-color="#efe2c2"/></linearGradient></defs>\n  <rect width="360" height="220" fill="url(#ltg2)"/><path d="M0 150h360v70H0z" fill="url(#lth3)" opacity=".5"/><path d="M0 150h360" stroke="').concat(LTINK, '" stroke-width="2"/>\n  <g stroke="').concat(LTINK, '" stroke-width="1.2" opacity=".6">').concat(Array.from({ length: 12 }, (_, i) => '<path d="M'.concat(i * 32, ' 150l-14 70"/>')).join(""), '</g>\n  <path d="M0 175h360" stroke="').concat(LTINK, '" opacity=".5"/><g fill="').concat(LTINK, '" opacity=".4"><path d="M260 150v-70h80v70zM280 80l20-20 20 20z"/><path d="M30 150v-40h12v-50h4v50h12v40z"/></g>\n  ').concat(ltLamp(150, 150, 0.95, false), '<text x="166" y="78" font-family="Georgia,serif" font-size="12" fill="').concat(LTINK, '">17</text>\n  <path d="M120 158c20-6 50-6 74 0 6 4-4 8-14 8h-50c-10 0-14-4-10-8z" fill="none" stroke="#fff" stroke-width="2" stroke-dasharray="5 3"/>\n  <path d="M0 120c80-8 160 10 240 2s90-6 120-2v20H0z" fill="#efe2c2" opacity=".6"/><path d="M0 190c90-10 180 8 270 0s60-4 90 0v30H0z" fill="#efe2c2" opacity=".55"/></svg>'),
+  getuigen: () => {
+    const bust = (x, hat, lab) => '<g transform="translate('.concat(x, ' 0)"><rect x="-52" y="18" width="104" height="150" rx="4" fill="#efe2c2" stroke="').concat(LTINK, '" stroke-width="2"/><path d="M-36 168c2-34 16-48 36-48s34 14 36 48z" fill="').concat(LTINK, '"/><circle cy="96" r="20" fill="').concat(LTINK, '"/>').concat(hat, '<text y="190" text-anchor="middle" font-family="Georgia,serif" font-size="12" fill="').concat(LTINK, '">').concat(lab, "</text></g>");
+    return '<svg viewBox="0 0 360 200" class="lt-svg" role="img" aria-label="Drie getuigen: een matroos, een vroedmeester en een bakkersjongen"><rect width="360" height="200" fill="#e2d3b2"/>'.concat(bust(64, '<path d="M-22 80h44v-6c-6-8-38-8-44 0z" fill="'.concat(LTINK, '"/><path d="M-26 82h52" stroke="').concat(LTINK, '" stroke-width="3"/>'), "De matroos")).concat(bust(180, '<rect x="-16" y="44" width="32" height="34" fill="'.concat(LTINK, '"/><path d="M-26 78h52" stroke="').concat(LTINK, '" stroke-width="4"/>'), "De vroedmeester")).concat(bust(296, '<path d="M-20 84c0-16 40-16 40 0z M18 84h12" fill="'.concat(LTINK, '" stroke="').concat(LTINK, '" stroke-width="3"/>'), "De bakkersjongen"), "</svg>");
+  },
+  plan: () => {
+    const box = (x, y, w, h, t, sub, hl) => '<g><rect x="'.concat(x, '" y="').concat(y, '" width="').concat(w, '" height="').concat(h, '" fill="').concat(hl || "#f6ecd4", '" stroke="').concat(LTINK, '" stroke-width="2"/><text x="').concat(x + w / 2, '" y="').concat(y + h / 2 + (sub ? -2 : 4), '" text-anchor="middle" font-family="Georgia,serif" font-size="10.5" font-weight="700" fill="').concat(LTINK, '">').concat(t, "</text>").concat(sub ? '<text x="'.concat(x + w / 2, '" y="').concat(y + h / 2 + 13, '" text-anchor="middle" font-family="Georgia,serif" font-size="10" fill="').concat(LTINK, '">').concat(sub, "</text>") : "", "</g>");
+    return '<svg viewBox="0 0 360 270" class="lt-svg" role="img" aria-label="Plattegrond van de visafslag: voordeur linksonder, in het midden op een rij kantoortje, veilingklok en weegschaal, achterin gasmeter en ijskelder met achterdeur naar de kade"><defs>'.concat(ltHatch("lth4", "#8a7a60", 45), '</defs><rect width="360" height="270" fill="#efe2c2"/>\n  <text x="180" y="20" text-anchor="middle" font-family="Georgia,serif" font-size="13" font-weight="700" letter-spacing="2" fill="').concat(LTINK, '">VISAFSLAG · OUDE HAVEN</text>\n  <rect x="20" y="32" width="320" height="200" fill="url(#lth4)" opacity=".25" stroke="').concat(LTINK, '" stroke-width="4"/>\n  ').concat(box(246, 40, 86, 60, "IJSKELDER", "", "#d9e2e6")).concat(box(164, 40, 78, 60, "GASMETER", "", "#f1d9b0"), '\n  <path d="M332 70h8" stroke="#efe2c2" stroke-width="8"/><text x="346" y="58" font-family="Georgia,serif" font-size="9" fill="').concat(LTINK, '" transform="rotate(90 346 58)">achterdeur → kade</text>\n  ').concat(box(36, 124, 90, 56, "KANTOORTJE", "links")).concat(box(135, 124, 90, 56, "VEILINGKLOK", "midden")).concat(box(234, 124, 90, 56, "WEEGSCHAAL", "rechts"), '\n  <path d="M126 152h9M225 152h9" stroke="').concat(LTRED, '" stroke-width="3"/>\n  <path d="M20 200v30" stroke="#efe2c2" stroke-width="7"/><text x="30" y="250" font-family="Georgia,serif" font-size="11" font-weight="700" fill="').concat(LTINK, '">VOORDEUR ↙</text>\n  <text x="180" y="262" text-anchor="middle" font-family="Georgia,serif" font-size="10" font-style="italic" fill="').concat(LTINK, '">Kantoortje en weegschaal liggen direct links en rechts van de veilingklok.</text></svg>');
+  },
+  zegels: () => {
+    const seal = (x, y, mirK, mirG, lab, imp) => '<g transform="translate('.concat(x, " ").concat(y, ')"><circle r="34" fill="').concat(imp ? "#a3201c" : "#c9a24a", '" stroke="').concat(imp ? "#6a120f" : "#7a5a1a", '" stroke-width="4"/><circle r="27" fill="none" stroke="').concat(imp ? "#e9a49a" : "#f3dd9a", '" stroke-width="1.2"/>\n   <g fill="none" stroke="').concat(imp ? "#f6d2c8" : "#3a2a10", '" stroke-width="2.4"><path d="M-8 6h16l-2-18h-12zM-10 -12h20l-10-8z"/><path d="M0 6v8"/></g>\n   <g transform="').concat(mirK ? "scale(-1 1)" : "", '" stroke="').concat(imp ? "#f6d2c8" : "#3a2a10", '" stroke-width="2.6" fill="none"><path d="M-20 18L18 -20"/><circle cx="20" cy="-22" r="4"/><path d="M-20 18l-4 -4M-16 14l-4 -4"/></g>\n   <text y="25" text-anchor="middle" font-family="Georgia,serif" font-size="13" font-weight="700" fill="').concat(imp ? "#f6d2c8" : "#3a2a10", '" transform="').concat(mirG ? "scale(-1 1)" : "", '">G</text></g><text x="').concat(x, '" y="').concat(y + 52, '" text-anchor="middle" font-family="Georgia,serif" font-size="12" font-weight="700" fill="').concat(LTINK, '">').concat(lab, "</text>");
+    return '<svg viewBox="0 0 360 260" class="lt-svg" role="img" aria-label="De lakafdruk en vier stempels A tot en met D"><rect width="360" height="260" fill="#efe2c2"/><text x="180" y="18" text-anchor="middle" font-family="Georgia,serif" font-size="12" font-style="italic" fill="'.concat(LTINK, '">De afdruk in de rode lak:</text>').concat(seal(180, 62, 0, 0, "de afdruk", 1), '<path d="M20 128h320" stroke="').concat(LTINK, '" stroke-dasharray="3 4"/><text x="180" y="146" text-anchor="middle" font-family="Georgia,serif" font-size="12" font-style="italic" fill="').concat(LTINK, '">De vier stempels (zo zie je ze als je er recht op kijkt):</text>').concat(seal(48, 190, 0, 0, "A")).concat(seal(136, 190, 1, 1, "B")).concat(seal(224, 190, 1, 0, "C")).concat(seal(312, 190, 0, 1, "D"), "</svg>");
+  }
+};
+const LTCASES = [
+  {
+    id: "lantaarn17",
+    n: 1,
+    title: "De gedoofde lantaarn",
+    date: "zaterdag 12 december 1891",
+    img: "kade",
+    intro: "<p>Grauwhaven, december 1891. Drie jaar geleden hield de <b>Lantaarnman</b> de Ketelbuurt in zijn greep. Vijf doden in één winter, en nooit een dader. Toen werd het stil.</p><p>Vannacht is het weer raak.</p><p>Hoofdinspecteur <b>Hieronymus Wolfaert</b> stelt een kleine, speciale eenheid samen: brigadier <b>Matthijs Kesteloo</b>, politiearts <b>dr. Servaas Grevelink</b>, en jou.</p>",
+    parts: [
+      {
+        t: "Onder lantaarn 17",
+        img: "kade",
+        text: "<p>Zaterdag 12 december, 05:40. De mist hangt zo laag over de Ketelkade dat agent Nicolaas Baanders zijn eigen laarzen bijna niet ziet. Bij lantaarn nummer <b>17</b> struikelt hij bijna over haar.</p>\n<p>Het is <b>Johanna Weststrate</b>, 34 jaar, naaister uit de Touwslagerssteeg. Ze ligt op haar rug aan de voet van de lantaarn, haar handen nog in haar mof. Wat er met haar gedaan is, zal ik je besparen. Dr. Grevelink noemt het ‘het werk van iemand die weet waar hij moet snijden’.</p>\n<p>De lantaarn brandt niet. Het glas is heel. Bovenin is het gaskraantje <b>dichtgedraaid</b>, en dat kan alleen met een lantaarnsleutel: een koperen haak aan een lange stok. Wolfaert kijkt ernaar en zegt zacht: ‘Dit houden we voor ons. Geen woord tegen de kranten.’</p>\n<p>Kesteloo heeft voor zonsopgang al rondgevraagd:</p>\n<ul><li>Nachtwaker Gerbrand Smitskamp: ‘Het regende van half twaalf tot precies twee uur; ik hoorde de klok slaan toen het ophield. Om drie uur liep ik langs nummer 17. Hij brandde. Er was niemand.’</li>\n<li>De havenmeester schrijft elk uur de temperatuur op. Om <b>04:00</b> zakte het kwik onder nul. Vanaf toen vroor het.</li></ul>\n<p>Dan dr. Grevelink, op zijn knieën op de natte stenen: ‘De straat onder haar is nat. Haar mantel is aan de bovenkant <b>droog</b>, maar er ligt een laagje <b>rijp</b> op. Onder haar lichaam: geen rijp, alleen nat.’</p>\n<p>Wolfaert draait zich naar je om. ‘Nou, rechercheur? Wanneer is ze gestorven?’</p>",
+        q: {
+          q: "Tussen welke tijden werd Johanna vermoord?",
+          o: ["Tussen 23:30 en 02:00", "Tussen 02:00 en 03:00", "Tussen 03:00 en 04:00", "Tussen 04:00 en 05:40"],
+          a: 2,
+          h: ["Haar mantel is droog. Wat zegt dat over de regen?", "Rijp óp de mantel, maar niet eronder. Lag ze er al toen het begon te vriezen?"],
+          x: "Haar mantel is droog, dus ze viel na 02:00, toen de regen ophield. Om drie uur was er nog niemand bij de lantaarn. Er ligt rijp óp haar, maar niet onder haar: ze lag er dus al voordat het om 04:00 begon te vriezen. Johanna stierf tussen drie en vier uur."
+        },
+        facts: ["Johanna Weststrate stierf tussen 03:00 en 04:00 bij lantaarn 17 op de Ketelkade.", "Het licht is niet kapotgemaakt maar dichtgedraaid, met een lantaarnsleutel. (Geheim: de kranten weten dit niet.)"]
+      },
+      {
+        t: "Drie getuigen",
+        img: "getuigen",
+        text: '<p>Wolfaert laat de buurt uitkammen. Wie was er tussen drie en vier uur op de kade? Tegen de middag zitten er drie mensen op het bureau aan de Lijnbaan.</p>\n<p class="lt-v"><b>Dammes Krabbendam</b>, matroos op de Morgenster:<br>‘Ik liep om half vier van café De Blauwe Schuit terug naar mijn schip, langs de hele kade. Ik zag niks, ik hoorde niks. Ik was doornat, ik had haast. Kijk maar, mijn jas is nog steeds niet droog.’</p>\n<p class="lt-v"><b>Barthout Velthuysen</b>, vroedmeester:<br>‘Ik kwam van een bevalling in de Ankerstraat. Om tien over half vier stak ik de brug over. Lantaarn 17 brandde nog, dat weet ik zeker: ik zag zijn licht in de mist. Bij de lantaarn stond niemand.’</p>\n<p class="lt-v"><b>Koos Pijnacker</b>, bakkersjongen, veertien jaar:<br>‘Ik moet om kwart voor vier de oven aansteken. Toen ik over de kade rende, zag ik bij de lantaarn een lange man met een stok, zo’n stok als die van de lantaarnopsteker. Toen ging het licht uit. Ik ben zo hard als ik kon weggerend.’</p>\n<p>Kesteloo krabt zich achter het oor. ‘De vroedmeester zegt dat het licht brandde, de jongen zegt dat het uitging. Maar dat kan allebei: tien over half vier en kwart voor vier. Iemand anders vertelt ons niet de waarheid. Wie?’</p>',
+        q: {
+          q: "Welke getuige liegt?",
+          o: ["Dammes Krabbendam, de matroos", "Barthout Velthuysen, de vroedmeester", "Koos Pijnacker, de bakkersjongen", "Niemand van de drie"],
+          a: 0,
+          h: ["Leg elke verklaring naast wat je in deel 1 hebt gelezen.", "Hoe laat hield het op met regenen?"],
+          x: "Dammes zegt dat hij om half vier doornat werd. Maar het regende alleen tot twee uur. Na een uur verhoor bekent hij: om half vier stond hij in een pakhuis, waar hij een kist jenever stal. Niet netjes, maar hij is niet de moordenaar. De vroedmeester en Koos spreken elkaar niet tegen: om 03:40 brandde de lantaarn nog, om 03:45 ging hij uit. De moordenaar had een stok met een lantaarnsleutel."
+        },
+        facts: ["Om 03:45 draaide een lange man met een stok lantaarn 17 uit (bakkersjongen Koos Pijnacker).", "Matroos Dammes Krabbendam loog: hij stal jenever. Hij is geen verdachte meer."]
+      },
+      {
+        t: "Post voor de Courant",
+        letters: [["A", "Heren van de krant. Het was ik. Ik sloeg het glas van de lantaarn kapot, zodat niemand mij zag. Zij lag daar in de regen en niemand hoorde haar. Er komen er meer."], ["B", "Heren. Uw krant liegt. Ik heb geen glas gebroken; ik ben geen dief in de nacht. Ik draai het licht uit, netjes, zoals het hoort, en de nacht doet de rest. Zij had het koud, daarna niet meer. Tel de lantaarns, hoofdinspecteur."], ["C", "Aan de krant. Ik ben teruggekomen na drie jaar. Ik zag haar om twee uur bij de brug en ben haar gevolgd. Om half drie was het gebeurd. Lach maar, politie."]],
+        text: "<p>Maandag 14 december. Arnoldus Schellinger, hoofdredacteur van de <i>Grauwhavensche Courant</i>, legt drie brieven op het bureau van Wolfaert. Alle drie kwamen ze zondag met de post. Alle drie zijn ondertekend met ‘De Lantaarnman’.</p>\n<p>De Courant schreef zaterdagavond: <i>‘Bij de lantaarn op de Ketelkade lag een vrouw in de stromende regen. Het glas van de lantaarn was stukgeslagen.’</i></p>\n<p>Wolfaert schuift de brieven naar je toe. ‘Na een moord schrijven de gekken altijd. Maar één van deze is echt, dat voel ik. Welke?’</p>",
+        q: {
+          q: "Welke brief is echt geschreven door de moordenaar?",
+          o: ["Brief A", "Brief B", "Brief C", "Geen van de drie"],
+          a: 1,
+          h: ["Welk detail heeft de politie geheimgehouden?", "Wat weet je over het glas en over het tijdstip?"],
+          x: "Brief A herhaalt wat in de krant stond: regen en kapot glas. Dat klopt allebei niet. Brief C noemt half drie, maar toen brandde lantaarn 17 nog en was er niemand. Brief B weet iets wat alleen de politie wist: het glas is heel en het licht is netjes uitgedraaid. Dat kan alleen de moordenaar weten. En hij geeft een opdracht: ‘Tel de lantaarns.’"
+        },
+        facts: ["De echte brief (B): het licht is ‘netjes uitgedraaid’. Hij schrijft: ‘Tel de lantaarns, hoofdinspecteur.’"]
+      }
+    ],
+    end: "<p>Wolfaert stopt brief B in zijn binnenzak. ‘Drie jaar stil, en nu schrijft hij ons. Hij wil dat we meespelen.’</p><p>Hij kijkt naar het raam, waar de mist tegen het glas drukt. ‘Goed. Dan spelen we mee.’</p>"
+  },
+  {
+    id: "zegel",
+    n: 2,
+    title: "Het rode zegel",
+    date: "woensdag 16 december 1891",
+    img: "zegels",
+    intro: "<p>Vier dagen na de moord op Johanna Weststrate ligt er ’s ochtends een envelop op het bureau van Wolfaert. Geen postzegel, geen afzender. Op de achterkant zit een klodder rode lak.</p>",
+    parts: [
+      {
+        t: "Een spelletje",
+        tool: "strook",
+        cipher: "UFEUVIURX RCJ UV RWJCRX JCLZK",
+        text: "<p>Iemand heeft de envelop ’s nachts onder de deur door geschoven. Er zit één vel in, in hetzelfde handschrift als brief B.</p>",
+        after: "<p>Kesteloo zucht. ‘Geheimschrift. Mijn zus lost zulke dingen op in de zondagskrant. Je schuift elke letter een paar plaatsen op in het alfabet. Maar hoeveel?’</p>",
+        q: {
+          q: "Wanneer en waar slaat hij weer toe?",
+          o: ["Donderdag, bij de gasfabriek", "Zaterdag, als de markt sluit", "Donderdag, als de visafslag sluit", "Vrijdag, bij de sluis"],
+          a: 2,
+          h: ["Johanna lag bij lantaarn nummer 17.", "Schuif elke letter 17 plaatsen terug: U wordt D."],
+          x: "Johanna lag bij lantaarn 17. Schuif elke letter 17 plaatsen terug in het alfabet: UFEUVIURX RCJ UV RWJCRX JCLZK wordt DONDERDAG ALS DE AFSLAG SLUIT. De visafslag aan de Oude Haven sluit om tien uur ’s avonds."
+        },
+        facts: ["Geheime boodschap (sleutel 17): DONDERDAG ALS DE AFSLAG SLUIT."]
+      },
+      {
+        t: "Tien uur in de visafslag",
+        img: "plan",
+        text: "<p>Donderdag 17 december, 21:50. Wolfaert zet twaalf agenten rond de visafslag. Jij staat met Kesteloo bij de voordeur. Binnen wordt de laatste vis geveild.</p>\n<p>Om tien uur slaat de klok. Op dat moment gaan alle gaslampen in de hal tegelijk uit. Iemand gilt. Een halve minuut is het pikdonker. Dan strijkt Kesteloo een lucifer af.</p>\n<p>In de ijskelder achterin vinden jullie <b>Lijsbeth Hakkert</b>, visvrouw, 41 jaar. De achterdeur van de ijskelder, die uitkomt op de kade, staat open. In de sneeuw buiten: een spoor van voetstappen dat bij het water ophoudt.</p>\n<p>De lampen gaan uit als iemand het gas dichtdraait: binnen bij de <b>gasmeter</b>, in de hoek naast de ijskelder, of buiten bij de hoofdkraan in de steeg. Toen het donker werd, waren er nog vier mensen in de hal. Kesteloo hoort ze een voor een:</p>\n<ol><li>Bloemenverkoopster <b>Klazina Doornewaard</b>: ‘Ik stond in de tocht van de open voordeur. Ik had het ijskoud.’ De agent bij de deur bevestigt dat.</li>\n<li>Wie bij de veilingklok staat, roept de prijzen om. Slager <b>Alewijn Schimmel</b> is zo hees dat hij nauwelijks kan praten. <b>Gozewijn Vermaat</b>, klerk van de afslag, mag geen prijzen omroepen.</li>\n<li>Gozewijn stond niet bij de weegschaal.</li>\n<li>Visboer <b>Isaak Raaijmakers</b>: ‘Toen het licht uitging, hoorde ik iemand vlak links van me ademen, en iemand vlak rechts van me.’</li></ol>\n<p>‘Kijk naar de plattegrond,’ zegt Kesteloo. ‘Wie van hen stond bij de gasmeter?’</p>",
+        q: {
+          q: "Wie stond bij de gasmeter toen het licht uitging?",
+          o: ["Klazina Doornewaard", "Alewijn Schimmel", "Gozewijn Vermaat", "Isaak Raaijmakers", "Niemand van hen"],
+          a: 4,
+          h: ["Wie riep de prijzen om? Dan weet je wie bij de veilingklok stond.", "Isaak had links én rechts iemand naast zich. Welke plekken liggen direct naast de veilingklok?"],
+          x: "Klazina stond bij de deur. Alewijn en Gozewijn konden de prijzen niet omroepen, dus Isaak stond bij de veilingklok. Links en rechts van hem stond iemand: in het kantoortje en bij de weegschaal. Gozewijn stond niet bij de weegschaal, dus hij zat in het kantoortje en Alewijn stond bij de weegschaal. Bij de gasmeter stond dus niemand. In de steeg achter de afslag, onder lantaarn 14, vindt Kesteloo de hoofdkraan van de gasleiding: dichtgedraaid. Met een lantaarnsleutel."
+        },
+        facts: ["Lijsbeth Hakkert werd donderdag om 22:00 vermoord in de ijskelder van de visafslag.", "Niemand binnen stond bij de gasmeter. Het gas werd buiten in de steeg bij lantaarn 14 afgesloten, met een lantaarnsleutel."]
+      },
+      {
+        t: "De afdruk in de lak",
+        img: "zegels",
+        text: "<p>Vrijdagochtend. Je legt de envelop onder het vergrootglas. De afdruk in de lak is scherp: een lantaarn met een sleutel er schuin doorheen, van linksonder naar rechtsboven. Onder de lantaarn staat een <b>G</b>.</p>\n<p>Kesteloo heeft de hele dag door de stad gelopen en vier zegelstempels gevonden met een lantaarn erop:</p>\n<ul><li><b>A</b> · de stempel van de drukkerij van de <i>Grauwhavensche Courant</i>;</li><li><b>B</b> · de stempel van de <b>Gasfabriek Grauwhaven</b>, aan de Lijnbaanskade;</li><li><b>C</b> · de stempel van het Gemeentelijk Lantaarnhuis;</li><li><b>D</b> · een stempel die graveur Uilke Hylkema als voorbeeld in zijn etalage heeft.</li></ul>\n<p>‘Ze lijken allemaal op elkaar,’ zegt Kesteloo. ‘Maar met maar één ervan kan deze afdruk gemaakt zijn.’</p>",
+        q: {
+          q: "Met welke stempel is de brief verzegeld?",
+          o: ["Stempel A, de Courant", "Stempel B, de Gasfabriek", "Stempel C, het Lantaarnhuis", "Stempel D, de graveur"],
+          a: 1,
+          h: ["Een stempel drukt je af in spiegelbeeld.", "Op de goede stempel staat álles gespiegeld: de sleutel én de letter."],
+          x: "Een stempel is altijd het spiegelbeeld van de afdruk. Stempel A zou precies het omgekeerde geven van wat je ziet. Bij C is de sleutel gespiegeld maar de G niet, bij D alleen de G. Alleen stempel B is helemaal gespiegeld: de stempel van de Gasfabriek. Hij hangt aan een spijker in de hal van het kantoor aan de Lijnbaanskade. Ruim dertig mensen kunnen erbij, ook alle lantaarnopstekers."
+        },
+        facts: ["Het rode zegel is gezet met de stempel van de Gasfabriek. Ruim dertig mensen kunnen erbij, ook de lantaarnopstekers."]
+      }
+    ],
+    end: "<p>Wolfaert slaat met zijn vlakke hand op het bureau. ‘Een lantaarnsleutel. De hoofdkraan in de steeg. En nu de stempel van de Gasfabriek.’</p><p>Hij pakt zijn jas van de kapstok. ‘Hij werkt bij het gas, rechercheur. Of hij wil dat wij dat denken.’</p>"
+  },
+  {
+    id: "sleutels",
+    n: 3,
+    title: "Dertig sleutels",
+    date: "vrijdag 18 december 1891",
+    intro: "<p>De Gasfabriek Grauwhaven ligt als een zwart fort aan de Lijnbaanskade. Dertig lantaarnopstekers halen hier elke middag hun sleutel op en brengen hem ’s ochtends weer terug.</p>",
+    parts: [
+      {
+        t: "Het sleutelboek",
+        text: "<p>Opzichter <b>Didericus Craeyvanger</b> ontvangt jullie in zijn kantoor. Een lange, magere man in een zwarte jas, met inkt aan zijn vingers. ‘Alles wat u zoekt, staat in het sleutelboek,’ zegt hij, en hij schuift het grote boek over het bureau. ‘Elke sleutel die de deur uitgaat, wordt opgeschreven. Daar sta ik op.’</p>\n<p>De sleutels hangen ’s nachts aan genummerde haken in de lampenkamer. Alleen sleutel 1 niet: die draagt de opzichter zelf, aan zijn horlogeketting. De meeste opstekers halen hun sleutel om vier uur, brengen hem om zes uur terug en halen hem ’s ochtends om zes uur opnieuw om de lantaarns te doven. Kesteloo schrijft alleen de regels over die afwijken. Alle tijden zijn van de fabrieksklok, die precies gelijk loopt.</p>",
+        doc: '<table class="lt-tab"><caption>Sleutelboek lantaarndienst · afwijkende regels</caption><tr><th>Sleutel</th><th>Naam</th><th>Uit</th><th>In</th><th>Paraaf</th></tr><tr class="lt-trh"><td colspan="5">Nacht van vrijdag 11 op zaterdag 12 december</td></tr><tr><td>2</td><td>T. Stokvis</td><td>02:15</td><td>03:20</td><td>T.S.</td></tr><tr><td>4</td><td>P. Molegraaf</td><td>03:30</td><td>07:40</td><td>+++</td></tr><tr><td>7</td><td>E. Brandaris</td><td>05:10</td><td>07:35</td><td>E.B.</td></tr><tr><td>9</td><td>reserve · P. Molegraaf</td><td>06:00</td><td>07:45</td><td>+++</td></tr><tr class="lt-trh"><td colspan="5">Donderdag 17 december</td></tr><tr><td>2</td><td>T. Stokvis</td><td>16:05</td><td>23:50</td><td>T.S.</td></tr><tr><td>4</td><td>P. Molegraaf</td><td>21:40</td><td>22:30</td><td>+++</td></tr><tr><td>7</td><td>E. Brandaris</td><td>19:00</td><td>21:50</td><td>E.B.</td></tr></table>',
+        q: {
+          q: "Wie had op allebei de moordmomenten een lantaarnsleutel bij zich: zaterdag 12 december om 03:45 én donderdag 17 december om 22:00?",
+          o: ["Tiberius Stokvis", "Elias Brandaris", "Popko Molegraaf", "Niemand"],
+          a: 2,
+          h: ["Zoek eerst wie op 12 december om 03:45 een sleutel had. Stokvis bracht de zijne al om 03:20 terug.", "Op 17 december bracht Brandaris zijn sleutel om 21:50 terug, tien minuten vóór de moord."],
+          x: "Om 03:45 op 12 december had alleen sleutel 4 van Popko Molegraaf de deur uit (03:30–07:40). Stokvis had de zijne al om 03:20 terug en Brandaris haalde hem pas om 05:10. Op 17 december om 22:00 was sleutel 4 weer weg (21:40–22:30), net als die van Stokvis. Alleen Popko had op beide momenten een sleutel. Wolfaert laat hem nog dezelfde middag ophalen."
+        },
+        facts: ["Volgens het sleutelboek was alleen sleutel 4 van lantaarnopsteker Popko Molegraaf op beide moordmomenten uit.", "Opzichter Didericus Craeyvanger houdt het sleutelboek bij. Sleutel 1 draagt hij zelf."]
+      },
+      {
+        t: "De kleine man",
+        text: "<p>Popko Molegraaf staat met zijn pet in zijn handen in de verhoorkamer. Hij komt nauwelijks tot Kesteloo’s schouder: een meter achtenvijftig, met schoenen aan.</p>\n<p>‘Ik heb niks gedaan, meneer. Ik ben altijd om zes uur begonnen, echt waar.’</p>\n<p>Je pakt de verklaring van bakkersjongen Koos er nog eens bij: <i>‘Hij was lang. Zijn hoge hoed kwam boven de ladderarm van de lantaarn uit.’</i> De ladderarm van lantaarn 17 zit op <b>1,95 meter</b>. Popko’s hoge hoed is <b>18 centimeter</b> hoog.</p>\n<p>Wolfaert schuift Popko pen en papier toe. ‘Schrijf eens op: <i>Tel de lantaarns, hoofdinspecteur.</i>’ Popko kijkt naar het papier en wordt rood. Dan zet hij drie kruisjes, net als in het sleutelboek.</p>\n<p>‘Nou?’ zegt Wolfaert tegen jou.</p>",
+        q: {
+          q: "Kan Popko de Lantaarnman zijn?",
+          o: ["Ja: hij had op beide momenten een sleutel", "Nee: hij is te klein", "Nee: hij kan niet schrijven", "Nee: hij is te klein én hij kan niet schrijven"],
+          a: 3,
+          h: ["Reken uit hoe hoog Popko komt met zijn hoed op.", "Waarom zet iemand drie kruisjes in plaats van zijn naam?"],
+          x: "Met hoed komt Popko tot 1,58 + 0,18 = 1,76 meter, lager dan de ladderarm op 1,95 meter. Koos zag de hoed er juist bovenuit komen. En Popko kan niet schrijven: hij tekent met kruisjes, terwijl de brieven van de Lantaarnman in een net handschrift staan. Popko is het niet. Maar iemand heeft wél zijn sleutel gebruikt, en drie kruisjes gezet."
+        },
+        facts: ["Popko Molegraaf is onschuldig: te klein (1,76 m met hoed) en hij kan niet schrijven. Iemand anders nam sleutel 4 en zette zijn kruisjes."]
+      },
+      {
+        t: "De lampenkamer",
+        text: "<p>‘Die nachten hing mijn sleutel er niet,’ zegt Popko zacht. ‘Ik heb toen de reservesleutel gepakt en niks gezegd. Ik was bang voor een boete.’ Dat klopt met de regel van sleutel 9 in het sleutelboek.</p>\n<p>Iemand anders schreef dus ‘P. Molegraaf’ met drie kruisjes, en nam sleutel 4 mee. Alleen drie mensen hebben een sleutel van de lampenkamer: opzichter Craeyvanger, voorman <b>Elias Brandaris</b> en magazijnmeester <b>Hendrikus Nolke</b>. Craeyvanger woont in het dienstwoninkje op het terrein zelf. De andere twee moeten langs de poort.</p>\n<p>Portier Bonifacius Kloek schrijft op wie ’s nachts binnenkomt en weggaat. ‘Mijn klok loopt een kwartier vóór,’ zegt hij met een grijns. ‘Al jaren. Dan ben ik nooit te laat.’</p>",
+        doc: '<table class="lt-tab"><caption>Poortboek · tijden van de portiersklok</caption><tr><th>Datum</th><th>Naam</th><th>Binnen</th><th>Buiten</th></tr><tr><td>12 dec</td><td>H. Nolke</td><td>03:10</td><td>03:25</td></tr><tr><td>12 dec</td><td>E. Brandaris</td><td>03:40</td><td>03:55</td></tr><tr><td>17 dec</td><td>E. Brandaris</td><td>21:50</td><td>22:05</td></tr><tr><td>17 dec</td><td>H. Nolke</td><td>22:20</td><td>22:40</td></tr></table>',
+        q: {
+          q: "Wie van de twee mannen uit het poortboek kan sleutel 4 allebei de keren hebben meegenomen?",
+          o: ["Alleen Hendrikus Nolke", "Alleen Elias Brandaris", "Allebei", "Geen van beiden"],
+          a: 1,
+          h: ["De portiersklok loopt een kwartier vóór. Haal van elke tijd in het poortboek 15 minuten af.", "Wie was er op 12 december om 03:30 én op 17 december om 21:40 echt binnen? Die tijden komen uit het sleutelboek."],
+          x: "Haal van elke tijd in het poortboek een kwartier af. Op 12 december was Nolke binnen van 02:55 tot 03:10, en Brandaris van 03:25 tot 03:40. Om 03:30 ging sleutel 4 mee: alleen Brandaris was er. Op 17 december was Brandaris binnen van 21:35 tot 21:50, en om 21:40 ging de sleutel weer mee. Nolke kwam pas om 22:05. Wolfaert laat Brandaris oppakken."
+        },
+        facts: ["Voorman Elias Brandaris was beide keren binnen toen sleutel 4 werd meegenomen. Hij wordt opgepakt.", "Craeyvanger woont op het terrein en komt dus nooit in het poortboek."]
+      }
+    ],
+    end: "<p>Brandaris zweert dat hij in de lampenkamer alleen lampolie kwam halen. ‘Ik heb geen sleutel aangeraakt!’ Wolfaert laat hem in de cel zetten.</p><p>Maar ’s avonds bladert hij nog eens door het sleutelboek, met zijn voeten op het bureau. ‘Sleutel 4 kwam op de 17e om half elf terug,’ mompelt hij. ‘Brandaris was toen allang de poort uit, en Nolke vijf minuten eerder ook. Wie heeft hem dan teruggehangen?’</p>"
+  },
+  {
+    id: "trein",
+    n: 4,
+    title: "De nachttrein van 23:10",
+    date: "zondag 20 december 1891",
+    img: "plein",
+    intro: "<p>Zaterdag laat de officier van justitie Brandaris vrij: te weinig bewijs. Zondagnacht valt het derde slachtoffer.</p>",
+    parts: [
+      {
+        t: "Sneeuw op het stationsplein",
+        img: "plein",
+        text: "<p>Zondag 20 december, 23:40. Koetsier Sybrand Akerboom rent het stationsbureau binnen. Onder lantaarn <b>11</b> op het stationsplein ligt <b>Louisa Ottervanger</b>, 27 jaar, kamermeisje in hotel De Zeemeeuw. De lantaarn is uit.</p>\n<p>Stationschef Wouterus Spijkerboer weet het precies: om 23:15 deed hij de wachtkamer op slot en brandde lantaarn 11 nog. Om <b>23:20</b> begon het te sneeuwen, eerst een dun laagje. Daarna kwam er geen sneeuw meer bij.</p>\n<p>Jij en Kesteloo kijken met een lamp naar de sporen in de sneeuw. Er lopen er vier naar of langs de lantaarn (zie de tekening):</p>\n<ul><li><b>A</b> · grote laarzen, scherp afgedrukt, van de standplaats van de koetsen naar het lichaam en weer terug.</li>\n<li><b>B</b> · kleine damesschoenen, onder een dun laagje sneeuw, van het station naar lantaarn 11.</li>\n<li><b>C</b> · grote laarzen met spijkers in de zool, van het pad langs de gashouder naar lantaarn 11: heen onder een dun laagje sneeuw, terug scherp afgedrukt.</li>\n<li><b>D</b> · grote laarzen, onder een dun laagje sneeuw, van het station rechtstreeks naar het hotel.</li></ul>\n<p>‘Spijkerlaarzen,’ zegt Kesteloo. ‘Die krijgen de mannen van de Gasfabriek. En de helft van de havenarbeiders.’</p>",
+        q: {
+          q: "Welk spoor is van de moordenaar?",
+          o: ["Spoor A", "Spoor B", "Spoor C", "Spoor D"],
+          a: 2,
+          h: ["Een spoor onder een laagje sneeuw is gemaakt vóór 23:20. Een scherp spoor erna.", "De moordenaar kwam vóór het sneeuwen en ging pas weg nadat hij Louisa had vermoord."],
+          x: "Spoor B is van Louisa zelf. Spoor A is van de koetsier: heen en terug scherp, dus na 23:20, toen hij haar vond. Spoor D loopt niet eens langs de lantaarn. Spoor C kwam vóór 23:20 naar de lantaarn (onder sneeuw) en ging pas na het sneeuwen weer terug (scherp). De moordenaar wachtte haar op bij lantaarn 11 en vluchtte over het pad langs de gashouder, het terrein van de Gasfabriek."
+        },
+        facts: ["Louisa Ottervanger werd vermoord bij lantaarn 11 op het stationsplein, zondag tussen 23:15 en 23:40.", "De moordenaar draagt spijkerlaarzen en kwam en ging over het pad langs de gashouder. (Geheim: niet in de krant.)"]
+      },
+      {
+        t: "Waar was Brandaris?",
+        text: "<p>Maandagochtend staat Brandaris weer op het bureau. Hij zegt dat hij zondagavond thuis in bed lag. Zijn hospita zegt dat zijn bed om middernacht leeg was.</p>\n<p>Na een uur geeft hij het toe. ‘Ik was bij het vuistgevecht in de kelder van De Gouden Kraai. Daar is om elf uur een inval gedaan door de politie van bureau Noord. Ze hebben me meegenomen. Ik heb een valse naam opgegeven, uit schaamte. Ik heb tot acht uur ’s ochtends in de cel gezeten.’</p>\n<p>Brandaris is 41 jaar, 1,84 meter lang, heeft een <b>anker</b> getatoeëerd op zijn <b>linkerhand</b> en mist een <b>voortand</b>. Kesteloo haalt de lijst van bureau Noord op. De agenten schreven de valse namen niet eens op, alleen een nummer en een beschrijving:</p>",
+        doc: '<table class="lt-tab"><caption>Bureau Noord · inval De Gouden Kraai · zondag 23:00</caption><tr><th>Nr.</th><th>Leeftijd</th><th>Lengte</th><th>Kenmerken</th></tr><tr><td>1</td><td>± 40</td><td>1,84 m</td><td>anker op de rechterhand; mist een voortand</td></tr><tr><td>2</td><td>± 41</td><td>1,71 m</td><td>anker op de linkerhand; mist een voortand</td></tr><tr><td>3</td><td>± 41</td><td>1,84 m</td><td>anker op de linkerhand; mist een voortand</td></tr><tr><td>4</td><td>± 44</td><td>1,84 m</td><td>anker op de linkerhand; gouden voortand</td></tr><tr><td colspan="4"><i>Alle vier vastgehouden van 23:05 tot 08:00.</i></td></tr></table>',
+        q: {
+          q: "Welke arrestant is Brandaris, en wat betekent dat?",
+          o: ["Nummer 1: hij heeft een alibi", "Nummer 3: hij heeft een alibi", "Nummer 4: hij heeft geen alibi", "Geen van hen: hij liegt"],
+          a: 1,
+          h: ["Vergelijk de lengte, de hand met het anker en de voortand.", "Nummer 4 heeft wél een voortand, alleen een gouden."],
+          x: "Nummer 1 heeft het anker op de verkeerde hand, nummer 2 is te klein, nummer 4 mist geen voortand. Nummer 3 past op alles: dat is Brandaris. Hij zat van 23:05 tot 08:00 in de cel van bureau Noord. Louisa stierf tussen 23:15 en 23:40. Brandaris kan het niet gedaan hebben."
+        },
+        facts: ["Elias Brandaris zat tijdens de moord op Louisa in de cel van bureau Noord. Hij is onschuldig."]
+      },
+      {
+        t: "Het kaartje van Nolke",
+        text: "<p>Dan blijft er van de drie sleutelhouders van de lampenkamer alleen magazijnmeester Hendrikus Nolke over, naast de opzichter. Kesteloo zoekt hem op in zijn kamer boven een sigarenwinkel.</p>\n<p>Nolke is een gezette man met een zenuwachtig lachje. ‘Zondagavond? Ik was bij mijn zuster in Hoogveen. Ik nam de laatste trein terug, die van 22:25, en kwam om 23:10 aan. Toen ben ik meteen naar huis gelopen, de andere kant op.’ Hij laat zijn kaartje zien: <i>Hoogveen – Grauwhaven, 3e klasse, 20-12-1891</i>. Netjes geknipt.</p>",
+        doc: '<table class="lt-tab"><caption>Dienstregeling winter 1891–1892 · Hoogveen → Grauwhaven</caption><tr><th>Vertrek Hoogveen</th><th>Aankomst Grauwhaven</th></tr><tr><td>19:40</td><td>20:25</td></tr><tr><td>20:55</td><td>21:40</td></tr><tr><td>22:25 *</td><td>23:10 *</td></tr><tr><td colspan="2"><i>* Niet op zon- en feestdagen.</i></td></tr></table>',
+        q: {
+          q: "Wat klopt er niet aan het verhaal van Nolke?",
+          o: ["Op zondag rijdt de trein van 22:25 helemaal niet", "Zijn kaartje heeft de verkeerde datum", "De trein van 22:25 komt pas om 23:40 aan", "Niets: zijn alibi is goed"],
+          a: 0,
+          h: ["Op welke dag van de week was 20 december?", "Lees de kleine letters onder de dienstregeling."],
+          x: "20 december 1891 was een zondag. De trein van 22:25 rijdt niet op zon- en feestdagen. De laatste trein kwam om 21:40 aan. Nolke was dus al ruim voor de moord in Grauwhaven, en hij liegt over waar hij was."
+        },
+        facts: ["Magazijnmeester Hendrikus Nolke loog over zijn alibi: op zondag rijdt de trein van 22:25 niet. Hij was om 21:40 al in de stad."]
+      }
+    ],
+    end: "<p>Als Kesteloo de volgende ochtend terugkomt om Nolke mee te nemen, is zijn kamer leeg. De kast staat open, zijn koffer is weg.</p><p>‘Hij is gevlucht,’ zegt Wolfaert. ‘En wie vlucht, heeft iets te verbergen.’ Maar hij klinkt niet zo zeker als anders.</p>"
+  },
+  {
+    id: "panopticum",
+    n: 5,
+    title: "Het wassenbeeldenkabinet",
+    date: "dinsdag 22 december 1891",
+    intro: "<p>In het Panopticum van Ignatius Hamelberg aan de Breestraat staat sinds gisteren een nieuw beeld: <i>De Lantaarnman</i>. Half Grauwhaven staat in de rij.</p>",
+    parts: [
+      {
+        t: "Het nieuwe beeld",
+        text: "<p>Dinsdag 22 december, vier uur ’s middags. Je staat met Wolfaert in de schemerige zaal van het Panopticum. Achter een fluwelen koord staat het beeld: een lange man in een zwarte jas, met een hoge hoed, een lange stok met een koperen haak aan het eind en een lantaarn die net uitgaat.</p>\n<p>‘Gemaakt door onze beeldhouwster, mejuffrouw Lamsvelt,’ zegt Hamelberg trots. ‘Precies zoals de krant hem beschreef.’</p>\n<p>De <i>Grauwhavensche Courant</i> drukte vorige week alles wat Koos Pijnacker had gezien: <i>een lange man, hoge hoed, zwarte jas, een stok zoals die van de lantaarnopsteker.</i></p>\n<p>Wolfaert zakt door zijn knieën en kijkt naar de voeten van het beeld. Zware laarzen. Onder de zolen glanzen rijen <b>spijkers</b>. Hij wordt lijkbleek.</p>",
+        q: {
+          q: "Welk detail van het beeld kon alleen de moordenaar weten?",
+          o: ["De hoge hoed", "De lange stok met de haak", "De spijkers onder de laarzen", "De zwarte jas"],
+          a: 2,
+          h: ["Wat stond er in de krant, en wat niet?", "Waar zag jij spijkers, en wie wist dat?"],
+          x: "Hoed, stok en zwarte jas stonden allemaal in de krant. Maar de spijkerlaarzen kent alleen de politie, van het spoor in de sneeuw op het stationsplein. Dat hebben jullie geheimgehouden. Wie dit beeld heeft laten maken, weet meer dan de krant."
+        },
+        facts: ["Het wassen beeld in het Panopticum heeft spijkerlaarzen. Dat stond nooit in de krant."]
+      },
+      {
+        t: "Het model",
+        text: "<p>Beeldhouwster <b>Emerentia Lamsvelt</b> veegt haar handen af aan haar schort. ‘Er kwam een heer die zei dat hij de Lantaarnman had gezien. Hij bood aan om model te staan. Twee avonden. Hij droeg een zwarte zijden doek voor zijn gezicht; hij wilde niet herkend worden, zei hij.’</p>\n<p>‘En zijn handen?’ vraagt Wolfaert.</p>\n<p>‘Die heb ik in gips gegoten. De hand die de stok vasthoudt, dat is zijn eigen hand.’ Ze haalt de gipsen hand uit de werkplaats. Een lange, smalle hand die om een stok sluit. Het is een <b>linkerhand</b>.</p>\n<p>Je bekijkt het gips onder de lamp. Op de zijkant van de middelvinger zit een dik, hard <b>eeltje</b>, met een blauwgrijs vlekje erin dat het gips niet heeft weggekregen. Zo’n eeltje krijg je van een pen, op de plek waar de pen tegen je vinger rust. De rechterhand heeft hij niet laten gieten.</p>",
+        q: {
+          q: "Wat leer je van de gipsen hand?",
+          o: ["De Lantaarnman schrijft met zijn linkerhand", "De Lantaarnman is een zeeman", "De Lantaarnman is een vrouw", "Niets: een beeldhouwster maakt de hand die ze wil"],
+          a: 0,
+          h: ["Waar krijg je een eeltje met inkt erin?", "Aan welke hand zit dat eeltje?"],
+          x: "Het eeltje met inkt op de middelvinger is een schrijfeeltje. Dat krijg je aan de hand waarmee je schrijft, en het zit op een linkerhand. De Lantaarnman is linkshandig, en hij schrijft veel."
+        },
+        facts: ["De Lantaarnman stond model voor het wassen beeld. Zijn gipsen hand toont een schrijfeeltje op de linkerhand: hij is linkshandig."]
+      },
+      {
+        t: "Een getal voor de hoofdinspecteur",
+        text: '<p>‘Hij betaalde vooruit,’ zegt Hamelberg, ‘met een envelop. Er zat geld in, en een briefje voor de hoofdinspecteur. Hij zei: die komt vanzelf.’</p>\n<p>Op het briefje staat in het bekende, nette handschrift:</p>\n<div class="lt-letter"><p>Voor de hoofdinspecteur, als hij mijn eerste brief nog heeft:</p><p class="lt-code">15-1 15-2 · 23-1 2-2 8-3 36-2 16-1</p></div>\n<p>Wolfaert haalt brief B uit zijn binnenzak, de brief uit zaak 1. Hij staat hieronder, met elk woord genummerd.</p>',
+        doc: "ltNumLetter",
+        q: {
+          q: "Waar moet de politie nu heen?",
+          o: ["Hotel De Zeemeeuw", "Café De Blauwe Schuit", "De Gasfabriek", "Logement De Zwaan"],
+          a: 3,
+          h: ["Het eerste getal is het nummer van het woord in brief B.", "Het tweede getal is de letter in dat woord. 15-1 is de eerste letter van woord 15."],
+          x: "Woord 15 is ‘de’: letters 1 en 2 geven D, E. Woord 23 ‘zoals’ geeft Z, woord 2 ‘Uw’ geeft W, woord 8 ‘glas’ geeft A, woord 36 ‘daarna’ geeft A en woord 16 ‘nacht’ geeft N. Er staat: DE ZWAAN. Logement De Zwaan aan de Oude Haven."
+        },
+        facts: ["Geheim briefje in het Panopticum (woorden uit brief B): DE ZWAAN, het logement aan de Oude Haven."]
+      }
+    ],
+    end: "<p>Wolfaert laat het beeld in beslag nemen. ‘Hij heeft hier twee avonden gestaan, tussen de wassen koningen en moordenaars. Hij lacht ons uit.’</p><p>Dan kijkt hij op zijn horloge. ‘De Zwaan. Morgenochtend, vroeg.’</p>"
+  },
+  {
+    id: "zwaan",
+    n: 6,
+    title: "Kamer 9 van logement De Zwaan",
+    date: "woensdag 23 december 1891",
+    intro: "<p>Logement De Zwaan is een smal, scheef huis aan de Oude Haven, met kamers voor zeelui en reizigers. Weduwe Geertruida Bakelaar houdt het al dertig jaar.</p>",
+    parts: [
+      {
+        t: "De dichte deur",
+        text: "<p>Woensdag 23 december, 07:30. ‘Kamer 9 is sinds maandagavond verhuurd aan een meneer Hendriks,’ zegt weduwe Bakelaar. ‘Hij doet niet open. En het ruikt hier zo raar.’</p>\n<p>Kesteloo ramt de deur open. Een golf <b>lichtgas</b> slaat jullie tegemoet. Op het bed ligt <b>Hendrikus Nolke</b>, dood. Het kraantje van de gaslamp aan de muur staat open, maar er brandt geen vlam. Het raam is dicht.</p>\n<p>De deur zat op slot, met de sleutel <b>aan de binnenkant</b> in het slot. Op het uiteinde van de sleutel zitten verse krasjes, alsof iemand er van buitenaf met een tang aan heeft gedraaid.</p>\n<p>Langs de onderkant van de deur ligt een opgerolde krant, tegen de kier, zodat het gas er niet onderdoor kan. Die rol ligt in de <b>gang</b>, aan de buitenkant van de deur. Dr. Grevelink snuffelt aan Nolkes mond. ‘Een zoete lucht. Chloroform.’</p>\n<p>Op het tafeltje ligt een brief: <i>‘Ik ben de Lantaarnman.’</i></p>",
+        q: {
+          q: "Wat is er met Nolke gebeurd?",
+          o: ["Zelfmoord: de deur zat van binnen op slot", "Moord: de krantenrol lag aan de gangkant van de deur", "Een ongeluk: het gaskraantje lekte", "Zelfmoord: hij liet een bekentenis achter"],
+          a: 1,
+          h: ["Wie legt een krant tegen de kier om het gas binnen te houden? En aan welke kant?", "Wie in de kamer ligt, kan geen krant in de gang leggen."],
+          x: "Iemand die zichzelf met gas doodt, legt de krant aan de binnenkant tegen de deur. Deze rol lag in de gang: hij werd gelegd door iemand die buiten stond, nadat de deur dicht was. Met een tang draaide hij de sleutel van buitenaf om, en dat geven de krasjes. Nolke werd eerst met chloroform verdoofd en daarna vermoord."
+        },
+        facts: ["Hendrikus Nolke vermoord in kamer 9 van De Zwaan: verdoofd met chloroform, daarna gas. De deur werd van buitenaf met een tang op slot gedraaid."]
+      },
+      {
+        t: "De bekentenis",
+        text: "<p>De brief op het tafeltje is lang. <i>‘Ik ben de Lantaarnman. Ik heb ze allemaal gedood, ook drie jaar geleden. Ik draaide het licht uit, netjes, zoals het hoort. Ik kan er niet meer mee leven.’</i> Er staat geen handtekening onder.</p>\n<p>‘Dan is het voorbij,’ zegt de weduwe opgelucht.</p>\n<p>Kesteloo haalt drie andere stukken tevoorschijn: brief B uit zaak 1, een bladzijde uit het <b>magazijnboek</b> dat Nolke elke dag zelf bijhield, en het nachtregister van de weduwe. Je legt ze naast de bekentenis.</p>",
+        doc: "ltHand1",
+        q: {
+          q: "Wie schreef de bekentenis?",
+          o: ["Nolke zelf", "Weduwe Bakelaar", "De schrijver van brief B", "Dat valt niet te zeggen"],
+          a: 2,
+          h: ["Kijk naar de kant waar de letters naartoe hellen.", "Kijk ook naar de streep door de t."],
+          x: "Nolkes eigen handschrift helt naar rechts, met korte streepjes door de t. Dat van de weduwe staat rechtop en is rond. De bekentenis helt naar links, met lange streepjes door de t, net als brief B. Wie met links schrijft, laat de letters vaak zo naar achteren hellen. De Lantaarnman schreef de bekentenis zelf, en liet Nolke de schuld dragen."
+        },
+        facts: ["De ‘bekentenis’ van Nolke is geschreven door de schrijver van brief B: letters hellen naar links, met een lange streep door de t."]
+      },
+      {
+        t: "De meteropnemer",
+        text: "<p>‘Kreeg Nolke gisteravond bezoek?’ vraagt Wolfaert.</p>\n<p>De weduwe denkt na. ‘Om tien uur kwam er een lange heer van de Gasfabriek om de meter op te nemen, met een lange stok. Hij is even boven geweest. Om tien over tien gingen ineens <b>alle lampen in het huis uit</b>, net als vorige week in de visafslag. Ik heb hem om kwart over tien uitgelaten, in het donker, en de voordeur op slot gedaan. Daarna ben ik maar naar bed gegaan. De lampen deden het niet meer.’</p>\n<p>Nachtwaker Gerbrand Smitskamp heeft ook iets te melden: ‘Om <b>één uur</b> stond er een lange man bij de straatkraan voor De Zwaan, naast lantaarn <b>8</b>. Met een stok. Ik dacht: een man van het gas, die heeft een storing.’</p>\n<p>‘Maar om kwart over tien was hij het huis uit,’ zegt Kesteloo. ‘En de voordeur zat op slot. Hoe kwam het gas dan in kamer 9?’</p>",
+        q: {
+          q: "Hoe kreeg de moordenaar het gas in kamer 9?",
+          o: ["Hij verstopte zich in kamer 8 tot één uur", "Hij draaide de straatkraan dicht, liet het kraantje in kamer 9 openstaan en draaide om één uur de straatkraan weer open", "Hij had een eigen sleutel van de voordeur", "Hij zette het raam van kamer 9 open"],
+          a: 1,
+          h: ["Waarom gingen om tien over tien alle lampen in het huis uit?", "Wat gebeurt er met een open kraantje als het gas later weer gaat stromen?"],
+          x: "Om tien over tien draaide hij buiten de straatkraan dicht: alle lampen gingen uit, ook die van Nolke. Boven had hij Nolke al verdoofd en het kraantje van de lamp open laten staan. Daarna legde hij de krant in de gang en draaide de sleutel met een tang om. Om één uur draaide hij de straatkraan weer open, en het gas stroomde de kamer in. Weer een lantaarnsleutel. Weer een lantaarn: nummer 8."
+        },
+        facts: ["De moordenaar draaide de straatkraan bij lantaarn 8 dicht (22:10) en om 01:00 weer open. De lantaarns tot nu toe: 17, 14, 11, 8."]
+      }
+    ],
+    end: "<p>Wolfaert staat lang voor het raam van kamer 9 en kijkt naar lantaarn 8 beneden op de kade. ‘Nolke loog over die trein,’ zegt hij. ‘Misschien had hij iets gezien. Misschien wist hij wie de sleutels pakte.’</p><p>‘En nu kan hij het niet meer vertellen,’ zegt Kesteloo.</p>"
+  },
+  {
+    id: "apotheek",
+    n: 7,
+    title: "De apotheek in de Molensteeg",
+    date: "donderdag 24 december 1891",
+    intro: "<p>Chloroform koop je niet zomaar. Elke apotheker moet in zijn gifboek opschrijven wie het koopt. Er zijn er drie in Grauwhaven. Pas bij de derde, in de Molensteeg, heeft Kesteloo beet.</p>",
+    parts: [
+      {
+        t: "Vier klanten",
+        text: "<p>Apotheker Balthasar Vingerhoed was dinsdagmiddag niet in de zaak. Zijn leerling, <b>Florentius Mortier</b>, zestien jaar, stond alleen achter de toonbank. Hij weet nog dat er tussen twee en vijf uur vier klanten waren, één per heel uur, en dat elke klant één ding kocht: <b>laudanum</b>, <b>chloroform</b>, <b>zwavelzuur</b> en <b>kamferolie</b>. Maar hij weet niet meer precies wie wat kocht. Met Kesteloo puzzelt hij het bij elkaar:</p>\n<ol><li>De klanten waren de vroedmeester, een lange heer met een hoge hoed, een visvrouw en een matroos.</li>\n<li>De vroedmeester kwam als eerste. Hij kocht deze keer geen chloroform, maar laudanum.</li>\n<li>De matroos kwam een uur na de lange heer.</li>\n<li>De visvrouw kocht zwavelzuur om haar bakken schoon te maken, en ze kwam niet om vijf uur.</li>\n<li>De kamferolie werd om vijf uur verkocht.</li></ol>",
+        q: {
+          q: "Wie kocht de chloroform, en hoe laat?",
+          o: ["De vroedmeester, om 14:00", "De visvrouw, om 15:00", "De lange heer, om 16:00", "De matroos, om 17:00"],
+          a: 2,
+          h: ["De vroedmeester kwam om 14:00. Probeer dan of de lange heer om 15:00 of om 16:00 kwam.", "Als de lange heer om 15:00 kwam, moet de visvrouw om 17:00 komen. Mag dat?"],
+          x: "De vroedmeester kwam om 14:00 en kocht laudanum. Kwam de lange heer om 15:00, dan de matroos om 16:00 en de visvrouw om 17:00, en dat mag niet. Dus de lange heer kwam om 16:00, de matroos om 17:00 en de visvrouw om 15:00. Om vijf uur werd kamferolie verkocht: dat was de matroos. De visvrouw kocht zwavelzuur. Voor de lange heer blijft de chloroform over, om vier uur."
+        },
+        facts: ["Dinsdag 22 december om 16:00 kocht een lange heer met hoge hoed chloroform bij de apotheek in de Molensteeg."]
+      },
+      {
+        t: "Een bekende naam",
+        text: "<p>Kesteloo slaat het gifboek open bij dinsdag 22 december. Achter ‘16:00 · chloroform · 50 gram’ staat een handtekening: <b>H. Wolfaert, Lijnbaan 1</b>.</p>\n<p>Lijnbaan 1 is het politiebureau.</p>\n<p>Florentius wordt rood. ‘Hij zei dat hij van de politie was, meneer. Een lange heer in een zwarte jas, met inkt aan zijn vingers. Hij rook naar gas, net als mijn oom die bij de Gasfabriek werkt.’</p>\n<p>Wolfaert staart naar zijn eigen naam. Zijn kaken malen. ‘Iemand zou kunnen denken dat ik het was,’ zegt hij zacht.</p>",
+        q: {
+          q: "Hoe weet je zeker dat de echte Wolfaert de chloroform niet kocht?",
+          o: ["Om vier uur stond hij met jou in het Panopticum", "Hij woont niet op Lijnbaan 1", "Hij is niet lang", "Dat weet je niet zeker"],
+          a: 0,
+          h: ["Waar was jij dinsdag 22 december om vier uur ’s middags?", "Kijk terug naar het begin van zaak 5."],
+          x: "Dinsdag 22 december om vier uur ’s middags stond je samen met Wolfaert in de zaal van het Panopticum, voor het wassen beeld. Hij kan niet tegelijk in de Molensteeg zijn geweest. Iemand gebruikte zijn naam, en spot met de politie."
+        },
+        facts: ["De koper tekende met ‘H. Wolfaert’, maar Wolfaert stond toen met jou in het Panopticum. De koper rook naar gas en had inkt aan zijn vingers."]
+      },
+      {
+        t: "Tel de lantaarns",
+        text: '<p>Onder de toonbank vindt Florentius nog iets: een gescheurd papiertje, dat de lange heer liet vallen toen hij zijn portemonnee pakte. Het is een strookje uit een notitieboekje. Er staan alleen getallen op, in een kolom, met het bekende handschrift dat naar links helt:</p>\n<div class="lt-letter"><p class="lt-code">17 ✓<br>14 ✓<br>11 ✓<br>8 ✓<br>…</p></div>\n<p>‘De lantaarns,’ fluistert Kesteloo. ‘Zeventien bij Johanna. Veertien in de steeg bij de visafslag. Elf op het stationsplein. Acht bij De Zwaan.’</p>\n<p>Wolfaert pakt het papiertje. ‘<i>Tel de lantaarns, hoofdinspecteur.</i> Dat schreef hij in zijn eerste brief.’</p>',
+        q: {
+          q: "Bij welke lantaarn slaat hij de volgende keer toe?",
+          o: ["Lantaarn 7", "Lantaarn 6", "Lantaarn 5", "Lantaarn 2"],
+          a: 2,
+          h: ["Hoeveel zit er steeds tussen twee getallen?", "17, 14, 11, 8 …"],
+          x: "Elke keer drie minder: 17, 14, 11, 8. De volgende is lantaarn 5, en daarna lantaarn 2. Hij telt af."
+        },
+        facts: ["De Lantaarnman telt af: 17, 14, 11, 8. De volgende is lantaarn 5, daarna 2."]
+      }
+    ],
+    end: "<p>‘Vijf en dan twee,’ zegt Wolfaert. ‘En daarna is hij klaar.’</p><p>‘Maar welke lantaarn 5?’ vraagt Kesteloo. ‘Elke wijk heeft een lantaarn 5.’</p><p>Buiten luiden de kerkklokken voor de kerstnacht. Niemand op het bureau gaat naar huis.</p>"
+  },
+  {
+    id: "lijkhuis",
+    n: 8,
+    title: "Het lijkhuis",
+    date: "zaterdag 26 december 1891",
+    intro: "<p>Tweede Kerstdag. Terwijl de stad naar de kerk gaat, staat dr. Servaas Grevelink in het lijkhuis achter het Gasthuis. Hij heeft de vier doden van deze maand nog eens onderzocht.</p>",
+    parts: [
+      {
+        t: "Het mes",
+        text: "<p>Grevelink legt zijn metingen op de marmeren tafel. ‘Bij alle vrouwen dezelfde wonden. Eén kant van de snee is scherp, de andere kant is stomp: het lemmet heeft maar één snijkant. De wonden zijn <b>anderhalve centimeter breed</b> en tot <b>elf centimeter diep</b>. En er is nergens een bot geraakt, terwijl het snel ging en in het donker.’</p>\n<p>Kesteloo heeft vier messen meegenomen om te vergelijken:</p>",
+        doc: '<table class="lt-tab"><caption>Vier messen</caption><tr><th>Mes</th><th>Snijkanten</th><th>Breedte</th><th>Lengte lemmet</th></tr><tr><td>A · slagersmes</td><td>één</td><td>4 cm</td><td>20 cm</td></tr><tr><td>B · scheermes</td><td>één</td><td>2 cm</td><td>6 cm</td></tr><tr><td>C · ontleedmes uit een artsentas</td><td>één</td><td>1,5 cm</td><td>12 cm</td></tr><tr><td>D · matrozendolk</td><td>twee</td><td>1,5 cm</td><td>14 cm</td></tr></table>',
+        q: {
+          q: "Met welk soort mes werd gesneden?",
+          o: ["A · een slagersmes", "B · een scheermes", "C · een ontleedmes uit een artsentas", "D · een matrozendolk"],
+          a: 2,
+          h: ["Streep eerst het mes met twee snijkanten weg.", "Hoe diep kan een lemmet van 6 cm snijden?"],
+          x: "De dolk heeft twee snijkanten. Het slagersmes is veel te breed. Het scheermes is te kort voor elf centimeter diep. Alleen het ontleedmes past: één snijkant, anderhalve centimeter breed, twaalf centimeter lang. En wie in het donker nergens een bot raakt, weet hoe een lichaam van binnen in elkaar zit."
+        },
+        facts: ["Het wapen is een smal ontleedmes uit een artsentas. De dader heeft verstand van het menselijk lichaam."]
+      },
+      {
+        t: "Links of rechts",
+        text: "<p>‘Er is meer,’ zegt Grevelink. ‘Hij stond steeds <b>achter</b> zijn slachtoffers, dat zie ik aan de hoek van de snee. De snee begint hoog, onder het <b>rechteroor</b>, en loopt schuin omlaag naar <b>links</b>.’</p>\n<p>Hij pakt Kesteloo bij de schouders en zet hem met zijn rug naar zich toe. Met een potlood als mes doet hij het langzaam voor. ‘Probeer het zelf maar. Pak het potlood en ga achter Kesteloo staan.’</p>",
+        q: {
+          q: "Wat vertelt de richting van de snee over de dader?",
+          o: ["Hij is rechtshandig", "Hij is linkshandig", "Hij is kleiner dan zijn slachtoffers", "Niets: zo snijdt iedereen"],
+          a: 1,
+          h: ["Ga achter iemand staan, met allebei je gezicht dezelfde kant op. Diens rechteroor zit dan aan jouw rechterkant.", "Met welke hand begin je het makkelijkst rechts en trek je dan naar links, naar je toe?"],
+          x: "Als je achter iemand staat, zit diens rechteroor aan jouw rechterkant. Met een mes in je rechterhand begin je vanzelf links en trek je naar rechts. Met een mes in je linkerhand begin je rechts en trek je naar links. De snee loopt van het rechteroor naar links: de dader is linkshandig. Dat past bij de gipsen hand uit het Panopticum."
+        },
+        facts: ["Dr. Grevelink: de dader stond achter de slachtoffers en sneed van rechts naar links. Hij is linkshandig."]
+      },
+      {
+        t: "Twee namen",
+        text: "<p>Die avond zitten jullie met z’n vieren rond de kachel op het bureau. Wolfaert schrijft op een groot vel wie er in deze zaak is opgedoken, en wat jullie van ieder weten.</p>",
+        doc: '<table class="lt-tab"><caption>Wie is linkshandig, en wie heeft verstand van het lichaam?</caption><tr><th>Naam</th><th>Hand</th><th>Medische kennis</th></tr><tr><td>Barthout Velthuysen, vroedmeester</td><td>ondertekende zijn verklaring met links</td><td>ja, vroedmeester</td></tr><tr><td>Didericus Craeyvanger, opzichter</td><td>schoof het sleutelboek met links naar ons toe en hield zijn pen in die hand</td><td>volgens de universiteit van Leiden twee jaar geneeskunde gestudeerd, in 1872 weggestuurd</td></tr><tr><td>Elias Brandaris, voorman</td><td>rechts</td><td>nee</td></tr><tr><td>Arnoldus Schellinger, hoofdredacteur</td><td>rechts</td><td>nee</td></tr><tr><td>dr. Servaas Grevelink, politiearts</td><td>rechts</td><td>ja</td></tr></table>',
+        q: {
+          q: "Wie passen bij het mes én bij de richting van de snee?",
+          o: ["Alleen de vroedmeester", "Alleen Craeyvanger", "De vroedmeester en Craeyvanger", "Dr. Grevelink en Brandaris"],
+          a: 2,
+          h: ["Je zoekt iemand die linkshandig is én verstand heeft van het lichaam.", "Twee mensen passen allebei."],
+          x: "Linkshandig zijn alleen Velthuysen en Craeyvanger. En allebei hebben ze verstand van het lichaam: de vroedmeester door zijn werk, de opzichter door zijn studie in Leiden. Brandaris, Schellinger en Grevelink schrijven met rechts."
+        },
+        facts: ["Twee mensen zijn linkshandig én hebben medische kennis: vroedmeester Barthout Velthuysen en opzichter Didericus Craeyvanger."]
+      }
+    ],
+    end: "<p>Wolfaert tikt met zijn potlood op de twee namen. ‘De vroedmeester was op de brug, tien minuten voor de eerste moord. Dat zei hij zelf.’</p><p>‘En de opzichter houdt de sleutels bij,’ zegt Kesteloo. ‘En woont op het terrein, waar niemand hem ziet komen of gaan.’</p><p>Het blijft lang stil bij de kachel.</p>"
+  },
+  {
+    id: "kaart",
+    n: 9,
+    title: "De verdwenen kaart",
+    date: "maandag 28 december 1891",
+    img: "kaart",
+    intro: "<p>Maandagochtend komt er een briefje van de Gasfabriek: uit de tekenkamer is de grote kaart gestolen waarop alle lantaarns van de stad staan.</p>",
+    parts: [
+      {
+        t: "Op één lijn",
+        img: "kaart",
+        text: "<p>Tekenares Josina Wittebrood heeft gelukkig een kladversie bewaard. ‘Elke wijk heeft zijn eigen nummers, van 1 tot 40,’ legt ze uit. ‘Er staan wel tien lantaarns met nummer 5 op.’</p>\n<p>Je tekent de vier plekken van de moorden op haar kladkaart: lantaarn 17 op de Ketelkade, 14 in de steeg bij de visafslag, 11 op het stationsplein, 8 bij De Zwaan. Als je ze met een liniaal verbindt, liggen ze precies op <b>één rechte lijn</b>, op gelijke afstanden van elkaar. Op de kaart staan ook drie lantaarns met nummer 5.</p>",
+        q: {
+          q: "Welke lantaarn 5 bedoelt hij?",
+          o: ["Lantaarn 5 op de Markt", "Lantaarn 5 bij het Gasthuis", "Lantaarn 5 op de Lijnbaanskade, bij de Gasfabriek", "Dat is niet te zeggen"],
+          a: 1,
+          h: ["Trek de lijn door, voorbij lantaarn 8.", "Welke lantaarn 5 ligt op dezelfde afstand verder op de lijn?"],
+          x: "De lijn loopt van 17 via 14, 11 en 8 steeds even ver door. De volgende stap komt precies uit bij lantaarn 5 voor het Gasthuis. En nog een stap verder ligt lantaarn 2: voor de deur van het politiebureau aan de Lijnbaan."
+        },
+        facts: ["De moordplekken liggen op één lijn. Hierna komen lantaarn 5 bij het Gasthuis en lantaarn 2 voor het politiebureau."]
+      },
+      {
+        t: "De vroedmeester",
+        text: "<p>Lantaarn 5 staat voor het Gasthuis, en daar werkt vroedmeester Velthuysen. Wolfaert laat hem ophalen. Velthuysen is boos. ‘Ik help kinderen op de wereld, hoofdinspecteur. Ik maak niemand dood.’</p>\n<p>Hij laat zijn eigen <b>bevallingenboek</b> zien. Na elke geboorte tekent de vader, en de volgende ochtend schrijft de ambtenaar van de burgerlijke stand het kind in. Kesteloo controleert alles bij het gemeentehuis. Het klopt.</p>",
+        doc: '<table class="lt-tab"><caption>Bevallingenboek B. Velthuysen · december</caption><tr><th>Datum</th><th>Plaats</th><th>Geboren</th><th>Vertrek</th></tr><tr><td>12 dec</td><td>Ankerstraat, Grauwhaven</td><td>02:50</td><td>03:30</td></tr><tr><td>17 dec</td><td>Boerderij De Esch, <b>Hoogveen</b></td><td>21:55 en 22:10 (tweeling)</td><td>23:45</td></tr><tr><td>20 dec</td><td>Kerkstraat, Grauwhaven</td><td>22:05</td><td>22:50</td></tr><tr><td>22 dec</td><td>Gasthuis, Grauwhaven</td><td>23:40</td><td>00:30</td></tr></table>',
+        q: {
+          q: "Bij welke moord kan de vroedmeester zeker niet de dader zijn?",
+          o: ["Johanna, 12 december om 03:45", "Lijsbeth, 17 december om 22:00", "Louisa, 20 december rond 23:30", "Bij geen enkele"],
+          a: 1,
+          h: ["Leg de tijden uit het bevallingenboek naast de moordtijden.", "Hoogveen ligt drie kwartier met de trein van Grauwhaven."],
+          x: "Op 17 december om 22:00 hielp Velthuysen in Hoogveen een tweeling op de wereld: om 21:55 en om 22:10. Hij kan niet tegelijk in de visafslag in Grauwhaven zijn geweest. Bij de andere moorden was hij op tijd weer vrij. Maar de Lantaarnman pleegde alle moorden. Velthuysen is het dus niet."
+        },
+        facts: ["Vroedmeester Velthuysen was tijdens de moord op Lijsbeth (17 dec, 22:00) bij een bevalling in Hoogveen. Hij is de Lantaarnman niet."]
+      },
+      {
+        t: "In het spiegelschrift",
+        text: '<p>In de lege lade waar de kaart hoorde te liggen, vindt Josina een kaartje. Een lantaarn met een sleutel erdoor, in rode lak. Daaronder:</p>\n<div class="lt-letter"><p>Hoofdinspecteur. Kijk eens in de spiegel.</p><p class="lt-code">LFWVQZZIHZELMW ELLI NRWWVIMZXSG</p><p class="lt-sig">De Lantaarnman</p></div>\n<p>‘Weer geheimschrift,’ bromt Kesteloo. ‘Maar dit keer geen getal.’</p>',
+        q: {
+          q: "Wanneer slaat hij toe bij lantaarn 5?",
+          o: ["Op Kerstavond", "Op oudejaarsavond, voor middernacht", "Op nieuwjaarsdag", "Op Driekoningen"],
+          a: 1,
+          h: ["Denk aan het zegel uit zaak 2: een spiegelbeeld.", "Spiegel het alfabet: A wordt Z, B wordt Y, C wordt X…"],
+          x: "Leg het alfabet naast zichzelf, maar dan achterstevoren: A↔Z, B↔Y, C↔X. LFWVQZZIHZELMW wordt OUDEJAARSAVOND, ELLI wordt VOOR, NRWWVIMZXSG wordt MIDDERNACHT. Over drie dagen."
+        },
+        facts: ["Spiegelschrift in de lade: OUDEJAARSAVOND VOOR MIDDERNACHT."]
+      }
+    ],
+    end: "<p>Wolfaert gaat naar de officier van justitie. Hij wil het dienstwoninkje van de opzichter laten doorzoeken.</p><p>Hij komt met een rood hoofd terug. ‘Te weinig bewijs, zegt hij. Craeyvanger is een fatsoenlijk man, zegt hij. Hij speelt kaart met de burgemeester.’</p><p>‘Dan wachten we op oudejaarsavond,’ zeg jij.</p>"
+  },
+  {
+    id: "lantaarnman",
+    n: 10,
+    title: "De Lantaarnman",
+    date: "donderdag 31 december 1891",
+    intro: "<p>Oudejaarsavond 1891. De stad viert feest. Bij het Gasthuis staan twaalf agenten in de schaduw, met jou en Wolfaert. Kesteloo blijft op het bureau aan de Lijnbaan, bij lantaarn 2.</p>",
+    parts: [
+      {
+        t: "De vijfde en de tweede",
+        text: "<p>Om 23:40 gaat lantaarn 5 bij het Gasthuis uit. De agenten stormen naar voren. Er is niemand. In de steeg is de straatkraan dichtgedraaid.</p>\n<p>‘Een val,’ zegt Wolfaert. ‘Hij lokt ons weg.’ Jullie rennen naar het bureau. Om 23:50 gaat daar lantaarn 2 uit.</p>\n<p>Je vindt Kesteloo op de stoep, met een snee in zijn arm, maar levend. ‘Hij kwam uit het donker,’ hijgt hij. ‘Lang. Het mes in zijn <b>linkerhand</b>. Ik had mijn koperen handlantaarn in mijn <b>rechterhand</b>. We stonden <b>recht tegenover elkaar</b>. Ik heb uitgehaald, met een zwaai van rechts naar links, recht in zijn gezicht. Ik hoorde iets kraken. Toen ging hij ervandoor, richting de Lijnbaanskade.’</p>\n<p>Om middernacht barst het vuurwerk los boven de stad.</p>",
+        q: {
+          q: "Op welke wang heeft de aanvaller nu een wond?",
+          o: ["Op zijn linkerwang", "Op zijn rechterwang", "Op zijn voorhoofd", "Dat kun je niet weten"],
+          a: 0,
+          h: ["Als je tegenover iemand staat, zit diens linkerkant aan jouw rechterkant.", "Een zwaai met je rechterhand van rechts naar links raakt eerst wat aan jouw rechterkant is."],
+          x: "Kesteloo stond recht tegenover de aanvaller. Zijn zwaai met de rechterhand begon aan zijn eigen rechterkant. Daar zit de linkerkant van wie tegenover je staat. De lantaarn raakte de aanvaller dus op zijn linkerwang."
+        },
+        facts: ["Oudejaarsavond: lantaarn 5 was een val. Bij lantaarn 2 viel de aanvaller Kesteloo aan en kreeg hij een klap op zijn linkerwang."]
+      },
+      {
+        t: "Drie bewijzen",
+        text: "<p>Nieuwjaarsochtend, acht uur. Jullie staan bij het dienstwoninkje op het terrein van de Gasfabriek. Craeyvanger doet zelf open, keurig in het pak. Op zijn <b>linkerwang</b> zit een dikke pleister.</p>\n<p>‘Ik ben op het ijs uitgegleden,’ zegt hij kalm. ‘Wat kan ik voor u doen, heren? Gelukkig nieuwjaar.’</p>\n<p>Wolfaert heeft maar één kans. De officier van justitie geeft alleen een bevel tot huiszoeking als jullie hem drie feiten kunnen geven die <b>samen alleen bij Craeyvanger</b> passen, en bij niemand anders van de dertig mannen van de Gasfabriek.</p>",
+        q: {
+          q: "Welke drie feiten passen samen alleen bij Craeyvanger?",
+          o: ["Spijkerlaarzen, de stempel van de Gasfabriek en een lantaarnsleutel", "Lang, een hoge hoed en een zwarte jas", "Linkshandig, een opleiding in geneeskunde, en hij kon sleutel 4 op de 17e terughangen zonder door de poort te gaan", "Hij rook naar gas, hij had inkt aan zijn vingers en hij kent de burgemeester"],
+          a: 2,
+          h: ["Veel mannen van de Gasfabriek dragen spijkerlaarzen en kunnen bij de stempel.", "Weet je nog wie sleutel 4 om half elf terughing, toen er niemand door de poort kwam?"],
+          x: "Spijkerlaarzen, de stempel en de sleutels heeft iedereen bij de Gasfabriek. Lang, een hoed en een zwarte jas past bij half de stad. Maar linkshandig zijn, medicijnen hebben gestudeerd én op het terrein wonen, zodat je om half elf sleutel 4 kunt terughangen zonder door de poort te gaan: dat is alleen Craeyvanger. De officier tekent het bevel."
+        },
+        facts: ["Linkshandig, studeerde geneeskunde, en woont op het terrein (hing sleutel 4 terug zonder door de poort te gaan): alleen Didericus Craeyvanger."]
+      },
+      {
+        t: "Het laatste licht",
+        text: "<p>In het dienstwoninkje vinden jullie een kast met een slot. Daarin liggen de grote lantaarnkaart, een artsentas met ontleedmessen, een paar spijkerlaarzen, een flesje chloroform met een kurk van de apotheek in de Molensteeg, en een stapel brieven, nooit verstuurd.</p>\n<p>Craeyvanger zit aan zijn bureau en kijkt toe. ‘Dat is allemaal gestolen,’ zegt hij. ‘Iemand wil mij iets aandoen. Die tas heb ik nog uit Leiden. Iedereen kan hier binnenkomen.’</p>\n<p>Wolfaert legt het sleutelboek open op het bureau, bij de regels die Craeyvanger zelf schreef. Daarnaast legt hij brief B en de valse bekentenis van Nolke.</p>",
+        doc: "ltHand2",
+        q: {
+          q: "Welk bewijs verbindt Craeyvanger met álle brieven van de Lantaarnman?",
+          o: ["De spijkerlaarzen in zijn kast", "Zijn eigen handschrift in het sleutelboek", "De stempel in de hal van de Gasfabriek", "De lantaarnkaart"],
+          a: 1,
+          h: ["Laarzen, kaart en stempel kan iemand anders hebben neergelegd of gebruikt. Wat niet?", "Leg de drie handschriften naast elkaar."],
+          x: "Laarzen en een kaart kun je bij iemand neerleggen, en bij de stempel kunnen dertig man. Maar je handschrift neem je overal mee. De regels die Craeyvanger zelf in het sleutelboek schreef, hellen naar links, met de lange streep door de t, precies zoals brief B en de valse bekentenis. Hij schreef ze allemaal."
+        },
+        facts: ["Het handschrift van Craeyvanger in het sleutelboek is hetzelfde als dat van brief B en van de valse bekentenis. Hij is de Lantaarnman."]
+      }
+    ],
+    end: "<p>Craeyvanger kijkt lang naar de drie vellen papier. Dan legt hij zijn pen neer, met zijn linkerhand, heel precies.</p><p>‘In Leiden noemden ze mij een slager,’ zegt hij. ‘Ze stuurden me weg omdat ik ’s nachts in de snijzaal werkte, in het donker. Ik wilde alleen weten hoe het werkt, het leven. En hoe je het uitdooft. Zoals een lantaarn.’ Hij glimlacht. ‘Ik heb ze netjes uitgedraaid. Allemaal.’</p><p>Die avond, op 1 januari 1892, steekt Wolfaert zelf lantaarn 2 voor het politiebureau weer aan. Kesteloo staat naast hem, met zijn arm in een mitella.</p><p>‘Tel de lantaarns,’ zegt Wolfaert zacht. ‘Ik zal ze nooit meer tellen zonder aan hem te denken.’</p><p><b>Het dossier van de Lantaarnman is gesloten.</b> Je hebt alle tien zaken opgelost.</p>"
+  }
+  // [EINDE LANTAARN-ZAKEN]
+];
+const LTPLAN = ["Dertig sleutels", "De nachttrein van 23:10", "Het wassenbeeldenkabinet", "Kamer 9 van logement De Zwaan", "De apotheek in de Molensteeg", "Het lijkhuis", "De verdwenen kaart", "De Lantaarnman"];
+const LTB = "Heren. Uw krant liegt. Ik heb geen glas gebroken; ik ben geen dief in de nacht. Ik draai het licht uit, netjes, zoals het hoort, en de nacht doet de rest. Zij had het koud, daarna niet meer. Tel de lantaarns, hoofdinspecteur.";
+function ltHW(items) {
+  return '<div class="lt-hws">'.concat(items.map(([lab, txt, lean, cap2]) => '<figure class="lt-hwf"><figcaption>'.concat(lab, '</figcaption><p class="lt-hw lt-hw-').concat(lean, '">').concat(txt, "</p><small>").concat(cap2, "</small></figure>")).join(""), "</div>");
+}
+const LTDOC = {
+  ltNumLetter: () => {
+    let n = 0;
+    return '<div class="lt-letter lt-num"><b class="lt-ll">Brief B · elk woord genummerd</b><p>'.concat(LTB.split(" ").map((w) => "<span><sup>".concat(++n, "</sup>").concat(w, "</span>")).join(" "), "</p></div>");
+  },
+  ltHand1: () => ltHW([["1 · Brief B", "Tel de lantaarns, hoofdinspecteur.", "l", "helt naar links · lange streep door de t"], ["2 · Magazijnboek, door Nolke zelf", "4 vaten lampolie uitgegeven. H. Nolke", "r", "helt naar rechts · korte streep door de t"], ["3 · Nachtregister van de weduwe", "Kamer 9: de heer Hendriks.", "u", "staat rechtop · rond en krullerig"], ["4 · De bekentenis", "Ik ben de Lantaarnman. Ik kan er niet meer mee leven.", "l", "helt naar links · lange streep door de t"]]),
+  ltHand2: () => ltHW([["1 · Sleutelboek, door Craeyvanger zelf", "Sleutel 4 nagekeken, in orde. D. Craeyvanger", "l", "helt naar links · lange streep door de t"], ["2 · Brief B", "Tel de lantaarns, hoofdinspecteur.", "l", "helt naar links · lange streep door de t"], ["3 · De valse bekentenis", "Ik ben de Lantaarnman.", "l", "helt naar links · lange streep door de t"]])
+};
+LTIMG.plein = () => {
+  const tr = (d, l, x, y, sharp) => '<path d="'.concat(d, '" fill="none" stroke="').concat(LTINK, '" stroke-width="2.2" stroke-dasharray="').concat(sharp ? "2 5" : "1 7", '" stroke-linecap="round" opacity="').concat(sharp ? 1 : 0.55, '"/><circle cx="').concat(x, '" cy="').concat(y, '" r="10" fill="#fbf5e6" stroke="').concat(LTINK, '" stroke-width="1.5"/><text x="').concat(x, '" y="').concat(y + 4, '" text-anchor="middle" font-family="Georgia,serif" font-size="12" font-weight="700" fill="').concat(LTRED, '">').concat(l, "</text>");
+  return '<svg viewBox="0 0 360 260" class="lt-svg" role="img" aria-label="Het stationsplein met lantaarn 11 in het midden en vier sporen A tot en met D"><rect width="360" height="260" fill="#f3ead6"/>\n <rect x="70" y="10" width="220" height="44" fill="#d9ccb0" stroke="'.concat(LTINK, '" stroke-width="2"/><text x="180" y="37" text-anchor="middle" font-family="Georgia,serif" font-size="13" font-weight="700" fill="').concat(LTINK, '">STATION</text>\n <rect x="300" y="90" width="52" height="120" fill="#d9ccb0" stroke="').concat(LTINK, '" stroke-width="2"/><text x="326" y="150" text-anchor="middle" font-family="Georgia,serif" font-size="11" font-weight="700" fill="').concat(LTINK, '" transform="rotate(90 326 150)">HOTEL DE ZEEMEEUW</text>\n <rect x="8" y="80" width="56" height="60" fill="#e6dcc4" stroke="').concat(LTINK, '" stroke-dasharray="4 3"/><text x="36" y="106" text-anchor="middle" font-family="Georgia,serif" font-size="10" fill="').concat(LTINK, '">koetsen</text><text x="36" y="120" text-anchor="middle" font-family="Georgia,serif" font-size="10" fill="').concat(LTINK, '">standplaats</text>\n <circle cx="40" cy="236" r="34" fill="#cfc3a6" stroke="').concat(LTINK, '" stroke-width="2"/><text x="40" y="240" text-anchor="middle" font-family="Georgia,serif" font-size="10" font-weight="700" fill="').concat(LTINK, '">gashouder</text><path d="M70 230q40-20 90-70" fill="none" stroke="#b9a882" stroke-width="12" opacity=".6"/>\n ').concat(tr("M64 118Q120 135 166 150", "A", 105, 118, 1)).concat(tr("M150 54Q155 100 172 145", "B", 140, 90, 0)).concat(tr("M80 222Q130 190 170 158", "C", 118, 206, 0)).concat(tr("M230 54Q260 110 300 140", "D", 262, 92, 0), "\n ").concat(ltLamp(180, 160, 0.5, false), '<text x="194" y="132" font-family="Georgia,serif" font-size="11" font-weight="700" fill="').concat(LTINK, '">11</text>\n <text x="352" y="252" text-anchor="end" font-family="Georgia,serif" font-size="10" font-style="italic" fill="').concat(LTINK, '">licht = onder sneeuw · donker = scherp</text></svg>');
+};
+LTIMG.kaart = () => {
+  const pts = [[60, 40, 17, "Ketelkade"], [110, 80, 14, "visafslag"], [160, 120, 11, "stationsplein"], [210, 160, 8, "De Zwaan"]];
+  const L = (x, y, n, lab, c) => '<circle cx="'.concat(x, '" cy="').concat(y, '" r="9" fill="').concat(c || "#f3d58a", '" stroke="').concat(LTINK, '" stroke-width="1.6"/><text x="').concat(x, '" y="').concat(y + 4, '" text-anchor="middle" font-family="Georgia,serif" font-size="9.5" font-weight="700" fill="').concat(LTINK, '">').concat(n, '</text><text x="').concat(x + 13, '" y="').concat(y + 4, '" font-family="Georgia,serif" font-size="10.5" fill="').concat(LTINK, '">').concat(lab, "</text>");
+  return '<svg viewBox="0 0 360 290" class="lt-svg" role="img" aria-label="Kladkaart van Grauwhaven met de vier moordlantaarns op een lijn en drie lantaarns met nummer 5"><defs>'.concat(ltHatch("lth5", "#9fb6be", 0), '</defs><rect width="360" height="290" fill="#efe4c8"/>\n <path d="M0 250Q120 230 200 262T360 250V290H0z" fill="url(#lth5)" opacity=".7"/><text x="300" y="276" font-family="Georgia,serif" font-size="10" font-style="italic" fill="').concat(LTINK, '">de haven</text>\n <g stroke="#c9b48c" stroke-width="7" fill="none" opacity=".7"><path d="M0 60H360M0 140H360M0 215H360M90 0V290M190 0V290M290 0V290"/></g>\n <text x="350" y="20" text-anchor="end" font-family="Georgia,serif" font-size="11" font-weight="700" letter-spacing="1" fill="').concat(LTINK, '">GRAUWHAVEN</text>\n <path d="M60 40L210 160" stroke="').concat(LTRED, '" stroke-width="1.6" stroke-dasharray="5 4"/>\n ').concat(pts.map((p) => L(...p, "#f6c9b8")).join(""), "\n ").concat(L(310, 95, 5, "Markt")).concat(L(260, 200, 5, "Gasthuis")).concat(L(36, 180, 5, "Lijnbaanskade")).concat(L(310, 240, 2, "", "#e8e0cc"), '<text x="297" y="244" text-anchor="end" font-family="Georgia,serif" font-size="10.5" fill="').concat(LTINK, '">politiebureau</text>\n <text x="12" y="280" font-family="Georgia,serif" font-size="9.5" font-style="italic" fill="').concat(LTINK, '">rood = moordplek · geel = lantaarn 5</text></svg>');
+};
+TFEM && ["johanna", "lijsbeth", "klazina", "louisa", "emerentia", "geertruida", "josina"].forEach((n) => TFEM.add(n));
+function ltStars(cs) {
+  const n = cs.h.reduce((a, b) => a + b, 0) + cs.w.reduce((a, b) => a + b, 0);
+  return n === 0 ? 3 : n <= 2 ? 2 : 1;
+}
+function ltOpen(i) {
+  const c = LTCASES[i];
+  if (!c) return false;
+  return i === 0 || (LTS.c[LTCASES[i - 1].id] || {}).done;
+}
+function ltStrook(k) {
+  const A = "ABCDEFGHIJKLMNOPQRSTUVWXYZ";
+  return '<div class="lt-strook" aria-label="Schuifstrook"><div class="lt-sk"><button type="button" class="btn small" data-lk="-1" aria-label="Eén plaats terug">−</button><span>Schuif <b>'.concat(k, '</b></span><button type="button" class="btn small" data-lk="1" aria-label="Eén plaats verder">+</button></div><div class="lt-row"><i>geheim</i>').concat([...A].map((c) => "<span>".concat(c, "</span>")).join(""), '</div><div class="lt-row lt-pl"><i>gewoon</i>').concat([...A].map((c, j) => "<span>".concat(A[(j - k + 26) % 26], "</span>")).join(""), "</div></div>");
+}
+function ltPartHTML(c, i, cs, cur) {
+  const p = c.parts[i], solved = cs.p > i;
+  let h = '<section class="lt-part" id="ltp'.concat(i, '"><header class="lt-ph"><span>Deel ').concat(i + 1, " van ").concat(c.parts.length, "</span><h3>").concat(p.t, "</h3></header>");
+  if (p.img && LTIMG[p.img]) h += '<figure class="lt-fig">'.concat(LTIMG[p.img](), "</figure>");
+  h += '<div class="lt-text">'.concat(p.text, "</div>");
+  if (p.cipher) h += '<div class="lt-letter lt-cipher"><p>Hoofdinspecteur.</p><p>U hebt mijn brief bewaard, dat is netjes. Nu een spelletje. Weet u nog waar zij lag? Tel zoveel letters terug in het alfabet, en lees:</p><p class="lt-code">'.concat(p.cipher, '</p><p class="lt-sig">De Lantaarnman</p></div>');
+  if (p.after) h += '<div class="lt-text">'.concat(p.after, "</div>");
+  if (p.doc) h += '<div class="lt-doc">'.concat(/^lt[A-Z]/.test(p.doc) && LTDOC[p.doc] ? LTDOC[p.doc]() : p.doc, "</div>");
+  if (p.tool === "strook" && !solved) h += ltStrook(LTS.k || 0);
+  if (p.letters) h += '<div class="lt-letters">'.concat(p.letters.map(([l, t]) => '<div class="lt-letter"><b class="lt-ll">Brief '.concat(l, "</b><p>").concat(t, '</p><p class="lt-sig">De Lantaarnman</p></div>')).join(""), "</div>");
+  const q = p.q;
+  if (solved) {
+    h += '<div class="lt-q lt-ok"><p class="lt-qq">❧ '.concat(q.q, "</p><p><b>✓ ").concat(q.o[q.a], "</b></p><p>").concat(q.x, "</p></div>");
+  } else if (cur) {
+    const sh = cs.h[i];
+    h += '<div class="lt-q"><p class="lt-qq">❧ '.concat(q.q, '</p><div class="lt-opts">').concat(q.o.map((o, j) => '<button type="button" class="lt-opt" data-la="'.concat(j, '">').concat(o, "</button>")).join(""), "</div>").concat(cs.msg ? '<p class="lt-msg" role="status">'.concat(cs.msg, "</p>") : "").concat(sh ? q.h.slice(0, sh).map((t, j) => '<p class="lt-hint"><b>Hint '.concat(j + 1, ".</b> ").concat(t, "</p>")).join("") : "", '<div class="lt-qbar">').concat(sh < q.h.length ? '<button type="button" class="btn small" id="ltHint">Hint '.concat(sh + 1, " van ").concat(q.h.length, "</button>") : "").concat(cs.w[i] >= 3 ? '<button type="button" class="btn small" id="ltShow">Toon het antwoord</button>' : "", "</div></div>");
+  }
+  return h + "</section>";
+}
+function renderLantaarn() {
+  const P = $("pLantaarn");
+  if (!P) return;
+  if (!LTS.cur) {
+    const done = LTCASES.filter((c) => (LTS.c[c.id] || {}).done).length;
+    P.innerHTML = '<div class="lt-book"><div class="lt-cover">'.concat(LTIMG.cover(), '<h2>De Lantaarnmoorden</h2><p class="lt-sub">Moorddossiers · Grauwhaven 1891</p></div>\n  <div class="lt-paper"><p class="lt-drop">Het is de winter van 1891. Drie jaar na de laatste moord is de Lantaarnman terug in de mistige havenstad Grauwhaven. Samen met hoofdinspecteur Wolfaert en zijn speciale eenheid probeer je de waarheid te vinden voordat er meer slachtoffers vallen.</p>\n  <p>Tien zaken, elk in drie delen. Aan het eind van elk deel staat een vraag. Pas als je die goed hebt, lees je verder. Alles wat je ontdekt, komt in het <b>dossier</b>.</p>\n  <p class="lt-warn">Let op: dit boek bevat macabere details over moorden.</p>\n  <div class="lt-tabs"><button type="button" class="btn small" data-lv="dossier">📁 Dossier</button><button type="button" class="btn small" data-lv="notities">✎ Notities</button><span>').concat(done, " van 10 zaken opgelost</span></div>\n  ").concat(LTS.tab === "dossier" ? ltDossierHTML() : LTS.tab === "notities" ? ltNotesHTML() : "", '\n  <ol class="lt-toc">').concat(LTCASES.map((c, i) => {
+      const cs = LTS.c[c.id], op = ltOpen(i);
+      return '<li><button type="button" class="lt-tc" data-lc="'.concat(i, '" ').concat(op ? "" : "disabled", '><span class="lt-n">').concat(c.n, '</span><span class="lt-tt"><b>').concat(c.title, "</b><small>").concat(c.date, '</small></span><span class="lt-st">').concat(cs && cs.done ? "★".repeat(ltStars(cs)) + "☆".repeat(3 - ltStars(cs)) : cs && cs.p ? "deel ".concat(cs.p + 1, "/3") : op ? "Begin" : "🔒", "</span></button></li>");
+    }).join(""), "\n  ").concat(LTPLAN.slice(LTCASES.length - 2).map((t, j) => '<li><div class="lt-tc lt-lock"><span class="lt-n">'.concat(LTCASES.length + j + 1, '</span><span class="lt-tt"><b>').concat(t, '</b><small>in voorbereiding</small></span><span class="lt-st">🔒</span></div></li>')).join(""), "</ol></div></div>");
+  } else {
+    const i = LTS.cur - 1, c = LTCASES[i];
+    if (!c) {
+      LTS.cur = null;
+      ltSave();
+      return renderLantaarn();
+    }
+    const cs = ltCs(c.id);
+    let body = '<div class="lt-intro">'.concat(c.intro, "</div>");
+    for (let k = 0; k <= Math.min(cs.p, c.parts.length - 1); k++) body += ltPartHTML(c, k, cs, k === cs.p);
+    if (cs.done) body += '<section class="lt-part lt-end"><header class="lt-ph"><span>Einde van zaak '.concat(c.n, '</span><h3>Zaak gesloten</h3></header><div class="lt-text">').concat(c.end, '</div><p class="lt-stars" aria-label="').concat(ltStars(cs), ' van 3 sterren">').concat("★".repeat(ltStars(cs))).concat("☆".repeat(3 - ltStars(cs)), '</p><p class="lt-small">').concat(ltStars(cs) === 3 ? "Zonder hints en zonder fouten. Wolfaert knikt goedkeurend." : "Minder hints en fouten geeft meer sterren.", '</p><div class="lt-qbar">').concat(LTCASES[i + 1] ? '<button type="button" class="btn primary" data-lc="'.concat(i + 1, '">Verder met zaak ').concat(c.n + 1, "</button>") : c.n >= 10 ? '<p class="lt-small">❦ Einde van het boek ❦</p>' : '<p class="lt-small">Zaak '.concat(c.n + 1, " is nog in voorbereiding.</p>"), '<button type="button" class="btn small" id="ltHome">Inhoud</button></div></section>');
+    P.innerHTML = '<div class="lt-book"><div class="lt-bar"><button type="button" class="btn small" id="ltHome">← Inhoud</button><span>Zaak '.concat(c.n, " · ").concat(c.date, '</span><button type="button" class="btn small" data-lv="dossier">📁</button><button type="button" class="btn small" data-lv="notities">✎</button></div>\n  <div class="lt-paper"><p class="lt-kicker">Zaak ').concat(c.n, '</p><h2 class="lt-title">').concat(c.title, "</h2>").concat(LTS.tab === "dossier" ? ltDossierHTML() : LTS.tab === "notities" ? ltNotesHTML() : "").concat(body, "</div></div>");
+  }
+  ltWire(P);
+}
+function ltDossierHTML() {
+  const f = [];
+  LTCASES.forEach((c) => {
+    const cs = LTS.c[c.id];
+    if (!cs) return;
+    c.parts.forEach((p, i) => {
+      if (cs.p > i) (p.facts || []).forEach((t) => f.push([c.n, t]));
+    });
+  });
+  return '<div class="lt-dos"><h3>📁 Dossier Lantaarnman</h3>'.concat(f.length ? "<ul>".concat(f.map(([n, t]) => "<li><span>Zaak ".concat(n, "</span>").concat(t, "</li>")).join(""), "</ul>") : "<p>Nog leeg. Los het eerste deel op.</p>", '<h4>De eenheid en bekenden</h4><ul class="lt-cast">').concat(LTCAST.map(([n, r]) => "<li><b>".concat(n, "</b> · ").concat(r, "</li>")).join(""), '</ul><button type="button" class="btn small" data-lv="">Sluit</button></div>');
+}
+function ltNotesHTML() {
+  return '<div class="lt-dos"><h3>✎ Notities</h3><textarea id="ltNotes" rows="6" placeholder="Schrijf hier je vermoedens op…">'.concat((LTS.notes || "").replace(/</g, "&lt;"), '</textarea><button type="button" class="btn small" data-lv="">Sluit</button></div>');
+}
+function ltWire(P) {
+  P.querySelectorAll("[data-lc]").forEach((b) => b.onclick = () => {
+    LTS.cur = +b.dataset.lc + 1;
+    LTS.tab = "";
+    LTS.k = 0;
+    ltSave();
+    renderLantaarn();
+    P.scrollIntoView && window.scrollTo(0, 0);
+  });
+  P.querySelectorAll("#ltHome").forEach((b) => b.onclick = () => {
+    LTS.cur = null;
+    LTS.tab = "";
+    ltSave();
+    renderLantaarn();
+    window.scrollTo(0, 0);
+  });
+  P.querySelectorAll("[data-lv]").forEach((b) => b.onclick = () => {
+    LTS.tab = LTS.tab === b.dataset.lv ? "" : b.dataset.lv;
+    ltSave();
+    renderLantaarn();
+  });
+  const nt = $("ltNotes");
+  if (nt) nt.oninput = () => {
+    LTS.notes = nt.value;
+    ltSave();
+  };
+  P.querySelectorAll("[data-lk]").forEach((b) => b.onclick = () => {
+    LTS.k = ((LTS.k || 0) + +b.dataset.lk + 26) % 26;
+    ltSave();
+    const s = P.querySelector(".lt-strook");
+    if (s) {
+      s.outerHTML = ltStrook(LTS.k);
+      ltWire(P);
+    }
+  });
+  if (!LTS.cur) return;
+  const c = LTCASES[LTS.cur - 1], cs = ltCs(c.id), i = cs.p, p = c.parts[i];
+  if (!p) return;
+  const win = () => {
+    cs.p++;
+    cs.msg = "";
+    if (cs.p >= c.parts.length) cs.done = true;
+    ltSave();
+    renderLantaarn();
+    if (typeof mdSnd === "function") mdSnd("ding");
+    setTimeout(() => {
+      const e = $("ltp" + (cs.done ? i : cs.p)) || P.querySelector(".lt-end");
+      if (e && e.scrollIntoView) e.scrollIntoView({ behavior: "smooth", block: "start" });
+    }, 60);
+  };
+  P.querySelectorAll("[data-la]").forEach((b) => b.onclick = () => {
+    if (+b.dataset.la === p.q.a) win();
+    else {
+      cs.w[i]++;
+      cs.msg = ["Nee, dat klopt niet. Lees nog eens goed.", "Ook niet. Kijk naar de tijden en de details.", "Weer mis. Neem een hint, of laat het antwoord zien."][Math.min(cs.w[i] - 1, 2)];
+      ltSave();
+      renderLantaarn();
+      if (typeof mdSnd === "function") mdSnd("buzz");
+      const q = P.querySelector(".lt-q:not(.lt-ok)");
+      if (q) {
+        q.classList.add("lt-shake");
+        q.scrollIntoView && q.scrollIntoView({ block: "center" });
+      }
+    }
+  });
+  const hb = $("ltHint");
+  if (hb) hb.onclick = () => {
+    cs.h[i]++;
+    ltSave();
+    renderLantaarn();
+    const q = P.querySelector(".lt-q:not(.lt-ok)");
+    if (q && q.scrollIntoView) q.scrollIntoView({ block: "center" });
+  };
+  const sb = $("ltShow");
+  if (sb) sb.onclick = () => {
+    cs.h[i] = Math.max(cs.h[i], p.q.h.length);
+    win();
+  };
+}
 function renderPanes() {
   const t = st.tab || "zaak";
   if (GHIDE.has(game)) {
@@ -21929,6 +22699,8 @@ function renderPanes() {
   if (g === "echt") renderEcht();
   $("pArchief").hidden = g !== "archief";
   if (g === "archief") renderArchief();
+  $("pLantaarn").hidden = g !== "lantaarn";
+  if (g === "lantaarn") renderLantaarn();
   if (g === "verhoor" && !$("pVerhoor").innerHTML) renderVerhoor();
   if (g === "casino" && !$("pCasino").innerHTML) renderCasino();
   if (g === "team" && !$("pTeam").innerHTML) renderTeam();
@@ -22210,7 +22982,7 @@ function start(data) {
 }
 ((_b = (_a = window.claude) == null ? void 0 : _a.hot) == null ? void 0 : _b.ready) ? window.claude.hot.ready(start) : start((_e = (_d = (_c = window.claude) == null ? void 0 : _c.hot) == null ? void 0 : _d.data) != null ? _e : {});
 </script>
-<script>const APPV = "20261201192909";
+<script>const APPV = "20261202114942";
 if ("serviceWorker" in navigator) {
   addEventListener("load", () => navigator.serviceWorker.register("sw.js").catch(() => {
   }));

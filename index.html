@@ -3523,6 +3523,238 @@ Object.assign(SIMG, {
     ]
   }
 });
+if (!PP.kerstboom) PP.kerstboom = (k) => "".concat(R(-5, -34, 10, 14, PK.K), '<path d="M0 -150L-28 -108H-14L-44 -70H-22L-60 -30H60L22 -70H44L14 -108H28Z" fill="').concat(PK.D, '"/><path d="M0 -150L-28 -108H-14L-44 -70H-22L-60 -30H0Z" fill="').concat(PK.K, '" opacity=".35"/>').concat(k ? '<path d="M-22 -28Q-28 0 0 0Q28 0 22 -28Z" fill="'.concat(PK.L, '"/><path d="M-22 -22H22M-24 -12H24" stroke="').concat(PK.M, '" stroke-width="1.5"/>') : R(-5, -22, 10, 22, PK.K));
+if (!PP.netmachine) PP.netmachine = () => "".concat(R(-62, -40, 6, 40, PK.K)).concat(R(4, -40, 6, 40, PK.K), '<path d="M-90 -118L14 -82V-58L-90 -22Z" fill="').concat(PK.M, '"/><path d="M-90 -118L14 -82M-90 -22L14 -58" stroke="').concat(PK.K, '" stroke-width="3"/>').concat(R(12, -86, 8, 32, PK.K), '<circle cx="-30" cy="-118" r="13" fill="').concat(PK.P, '"/><circle cx="-30" cy="-118" r="4" fill="').concat(PK.K, '"/>').concat(R(20, -80, 92, 20, PK.D, 'rx="10"'), '<path d="M112 -70L130 -70" stroke="').concat(PK.D, '" stroke-width="4"/>').concat([...Array(7)].map((_, i) => '<path d="M'.concat(26 + i * 12, " -80L").concat(38 + i * 12, " -60M").concat(38 + i * 12, " -80L").concat(26 + i * 12, ' -60" stroke="').concat(PK.P, '" stroke-width="1.1"/>')).join(""));
+if (!PP.trekker) PP.trekker = () => "".concat(R(-20, -74, 92, 38, PK.M, 'rx="4"')).concat(R(-72, -124, 60, 74, PK.D)).concat(R(-64, -116, 44, 36, PK.P, 'opacity=".75"')).concat(R(44, -100, 6, 26, PK.K), '<circle cx="-42" cy="-36" r="36" fill="').concat(PK.K, '"/><circle cx="-42" cy="-36" r="15" fill="').concat(PK.L, '"/><circle cx="50" cy="-21" r="21" fill="').concat(PK.K, '"/><circle cx="50" cy="-21" r="8" fill="').concat(PK.L, '"/>');
+if (!PP.papiermolen) PP.papiermolen = () => "".concat(R(-110, -92, 132, 92, PK.M), '<path d="M-118 -92L-44 -142L30 -92Z" fill="').concat(PK.K, '"/>').concat(R(-92, -72, 20, 26, PK.P)).concat(R(-40, -72, 20, 26, PK.P)).concat(R(-66, -38, 22, 38, PK.D), '<text x="-44" y="-100" text-anchor="middle" font-size="6.5" font-family="Georgia,serif" fill="').concat(PK.W, '" letter-spacing="1">1752</text>').concat(R(22, -12, 104, 12, PK.K, 'opacity=".6"'), '<circle cx="74" cy="-52" r="46" fill="none" stroke="').concat(PK.D, '" stroke-width="6"/>').concat([...Array(12)].map((_, i) => {
+  const a = i * Math.PI / 6, c = Math.cos(a), s = Math.sin(a);
+  return '<path d="M74 -52L'.concat((74 + 46 * c).toFixed(1), " ").concat((-52 + 46 * s).toFixed(1), '" stroke="').concat(PK.D, '" stroke-width="2.5"/><path d="M').concat((74 + 40 * c).toFixed(1), " ").concat((-52 + 40 * s).toFixed(1), "L").concat((74 + 54 * c).toFixed(1), " ").concat((-52 + 54 * s).toFixed(1), '" stroke="').concat(PK.K, '" stroke-width="5"/>');
+}).join(""), '<circle cx="74" cy="-52" r="7" fill="').concat(PK.K, '"/>');
+if (!PP.schepraam) PP.schepraam = (t) => "".concat(R(-80, -112, 160, 112, PK.D, 'rx="3"')).concat(R(-70, -102, 140, 92, PK.W)).concat([...Array(9)].map((_, i) => '<path d="M'.concat(-56 + i * 14, ' -102V-10" stroke="').concat(PK.P, '" stroke-width="1"/>')).join(""), '<path d="M0 -62C-10 -88 -42 -90 -36 -66C-42 -46 -12 -48 0 -62C12 -48 42 -46 36 -66C42 -90 10 -88 0 -62ZM0 -78V-42" fill="none" stroke="').concat(PK.M, '" stroke-width="2.2"/><text x="0" y="-22" text-anchor="middle" font-size="11" font-family="Georgia,serif" fill="').concat(PK.M, '" letter-spacing="1.5">').concat(t || "", "</text>");
+if (!PP.spiegelkrijt) PP.spiegelkrijt = (t, sz) => '<g transform="scale(-1 1)">'.concat(PP.chalk(t, sz), "</g>");
+CASES.push(
+  {
+    id: "kerstboom",
+    title: "Groen van nijd",
+    level: "Gemiddeld",
+    blurb: "Op de drukste zaterdag van het jaar ligt de oude kweker van een kerstbomenkwekerij dood in de netloods. Een uur eerder hing hij een kaartje aan de boom van Inspecteur Snoek.",
+    intro: "Op de zandgrond bij Bramelo ligt kerstbomenkwekerij De Groene Punt. Rij na rij staan er dennen en sparren, van klein tot reusachtig. Op de tweede zaterdag van december is het hier altijd het drukst. Er staat een koffiekraam, een koor zingt kerstliedjes en de parkeerplaats staat vol. Inspecteur Snoek komt een boom kopen: een Nordmann met kluit, want die kan hij na de kerst in zijn tuin planten. Oprichter Andries Boerema, 71 jaar, helpt hem zelf. Hij hangt een kartonnen kaartje aan de boom en kijkt even om zich heen. ‘Voor thuis,’ zegt hij zacht. ‘Niet hier lezen.’",
+    ch: [
+      {
+        t: "Een kaartje aan de boom",
+        story: "Op de voorkant van het kaartje staat de prijs: € 89. Op de achterkant staan letters die nergens op lijken. Daaronder staat in potlood: ‘A wordt Z. Zoals in de spiegel. A.’",
+        doc: () => '<p class="code">'.concat(atbashS("DE KLUITEN ZIJN NEP"), "</p><p>A ⇄ Z</p>"),
+        q: "Wat is er volgens Andries nep?",
+        ans: ["KLUIT"],
+        hints: ["A wordt Z: kijk bij het spiegelalfabet in het handboek.", "Het spiegelalfabet draait het alfabet om. W wordt D, en V wordt E."],
+        sol: "Met het spiegelalfabet staat er: DE KLUITEN ZIJN NEP.",
+        after: "Een kluitboom wordt met wortels en al uit de grond gestoken. De wortels zitten in een bal aarde, de kluit, in een zak van jute. Een gezaagde boom heeft geen wortels meer en gaat na de kerst dood. Een kluitboom kost hier € 89, een gezaagde boom € 39. Snoek drinkt een beker koffie bij de kraam van Ciska Altena. Om 14:10 rent seizoenskracht Brian Calis naar buiten. ‘Andries!’ roept hij. ‘In de netloods!’ Andries ligt naast de netmachine. Iemand heeft hem met de achterkant van een kapbijl op zijn hoofd geslagen. Hij leeft niet meer. De kapbijl ligt tussen de dennennaalden."
+      },
+      {
+        t: "De netmachine",
+        story: "In de netloods gaat elke verkochte boom door de netmachine: een grote trechter die er een net omheen trekt, zodat de boom in een auto past. Andries pakte vanmiddag zelf in, boom na boom, zonder te stoppen. Toen hij viel, stopte het inpakken. Op het krijtbord staat zijn lijstje.",
+        doc: "<table><tr><th>Netmachine</th><th></th></tr><tr><td>Nieuwe rol net om (krijtbord)</td><td>13:40</td></tr><tr><td>Lengte van een nieuwe rol</td><td>250 meter</td></tr><tr><td>Net per boom</td><td>1,5 meter</td></tr><tr><td>Tempo van Andries</td><td>2 bomen per minuut</td></tr><tr><td>Nog op de rol (Snoek meet)</td><td>205 meter</td></tr></table>",
+        q: "Hoe laat viel Andries? (bijvoorbeeld 13:45)",
+        ans: ["1355"],
+        hints: ["Hoeveel meter net is er sinds 13:40 gebruikt? En voor hoeveel bomen is dat genoeg?", "250 − 205 = 45 meter. Bij 1,5 meter per boom zijn dat 30 bomen. Hoe lang doet Andries daarover?"],
+        sol: "250 − 205 = 45 meter net. 45 : 1,5 = 30 bomen. Bij 2 bomen per minuut is dat 15 minuten. 13:40 + 15 minuten = 13:55.",
+        after: "Om 13:55 viel Andries. Van 13:45 tot 14:05 zong het koor naast de koffiekraam. Ciska schonk daar koffie, en veertig mensen stonden erbij, Snoek ook. Cobie Cremers zat in de kassahut: op de bonnen staan verkopen om 13:54 en om 13:57. Drie mensen waren nergens te zien. Bedrijfsleider Bettina Breukelaar, het nichtje van Andries, zegt dat ze in het kantoor zat. Brian zegt dat hij pauze hield achter de loods. En veldchef Adrie Bakels zegt dat hij met de trekker bomen rooide op het Achterveld, helemaal achter op het terrein. Ciska fluistert: ‘Bettina wil de grond verkopen, aan een projectontwikkelaar. Andries wilde daar niets van weten. Vanochtend schreeuwden ze tegen elkaar.’"
+      },
+      {
+        t: "Onder het jute",
+        story: "Snoek snijdt de kluit open van een boom die klaarstaat voor verkoop. Er zitten geen wortels in, alleen een stuk gezaagde stam in een hoop potgrond. Achter in de loods, onder de rollen jute, liggen lege zakken potgrond. In het kantoor vindt Snoek de factuur. In de jas van Andries zit een briefje.",
+        doc: '<table><tr><th>Factuur potgrond</th><th></th></tr><tr><td>Aantal pallets</td><td>3</td></tr><tr><td>Zakken per pallet</td><td>50</td></tr><tr><td>Inhoud per zak</td><td>40 liter</td></tr><tr><td>Afleveradres</td><td>schuur Achterveld</td></tr></table><p style="margin-top:10px;font-style:italic">Briefje van Andries: ‘Eén nepkluit = een zak jute + een stuk stam + 20 liter potgrond.’</p>',
+        q: "Hoeveel nepkluiten kun je maken met de potgrond van de factuur?",
+        ans: ["300"],
+        hints: ["Hoeveel zakken potgrond zijn er besteld? En hoeveel liter is dat samen?", "3 × 50 = 150 zakken. 150 × 40 = 6.000 liter. Voor één nepkluit is 20 liter nodig."],
+        sol: "3 × 50 = 150 zakken van 40 liter: samen 6.000 liter. 6.000 : 20 = 300 nepkluiten.",
+        after: "Een kwekerij die alles in de grond kweekt, heeft geen potgrond nodig. Toch werd er genoeg bezorgd voor 300 nepkluiten, bij de schuur op het Achterveld. Volgens de kassa zijn er dit seizoen 300 kluitbomen verkocht. En op het Achterveld zijn 300 echte kluitbomen gerooid. Waar zijn die gebleven? Snoek loopt naar het Achterveld. Op de deur van de schuur staat iets met krijt."
+      },
+      {
+        t: "De schuurdeur",
+        story: "Het krijt is nog vers. Boven de letters staat een pijltje met een 3 erbij. Op de grond voor de schuur staan diepe sporen van een vrachtwagen.",
+        doc: () => '<p class="code">'.concat(caesar("VANDAAG DRIE UUR HONDERD STUKS", 3), "</p><p>→ 3</p>"),
+        q: "Hoe laat komt de vrachtwagen?",
+        ans: ["DRIE", "1500", "300", "3UUR"],
+        hints: ["Kijk bij de verschuifcode in het handboek. Het pijltje zegt hoeveel plaatsen er geschoven is.", "Elke letter is 3 plaatsen opgeschoven. Schuif dus 3 plaatsen terug: Y wordt V, en D wordt A."],
+        sol: "Met de verschuifcode, 3 plaatsen terug, staat er: VANDAAG DRIE UUR HONDERD STUKS.",
+        after: "Om drie uur rijdt er een vrachtwagen het Achterveld op. Chauffeur Bjorn Clement schrikt als hij Snoek ziet. ‘Ik kom honderd kluitbomen halen,’ zegt hij. ‘Voor een tuincentrum over de grens. Dit is mijn derde rit. Ik betaal contant, € 52 per boom, aan de man die hier staat.’ In de schuur staan honderd echte kluitbomen klaar, met wortels en al. In de telefoon van Bjorn staat de verkoper als ‘A. Groene Punt’. A. Dat kan Andries zijn. Of Adrie. ‘Ik heb hem nooit goed gezien,’ zegt Bjorn. ‘Hij had altijd een muts op.’ Adrie haalt zijn schouders op. ‘Dan was het Andries zelf. De kwekerij heeft schulden.’"
+      },
+      {
+        t: "De trekker",
+        story: "Adrie blijft erbij. ‘Ik zat de hele middag op de trekker, op het Achterveld. De motor heb ik sinds zeven uur vanochtend niet uitgezet, behalve in de lunchpauze, van twaalf tot half een.’ De trekker heeft een urenteller. Die telt alleen als de motor draait. Op een briefje in de cabine schrijft Adrie elke ochtend de stand op. Snoek leest de teller af om half vier. De motor draait nog.",
+        doc: "<table><tr><th>Urenteller trekker</th><th></th></tr><tr><td>Om 07:00 (briefje van Adrie)</td><td>3.126,0 uur</td></tr><tr><td>Nu, om 15:30</td><td>3.133,5 uur</td></tr></table>",
+        q: "Hoeveel minuten stond de motor nog meer stil dan Adrie zegt?",
+        ans: ["30", "HALFUUR"],
+        hints: ["Hoeveel uur zit er tussen 07:00 en 15:30? Haal de lunchpauze eraf.", "Volgens Adrie draaide de motor dus 8 uur. Op de teller staat 3.133,5 − 3.126,0 = 7,5 uur."],
+        sol: "Van 07:00 tot 15:30 is 8,5 uur. Zonder de lunchpauze is dat 8 uur. Op de teller staat maar 7,5 uur bij. De motor stond dus nog een half uur stil: 30 minuten.",
+        after: "Een half uur zonder trekker. Van het Achterveld naar de netloods is het tien minuten lopen. Adrie kijkt weg. ‘Dan heb ik even koffie gehaald. Vergeten.’ Maar Ciska heeft hem niet gezien bij de kraam. Bettina en Brian kunnen ook niet bewijzen waar ze waren. Snoek zet ze alle drie bij elkaar, met Cobie van de kassa erbij."
+      },
+      {
+        t: "Wie was er in de loods?",
+        story: "Om 13:55 was er precies één van de drie in de netloods: Bettina, Brian of Adrie. Snoek vraagt het aan iedereen.",
+        doc: '<ul><li>Bettina: ‘Brian was in de loods.’</li><li>Brian: ‘Bettina was in de loods.’</li><li>Adrie: ‘Ik was niet in de loods.’</li><li>Cobie: ‘Bettina was niet in de loods.’</li></ul><p style="margin-top:10px"><b>Precies één van hen spreekt de waarheid.</b></p>',
+        q: "Wie was er om 13:55 in de netloods?",
+        ans: ["ADRIE", "BAKELS"],
+        hints: ["Probeer het één voor één. Stel dat Bettina in de loods was: welke uitspraken zijn dan waar?", "Als Bettina er was, spreken Brian en Adrie de waarheid. Als Brian er was, spreken Bettina, Adrie en Cobie de waarheid. Er mag maar één ware uitspraak zijn."],
+        sol: "Was Bettina er, dan spreken Brian en Adrie de waarheid: dat zijn er twee. Was Brian er, dan spreken Bettina, Adrie en Cobie de waarheid: dat zijn er drie. Was Adrie er, dan liegen Bettina, Brian en Adrie, en spreekt alleen Cobie de waarheid. Precies één. Adrie was in de loods.",
+        after: "Bettina wordt rood. ‘Ik zei Brian omdat ik hem niet vertrouw,’ zegt ze. ‘Hij werkt hier pas drie weken.’ Brian kijkt naar de grond. ‘Ik had gehoord dat ze ruzie had met Andries.’ Adrie lacht. ‘Allemaal leugens. Ik was op het veld.’ Snoek loopt terug naar de netloods. De wanden zijn van doorzichtig plastic, beslagen van de kou. Aan de buitenkant ziet hij iets wat hij eerst niet zag."
+      },
+      {
+        t: "Op het plastic",
+        story: "Vlak boven de plek waar Andries lag, heeft iemand met een vinger in het beslagen plastic geschreven. Andries leefde nog even na de klap. Hij schreef aan de binnenkant. Snoek leest het van buiten.",
+        doc: '<div style="text-align:center"><p class="code" style="display:inline-block;transform:scaleX(-1);font-size:34px;font-size:clamp(22px,7vw,34px);letter-spacing:.12em">ADRIE</p></div>',
+        q: "Welke naam schreef Andries op het plastic?",
+        ans: ["ADRIE"],
+        hints: ["Van buiten zie je het schrift andersom. Kijk bij spiegelschrift in het handboek.", "Lees van rechts naar links, en draai elke letter om. Let op: Andries en Adrie lijken op elkaar. Tel de letters."],
+        sol: "Het is spiegelschrift. Van binnen gelezen staat er: ADRIE.",
+        after: "Met zijn laatste kracht schreef Andries de naam van zijn veldchef. In de cabine van de trekker vindt Snoek een gebreide muts en een envelop met € 10.400 in briefjes van vijftig. Dat is precies twee ritten van honderd bomen, voor € 52 per boom. Snoek vraagt iedereen naar de netloods te komen."
+      },
+      {
+        t: "De ontknoping",
+        story: "Tussen de ingepakte bomen, naast de stille netmachine, slaat Snoek zijn notitieboekje open.",
+        doc: "<ul><li>Andries viel om 13:55.</li><li>Ciska stond bij het koor, Cobie zat in de kassahut.</li><li>In de kluiten zit potgrond. Er werd genoeg bezorgd voor 300 nepkluiten, bij de schuur op het Achterveld.</li><li>De echte kluitbomen gingen contant naar een tuincentrum over de grens, voor € 52 per stuk.</li><li>De trekker van Adrie stond een half uur langer stil dan hij zegt.</li><li>Om 13:55 was Adrie in de loods.</li><li>Op het plastic staat in spiegelschrift: ADRIE.</li></ul>",
+        q: "Wie vermoordde Andries Boerema?",
+        ans: ["ADRIE", "BAKELS"],
+        hints: ["Wie werkte er bij de schuur op het Achterveld, waar de potgrond werd bezorgd?", "Wiens alibi klopt niet?"],
+        sol: "Veldchef Adrie Bakels verkocht de echte kluitbomen contant en maakte nepkluiten met potgrond. Zijn trekker stond een half uur stil, hij was om 13:55 in de loods, en Andries schreef zijn naam op het plastic.",
+        after: ""
+      }
+    ],
+    culprit: "‘Het was <b>veldchef Adrie Bakels</b>, met de <b>kapbijl</b>, in de <b>netloods</b>!’",
+    epilogue: "‘Adrie,’ zegt Inspecteur Snoek, ‘u rooide dit najaar 300 echte kluitbomen op het Achterveld. Maar ze kwamen nooit in de verkoop. U verkocht ze aan een tuincentrum over de grens, contant, voor € 52 per stuk. In de schuur maakte u nepkluiten: een stuk gezaagde stam in een zak jute vol potgrond. De klanten betaalden € 89 voor een boom die na de kerst doodgaat. Maar Andries kweekt hier al vijftig jaar bomen. Hij voelde aan de kluit dat er iets niet klopte. Vanmiddag zei hij u dat hij naar mij ging. U zette de motor van de trekker uit en liep naar de netloods, terwijl iedereen bij het koor stond. U pakte de kapbijl en sloeg. Om 13:55 stopte de netmachine. Daarna liep u terug naar uw trekker. Maar Andries leefde nog lang genoeg om uw naam op het plastic te schrijven.’ Adrie trekt zijn muts over zijn oren en zegt niets meer. Alle klanten krijgen hun geld terug, of een echte kluitboom. Bettina verkoopt de grond niet. En in januari staat er in de tuin van Inspecteur Snoek een Nordmann, met wortels en al."
+  },
+  {
+    id: "papiermolen",
+    title: "Tegen het licht",
+    level: "Gevorderd",
+    blurb: "Op Molendag ligt de meester-schepper van een oude papiermolen in het water onder het rad. Die ochtend gaf ze Inspecteur Snoek een vel papier met een watermerk.",
+    intro: "Aan de Vlinderbeek, even buiten Aaldersveen, staat papiermolen De Witte Vlinder. Sinds 1752 drijft het waterrad hier de machines aan, en wordt er papier gemaakt, vel voor vel, met de hand. Eén keer per jaar is het Molendag. Dan staan er kraampjes op het erf, draait de hollander, de grote kuip waarin oude lappen tot pulp worden gemalen, en schept meester-schepper Clazien Bonsma papier voor de bezoekers. Inspecteur Snoek kijkt toe hoe ze een houten raam met koperdraad door de pulp haalt. Na afloop geeft ze hem een vel dat ze die ochtend gemaakt heeft. ‘Thuis tegen het licht houden,’ zegt ze. ‘Hier kijken te veel mensen mee.’",
+    ch: [
+      {
+        t: "Het watermerk",
+        story: "Een watermerk ontstaat door koperdraad op het schepraam. Waar de draad zit, wordt het papier dunner, en tegen het licht zie je dat. Snoek houdt het vel toch even omhoog. In het watermerk staan stippen en streepjes, en een klein vlindertje.",
+        doc: () => '<p class="code" style="letter-spacing:.06em">'.concat(["HET", "JAARTAL", "LIEGT"].map((w) => [...w].map((c) => MORSE[c]).join(" &nbsp; ")).join(" &nbsp;/&nbsp; "), "</p>"),
+        q: "Wat liegt er volgens Clazien?",
+        ans: ["JAARTAL"],
+        hints: ["Stippen en streepjes: kijk bij morse in het handboek.", "Een stip is kort, een streep is lang. ···· is een H, en · is een E. De schuine streep staat tussen twee woorden."],
+        sol: "In morse staat er: HET JAARTAL LIEGT.",
+        after: "In de hal hangt het pronkstuk van de molen in een vitrine: de oprichtingsakte van De Witte Vlinder, uit 1752. De stichting kocht hem vorig jaar voor € 18.000 van antiquair Cyril Bikker uit Aaldersveen. Cyril staat vandaag met een kraam vol oude kaarten op het erf. Om 14:45 gilt rondleider Celia Castelijn bij het waterrad. Clazien ligt in de molenkolk, het diepe water onder het rad. Haar mouw zit vast aan de hefboom van de schuif, het luik dat het water naar het rad laat stromen. Toen ze viel, trok ze de schuif dicht, en het rad stond stil. Op haar schouders zitten blauwe plekken. ‘Ze is geduwd,’ zegt de dokter. ‘En ze kon niet zwemmen.’"
+      },
+      {
+        t: "Het waterrad",
+        story: "Het waterrad drijft de hollander aan. Molenaar Alko Ardesch houdt in een logboek bij hoe hard het draait. Aan de as zit een teller die elke omwenteling telt. Voor zijn demonstratie bij de hollander zette Alko de schuif tien minuten lang wijder open.",
+        doc: "<table><tr><th>Logboek waterrad</th><th></th></tr><tr><td>Teller om 14:00</td><td>25.360</td></tr><tr><td>14:00 tot 14:10</td><td>6 omwentelingen per minuut</td></tr><tr><td>14:10 tot 14:20 (schuif wijd open)</td><td>9 omwentelingen per minuut</td></tr><tr><td>Vanaf 14:20</td><td>weer 6 omwentelingen per minuut</td></tr><tr><td>Teller nu, rad stil</td><td>25.540</td></tr></table>",
+        q: "Hoe laat stond het rad stil? (bijvoorbeeld 14:15)",
+        ans: ["1425"],
+        hints: ["Hoeveel omwentelingen maakte het rad in totaal? En hoeveel daarvan tussen 14:00 en 14:20?", "Samen 25.540 − 25.360 = 180. Tot 14:10: 10 × 6 = 60. Van 14:10 tot 14:20: 10 × 9 = 90. Hoeveel blijven er over?"],
+        sol: "25.540 − 25.360 = 180 omwentelingen. Tot 14:10 waren het er 60, tot 14:20 nog 90: samen 150. De laatste 30 gingen weer met 6 per minuut: 5 minuten. Het rad stond stil om 14:25.",
+        after: "Om 14:25 viel Clazien in de kolk. Alko stond van 14:10 tot 14:40 bij de hollander, met dertig bezoekers om zich heen. Toen het rad stilviel, dacht hij dat er een tak tussen zat. Celia gaf een rondleiding op de droogzolder, met een groep van twaalf. Drie mensen waren alleen. Voorzitter Berber Coppens van de stichting zat in het kantoor. Boekrestaurator Aris Commandeur, die zijn atelier in het oude koetshuis van de molen huurt, zegt dat hij aan een boekband werkte. En Cyril Bikker was niet bij zijn kraam: dat zegt de vrouw van de kraam ernaast. ‘Ik zocht een toilet,’ zegt Cyril. Celia vertelt dat Berber en Clazien vanochtend ruzie hadden in het kantoor. ‘Over de akte,’ zegt ze."
+      },
+      {
+        t: "De akte",
+        story: "Berber geeft het toe. ‘Clazien zei dat de akte vals was. Ik heb hem zelf gekocht, voor heel veel geld. Weet u wat dat betekent voor de stichting?’ Snoek haalt de akte uit de vitrine en houdt hem tegen het licht. In het watermerk staat een vlinder, met een jaartal in Romeinse cijfers.",
+        doc: '<p class="code" style="letter-spacing:.12em">MDCCLXXXIX</p><table style="margin-top:10px"><tr><th>Oprichtingsakte</th><th></th></tr><tr><td>Datum in de tekst</td><td>3 mei 1752</td></tr><tr><td>Gekocht van</td><td>C. Bikker, antiquair</td></tr></table>',
+        q: "Welk jaartal staat er in het watermerk?",
+        ans: ["1789"],
+        hints: ["Kijk bij Romeinse cijfers in het handboek.", "M = 1000, D = 500, CC = 200, L = 50 en XXX = 30. Wat betekent IX aan het eind?"],
+        sol: "M + D + CC + L + XXX + IX = 1000 + 500 + 200 + 50 + 30 + 9 = 1789. Een akte uit 1752 kan niet op papier staan dat pas in 1789 of later gemaakt is. De akte is vals.",
+        after: "Het schepraam met de vlinder en MDCCLXXXIX is van de molen zelf. Het hangt in een vitrine in de schepkamer. Het oudste raam, van 1752, is al honderd jaar zoek. Wie de akte maakte, gebruikte dus het raam van De Witte Vlinder. ‘Ik kocht de akte van een man die op mijn advertentie reageerde,’ zegt Cyril. ‘Ik ben ook bedrogen.’ In de schort van Clazien zit een nat notitieboekje. Op de laatste bladzijde staat een rij letters. Erboven staat: ‘Tel tot vier.’"
+      },
+      {
+        t: "Tel tot vier",
+        story: "Clazien schreef haar boekje altijd vol met recepten voor pulp en kleur. Deze bladzijde is anders. De inkt is een beetje uitgelopen, maar de letters zijn nog te lezen.",
+        doc: () => '<p class="code" style="font-size:20px;font-size:clamp(14px,4.2vw,20px)">'.concat(everyNth("KIJK IN DE VILTKIST", 4), "</p>"),
+        q: "Waar moet Snoek gaan kijken?",
+        ans: ["VILTKIST"],
+        hints: ["Kijk bij ‘elke zoveelste letter’ in het handboek.", "Lees alleen de 4e, de 8e, de 12e letter, enzovoort. Spaties tellen niet mee."],
+        sol: "Elke vierde letter samen: KIJK IN DE VILTKIST.",
+        after: "In de schepkamer staat een grote kist met vilten: de wollen lappen waarop de natte vellen worden gelegd. Helemaal onderin ligt een pak in bruin papier. Er zitten lege vellen in, vergeeld en vol vlekjes, alsof ze heel oud zijn. In elk vel zit de vlinder met MDCCLXXXIX. Op het pak zit een briefje van Clazien: ‘Gevonden op de droogzolder, achter de balken. 2 november.’"
+      },
+      {
+        t: "Het pak",
+        story: "Het schepraam van 1789 mag maar één keer per jaar gebruikt worden: op Molendag, waar iedereen bij is. In het molenboek staat dat er vandaag 40 vellen mee geschept zijn, en vorig jaar ook 40. Die liggen allemaal in de winkel. Snoek weegt het pak en meet een vel.",
+        doc: "<table><tr><th>Het pak uit de viltkist</th><th></th></tr><tr><td>Gewicht, zonder het bruine papier</td><td>4,5 kilo</td></tr><tr><td>Formaat van één vel</td><td>50 × 40 centimeter</td></tr><tr><td>Zwaarte van het papier</td><td>150 gram per vierkante meter</td></tr></table>",
+        q: "Hoeveel vellen zitten er in het pak?",
+        ans: ["150"],
+        hints: ["Hoeveel vierkante meter is één vel van 50 bij 40 centimeter?", "50 × 40 cm is 0,5 × 0,4 meter = 0,2 vierkante meter. Hoeveel gram weegt één vel dan?"],
+        sol: "Eén vel is 0,5 × 0,4 = 0,2 m². Bij 150 gram per m² weegt het 30 gram. 4,5 kilo is 4.500 gram, en 4.500 : 30 = 150 vellen.",
+        after: "Iemand heeft in het geheim 150 vellen geschept met het raam van 1789: genoeg voor tientallen valse aktes, brieven en kaarten. Daarvoor heb je de sleutel van de vitrine nodig, warme pulp uit de hollander en een avond zonder pottenkijkers. ‘De sleutel hangt in het kantoor,’ zegt Alko. ‘Iedereen met een molensleutel kan erbij: Berber, Aris, Celia en ik.’ Berber wijst naar Cyril. ‘Hij handelt in oude papieren. Vraag het hem.’ Cyril haalt een schrift uit zijn kraam. ‘Ik heb niks te verbergen. Hier staat alles in.’"
+      },
+      {
+        t: "Het kasboek van Cyril",
+        story: "Cyril kocht de akte van een man die hij niet kende. ‘Hij belde met een verborgen nummer,’ zegt hij. ‘We spraken af op het station. Hij had een pet diep over zijn ogen. Ik heb hem contant betaald.’ In zijn kasboek staat hoe hij altijd rekent.",
+        doc: "<table><tr><th>Kasboek · oprichtingsakte</th><th></th></tr><tr><td>Verkocht aan Stichting De Witte Vlinder</td><td>€ 18.000</td></tr><tr><td>Mijn deel</td><td>25% van de verkoopprijs</td></tr><tr><td>Lijst en glas, door mij betaald</td><td>€ 300, gaat af van het deel van de leverancier</td></tr><tr><td>Contant aan de leverancier</td><td>?</td></tr></table>",
+        q: "Hoeveel euro kreeg de leverancier contant?",
+        ans: ["13200"],
+        hints: ["Reken eerst uit hoeveel 25% van € 18.000 is.", "25% van € 18.000 is € 4.500. Dan blijft er € 13.500 over. Wat moet daar nog af?"],
+        sol: "25% van € 18.000 is € 4.500. € 18.000 − € 4.500 = € 13.500. Daar gaat de lijst van € 300 nog af: € 13.200.",
+        after: "Berber schrikt. ‘€ 13.200? Vorig jaar in december betaalde Aris al zijn achterstallige huur van het koetshuis aan de stichting. Contant, in een envelop. Het was precies € 13.200. Ik dacht: hij heeft een goed jaar gehad.’ Aris wordt bleek. ‘Toeval,’ zegt hij. ‘Ik had een erfenis.’ Snoek wil weten wie er om 14:25 bij het waterrad was."
+      },
+      {
+        t: "Bij het waterrad",
+        story: "Om 14:25 was er precies één van de drie bij het waterrad: Berber, Aris of Cyril. Alko kon vanuit de hollanderzaal door een raampje naar buiten kijken. Snoek vraagt het aan iedereen.",
+        doc: '<ul><li>Berber: ‘Ik was niet bij het rad.’</li><li>Aris: ‘Cyril was bij het rad.’</li><li>Cyril: ‘Aris was bij het rad.’</li><li>Alko: ‘Cyril was niet bij het rad.’</li></ul><p style="margin-top:10px"><b>Precies één van hen liegt.</b></p>',
+        q: "Wie was er om 14:25 bij het waterrad?",
+        ans: ["ARIS", "COMMANDEUR"],
+        hints: ["Aris en Cyril wijzen naar elkaar. Kunnen ze allebei de waarheid spreken?", "Er was maar één van de drie bij het rad, dus Aris en Cyril kunnen niet allebei gelijk hebben. Eén van hen is de leugenaar. Wat betekent dat voor Berber en Alko?"],
+        sol: "Aris en Cyril spreken elkaar tegen, dus één van hen liegt. Er is maar één leugenaar, dus Berber en Alko spreken de waarheid: Berber was er niet, en Cyril ook niet. Dan was Aris bij het rad. Cyril spreekt de waarheid en Aris liegt.",
+        after: "Alko zag Cyril om 14:25 door het raampje, in de rij voor de toiletten, met een kaart onder zijn arm. Aris blijft erbij: ‘Ik zat in mijn atelier. Er ligt een boek in de pers, kijk zelf maar.’ Maar Clazien had haar telefoon altijd bij zich, in een plastic zakje in haar schort, tegen het water. Celia heeft het zakje gevonden. Het is droog gebleven."
+      },
+      {
+        t: "Een berichtje",
+        story: "Op de telefoon staat een berichtje aan Snoek dat nooit verstuurd is. Het is begonnen om 14:24. Clazien had natte, koude vingers van de pulp. Op het kleine scherm raakte ze steeds de toets rechts naast de goede.",
+        doc: () => '<p class="code">'.concat(kbRight("HET IS ARIS HIJ IS HIER"), "</p><p>[ Q W E R T Y … ] →</p>"),
+        q: "Wie noemt Clazien in haar berichtje?",
+        ans: ["ARIS", "COMMANDEUR"],
+        hints: ["Kijk bij de toetsenbordcode in het handboek. Ze raakte steeds de toets rechts naast de goede.", "Neem voor elke letter de toets er links naast. J wordt H, R wordt E, Y wordt T."],
+        sol: "Met steeds de toets links ernaast staat er: HET IS ARIS HIJ IS HIER.",
+        after: "Om 14:24 zag Clazien Aris aankomen bij het rad. Ze kon haar berichtje niet meer versturen. Op de werkbank in het atelier van Aris staan een kan koude thee en een föhn: zo maak je nieuw papier geel en oud. In zijn prullenbak ligt een mislukte kaart van Aaldersveen, ‘anno 1760’. En aan de kapstok hangt een jas met natte mouwen. Snoek vraagt iedereen naar het waterrad te komen."
+      },
+      {
+        t: "De ontknoping",
+        story: "Het rad staat nog stil. Bij de molenkolk slaat Snoek zijn notitieboekje open.",
+        doc: "<ul><li>Clazien viel om 14:25 in de kolk.</li><li>Alko stond bij de hollander, Celia op de droogzolder.</li><li>De akte uit 1752 heeft een watermerk uit 1789.</li><li>Met het raam van de molen zijn in het geheim 150 vellen geschept.</li><li>De leverancier van de akte kreeg € 13.200 contant. Aris betaalde precies € 13.200 huur.</li><li>Om 14:25 was er maar één persoon bij het rad.</li><li>Om 14:24 schreef Clazien: JRY OD STOD JOK OD JORT.</li></ul>",
+        q: "Wie vermoordde Clazien Bonsma?",
+        ans: ["ARIS", "COMMANDEUR"],
+        hints: ["Wie had een molensleutel, en kreeg geld voor de valse akte?", "Wie noemde Clazien in haar laatste berichtje?"],
+        sol: "Boekrestaurator Aris Commandeur schepte in het geheim papier met het raam van 1789 en maakte de valse akte. Hij kreeg er € 13.200 voor, was om 14:25 bij het rad, en Clazien schreef zijn naam.",
+        after: ""
+      }
+    ],
+    culprit: "‘Het was <b>boekrestaurator Aris Commandeur</b>, met <b>een duw in de molenkolk</b>, bij <b>het waterrad</b>!’",
+    epilogue: "‘Aris,’ zegt Inspecteur Snoek, ‘u weet alles van oud papier, oude inkt en oude letters. En u had een sleutel van de molen. Op een paar avonden haalde u het schepraam uit de vitrine en schepte u 150 vellen. Met koude thee en een föhn maakte u ze oud. Daarop schreef u een oprichtingsakte uit 1752. Met een pet op en een verborgen nummer verkocht u hem aan Cyril, en Cyril verkocht hem aan de stichting. Van uw deel, € 13.200, betaalde u uw huur. Maar u zag één ding over het hoofd: het jaartal in het watermerk. Clazien schept hier al veertig jaar papier. Zij zag het meteen. Ze vond uw vellen op de droogzolder en verstopte ze in de viltkist. Vanmiddag riep u haar naar het waterrad. Daar duwde u haar in de kolk. Ze greep de hefboom van de schuif, en om 14:25 stond het rad stil.’ Aris kijkt naar het stille rad en zegt niets meer. Cyril betaalt de stichting haar geld terug. En in de vitrine in de hal hangt nu iets anders: het vel van Clazien, met morse en een klein vlindertje in het watermerk."
+  }
+);
+Object.assign(SIMG, {
+  kerstboom: {
+    cover: ["dusk", ["kerstboom", 48, 190, 0.75], ["kerstboom", 100, 192, 0.95], ["shed", 222, 186, 1.05], ["moon", 270, 32, 0.45]],
+    ch: [
+      ["desk", ["note", 150, 188, 1.1], ["ink", 150, 122, 1, "WV POFRGVM", 11]],
+      ["wall", ["netmachine", 160, 184, 0.95], ["chalk", 250, 58, 1, "13:40", 24]],
+      ["dark", ["kerstboom", 150, 190, 1, 1]],
+      ["day", ["shed", 150, 186, 1.3], ["tracks", 150, 196, 1]],
+      ["grass", ["trekker", 150, 188, 1]],
+      ["wall", ["netmachine", 170, 184, 0.85], ["footprints", 70, 190, 0.6]],
+      ["dark", ["spiegelkrijt", 150, 105, 1, "ADRIE", 46]],
+      ["dark", ["netmachine", 170, 184, 0.85], ["marker", 60, 192, 1, 1]]
+    ]
+  },
+  papiermolen: {
+    cover: ["dusk", ["papiermolen", 140, 186, 1], ["moon", 40, 34, 0.45]],
+    ch: [
+      ["desk", ["note", 150, 188, 1.1], ["ink", 150, 122, 1, "···· · − / ·−−− ·−", 12]],
+      ["water", ["papiermolen", 130, 186, 1]],
+      ["wall", ["vitrine", 150, 186, 1.1]],
+      ["desk", ["note", 150, 188, 1.1], ["ink", 150, 122, 1, "Tel tot vier.", 13]],
+      ["desk", ["schepraam", 150, 176, 1, "MDCCLXXXIX"]],
+      ["desk", ["money", 150, 170, 1.3]],
+      ["water", ["papiermolen", 150, 186, 1], ["marker", 40, 192, 1, 1]],
+      ["desk", ["phone", 150, 178, 1.4]],
+      ["night", ["papiermolen", 140, 186, 1], ["marker", 260, 192, 1, 1]]
+    ]
+  }
+});
 let game = window.MDKIOSK || /[?&](tv=|join)/.test(location.search) ? "tv" : store.get("md-game") === "pas" ? "pas" : "home", gmOpen = false;
 const GHIDE = /* @__PURE__ */ new Set(["team", "casino", "verhoor", "tijdlijn"]);
 function setGame(g) {
@@ -4196,6 +4428,149 @@ Object.assign(CIMG, {
       ["wall", ["workbench", 150, 180, 1], ["toolrack", 150, 120, 0.6], ["marker", 250, 190, 1, 4]],
       ["wall", ["bureau", 150, 178, 1.1], ["books", 112, 118, 0.6], ["marker", 240, 190, 1, 5]],
       ["day", ["populier", 28, 190, 1], ["populier", 58, 190, 1], ["windmill", 140, 185, 1], ["zendmast", 240, 190, 0.85], ["marker", 95, 192, 1, 6]]
+    ]
+  }
+});
+if (!PP.pook) PP.pook = () => '<g transform="rotate(-24)"><path d="M0 0V-104" stroke="'.concat(PK.K, '" stroke-width="6" stroke-linecap="round"/><path d="M0 -104q0 -14 12 -14" stroke="').concat(PK.K, '" stroke-width="6" fill="none" stroke-linecap="round"/><circle cx="0" cy="6" r="7" fill="none" stroke="').concat(PK.K, '" stroke-width="4"/></g>');
+if (!PP.turf) PP.turf = () => [0, 1, 2, 3].map((r) => [0, 1, 2, 3, 4, 5].slice(0, 6 - r).map((i) => R(-66 + r * 11 + i * 22, -14 - r * 14, 20, 12, r % 2 ? PK.D : PK.K, 'stroke="'.concat(PK.M, '"'))).join("")).join("");
+if (!PP.turfspade) PP.turfspade = () => '<g transform="rotate(10)"><path d="M0 -40V-150" stroke="#6b4a2e" stroke-width="6" stroke-linecap="round"/><path d="M-12 -150h24" stroke="#6b4a2e" stroke-width="6" stroke-linecap="round"/><path d="M-12 -42h24l-2 42h-20z" fill="'.concat(PK.L, '" stroke="').concat(PK.K, '" stroke-width="2"/></g>');
+COLD.push(
+  {
+    id: "kerstmarkt",
+    nr: "009",
+    title: "Glühwein op het ijs",
+    level: "Gemiddeld",
+    time: "45–60 min",
+    blurb: "De man van de glühweinkraam ligt bevroren achter zijn kraam op de kerstmarkt. Te veel gedronken en uitgegleden, zei de politie in 1996. Maar onder zijn lichaam lag geen sneeuw.",
+    rapport: '<p class="stamp-line">Proces-verbaal van bevinding · Zaaknummer 1996-1222-VV</p>\n   <p><b>Datum:</b> zondag 22 december 1996, 06:52<br><b>Plaats:</b> Kerstmarkt Winterpret, Marktplein, Vreeswijkerveld</p>\n   <p>Om 06:41 belt ijsmeester Fenko Duursma de politie. Achter glühweinkraam De Warme Ketel, vlak naast de ijsbaan, vindt hij <b>Eilert Dinkla (58)</b>, de eigenaar van de kraam. Hij is overleden en ligt onder een laag sneeuw.</p>\n   <ul><li>De kerstmarkt was zaterdag open tot 23:00. De ijsbaan sloot om 22:30. De schaatsverhuur bleef tot 23:00 open om de huurschaatsen terug te nemen.</li>\n   <li>De kassa van de kraam zat op slot. Er zat nog ƒ 1.130 in. Er is niets gestolen.</li>\n   <li>Eilert had een wond op zijn achterhoofd. Zijn hoofd lag bij de houten rand van de ijsbaan.</li>\n   <li>Naast de kraam stond een vuurkorf. De ijzeren pook die erbij hoort, lag in de sneeuw naast de korf.</li>\n   <li>Van het Marktplein naar de Grote Kerk is het 10 minuten lopen.</li></ul>\n   <p><b>Conclusie 1996:</b> een ongeluk. Dinkla had glühwein gedronken, gleed uit op het ijs en sloeg met zijn hoofd tegen de rand van de ijsbaan. Hij bleef bewusteloos liggen in de kou. Dossier gesloten.</p>\n   <p><b>2026:</b> het dossier is heropend. De pook lag nog in het archief. En op de zolder van de oude schaatsverhuurder is een doos met huurkaarten van die avond gevonden.</p>',
+    verhoren: [
+      { name: "Engelien Dinkla", role: "54, echtgenote", text: "<p>‘Ik zong die avond met de cantorij het kerstconcert in de Grote Kerk. Van half elf tot kwart over elf zongen we zonder pauze. Ik stond vooraan, ik had drie solo’s.</p><p>Eilert en ik hadden een goed huwelijk. Dertig jaar, en nooit een onvertogen woord.’</p>" },
+      { name: "Duco Eikelboom", role: "41, oliebollenkraam naast De Warme Ketel", text: "<p>‘Ik stond tot elf uur in mijn kraam. Na half elf heb ik de bakken schoongemaakt en de olie afgetapt. Daarna ben ik naar huis gereden. Ik heb niets gemerkt, er hangt bij mij altijd een wolk damp.</p><p>Met Eilert kon ik prima opschieten. Buren onder elkaar.’</p>" },
+      { name: "Fenko Duursma", role: "33, ijsmeester, vond het slachtoffer", text: "<p>‘Om half elf ging de baan dicht. Daarna heb ik de hele avond op het ijs gestaan. Dweilen, de rand nalopen, het ijs vlak maken. Toen het ging sneeuwen ben ik naar huis gegaan.</p><p>Eilert? Een goede vent. Ik had niks met hem te maken, behalve dat ik er weleens een glühwein haalde.’</p>" },
+      { name: "Dorith Fransema", role: "27, werkte in de glühweinkraam", text: "<p>‘Om half elf ben ik weggegaan. Ik heb een taxi gebeld en ben naar huis gegaan, naar Eemhoeve.</p><p>Eilert was een prima baas. We konden het goed met elkaar vinden. Volgende week zou ik gewoon weer in de kraam staan.’</p>" },
+      { name: "Egon Fokkema", role: "45, penningmeester van Stichting Winterpret", text: "<p>‘Ik heb ’s avonds een paar rondjes geschaatst. Om kwart over tien ben ik met de laatste bus naar huis gegaan. Ik was om elf uur thuis en ben meteen gaan slapen.</p><p>Eilert was onze voorzitter. Een harde werker. De stichting liep goed, de markt was nog nooit zo druk geweest.’</p>" },
+      { name: "Elfriede Dorgelo", role: "61, zus van Eilert", text: "<p>‘Ik was die zaterdag de hele avond thuis. Ik ben niet naar de markt geweest, ik hou niet van die drukte.</p><p>Mijn broer en ik zagen elkaar niet zo vaak. Maar ruzie? Nee, ruzie hadden we niet.’</p>" }
+    ],
+    plan: '<svg viewBox="0 0 340 230" role="img" aria-label="Plattegrond van de kerstmarkt op het Marktplein">\n   <text x="170" y="16" text-anchor="middle" class="sm">↑ naar de Grote Kerk (10 min lopen)</text>\n   <rect class="room" x="96" y="44" width="140" height="104" rx="34"/>\n   <text x="166" y="100" text-anchor="middle">IJsbaan</text>\n   <rect class="obj" x="252" y="50" width="70" height="30"/><text x="287" y="69" text-anchor="middle" class="sm">Glühwein</text>\n   <path class="x" d="M282 96l10 10M292 96l-10 10"/>\n   <circle class="obj" cx="262" cy="124" r="8"/><text x="276" y="128" class="sm">Vuurkorf</text>\n   <rect class="obj" x="252" y="150" width="70" height="28"/><text x="287" y="168" text-anchor="middle" class="sm">Oliebollen</text>\n   <rect class="obj" x="14" y="50" width="66" height="34"/><text x="47" y="66" text-anchor="middle" class="sm">Schaatsen-</text><text x="47" y="78" text-anchor="middle" class="sm">verhuur</text>\n   <rect class="obj" x="14" y="118" width="66" height="30"/><text x="47" y="137" text-anchor="middle" class="sm">EHBO-post</text>\n   <path class="thin" d="M10 200H330" style="stroke-dasharray:5 4"/><text x="70" y="218" text-anchor="middle" class="sm">Bushalte · taxistandplaats</text>\n   '.concat(mk(306, 112, 1)).concat(mk(244, 64, 2)).concat(mk(262, 146, 3)).concat(mk(224, 128, 4)).concat(mk(90, 98, 5)).concat(mk(170, 180, 6), "\n  </svg>"),
+    photos: [
+      "Achter de kraam, zondagochtend. Eilert lag op zijn zij, onder vier centimeter sneeuw. Toen hij werd opgetild, was de grond onder hem kaal en droog. Er lag geen sneeuw onder hem.",
+      "Glühweinkraam De Warme Ketel. De ketel is koud. De kassa zit op slot, met een rol bonnetjes erin.",
+      "De vuurkorf naast de kraam. De ijzeren pook is een ronde staaf van 2 centimeter dik, met een haak aan het eind. In 1996 lag hij in de sneeuw naast de korf.",
+      "De rand van de ijsbaan: brede, platte planken van hout. Het ijs is glad en vlak gedweild.",
+      "Het hok van de schaatsenverhuur. Elke huurder vult een huurkaart in met naam en adres, als borg. Een prikklok stempelt de tijd van huren en van inleveren.",
+      "Het Marktplein met de kraampjes en de ijsbaan. Boven de daken de toren van de Grote Kerk."
+    ],
+    sectie: '<p class="stamp-line">Sectierapport · E. Dinkla, 58 jaar</p>\n   <p><b>Doodsoorzaak:</b> schedelbreuk door klappen op het achterhoofd, en daarna onderkoeling.</p>\n   <p>Er zijn <b>twee</b> wonden, naast elkaar. Elke wond is smal en rond, ongeveer 2 cm breed. Ze passen bij een ronde ijzeren staaf.</p>\n   <p>De rand van de ijsbaan is een platte, brede plank. Een val tegen die rand geeft een brede, platte wond, niet twee smalle ronde wonden. Het slachtoffer werd van achteren geslagen.</p>\n   <p><b>Alcohol:</b> 0,3 promille. Dat is ongeveer één glas. Het slachtoffer was niet dronken.</p>\n   <p><b>Tijdstip van overlijden:</b> door de kou moeilijk te bepalen. Ergens tussen 22:00 en 02:00.</p>',
+    bewijs: [
+      { t: "Bonnetjesrol van de kassa van De Warme Ketel", d: tbl(["Tijd", "Wat", "Bediend"], [["22:21", "4× glühwein", "D.F."], ["22:28", "2× glühwein, 1× chocomel", "D.F."], ["22:36", "3× glühwein", "E.D."], ["22:44", "2× glühwein", "E.D."]]) + '<p style="margin-top:8px">Daarna geen bonnetjes meer. Op de achterkant van de rol staat met balpen: <i>‘22:30 kas 85 gulden te weinig. D. naar huis gestuurd. Hoeft niet meer terug te komen.’</i></p>' },
+      { t: "Weerpost Vreeswijkerveld, zaterdag 21 december", d: "<p>Droog en helder, min 6 graden. <b>Om 23:05 begint het te sneeuwen.</b> Het sneeuwt tot 01:30. Daarna ligt er 4 cm sneeuw.</p>" },
+      { t: "Programma kerstconcert Grote Kerk en de cassette van de cantorij", d: tbl(["Tijd", "Wat"], [["22:30", "begin, cantorij zingt"], ["22:41", "solo E. Dinkla"], ["22:52", "solo E. Dinkla"], ["23:03", "solo E. Dinkla"], ["23:15", "einde"]]) + '<p style="margin-top:8px">De cantorij nam het concert op op een cassette. Op de band zingt de cantorij van 22:30 tot 23:15 zonder pauze. Elke solo duurt ongeveer drie minuten.</p><p>Brief van een advocatenkantoor aan E. Dinkla, 9 december 1996: <i>‘Hierbij de papieren voor de scheiding, zoals besproken.’</i></p>' },
+      { t: "Pinbon en brief van de gemeente", d: "<p>Pinbon tankstation De Hoge Berm, aan de snelweg, zaterdag 21 december, <b>22:47</b>, ƒ 62,50, pas D. Eikelboom. Het tankstation ligt 35 km van Vreeswijkerveld: een half uur rijden.</p><p>Gemeente aan D. Eikelboom, 2 december 1996: <i>‘Na een klacht van de voorzitter van Stichting Winterpret: uw kraam moet tot sluitingstijd (23:00) open blijven. Doet u dat niet, dan krijgt u volgend jaar geen plek op de markt.’</i></p>" },
+      { t: "Logboek brandweerkazerne Vreeswijkerveld, zaterdag 21 december", d: tbl(["Tijd", "Wat"], [["22:41", "ijsmeester F. Duursma komt water tanken voor de dweilmachine"], ["22:50", "koffie met de wachtploeg"], ["23:09", "F. Duursma vertrekt"]]) + '<p style="margin-top:8px">De kazerne ligt 6 minuten rijden van het Marktplein.</p><p>In de la van Eilert lag een briefje: <i>‘Ik, F. Duursma, heb ƒ 5.000 van E. Dinkla geleend. Terugbetalen vóór 1 januari 1997.’</i></p>' },
+      { t: "Rittenstaat Taxi Vreeswijkerveld, zaterdag 21 december", d: tbl(["Rit", "Opgehaald", "Afgezet", "Klant"], [["14", "22:38 Marktplein", "22:59 Eemhoeve", "mevr. Fransema"]]) + '<p style="margin-top:8px">De chauffeur (2026): <i>‘Ze huilde de hele rit. Ik heb gewacht tot ze binnen was.’</i> Van Eemhoeve naar het Marktplein is het 21 minuten rijden.</p>' },
+      { t: "Registratiekaart EHBO-post Kerstmarkt Winterpret", d: tbl(["Tijd", "Wat"], [["22:39", "mevr. E. Dorgelo, gevallen op het ijs, enkel verzwikt"], ["22:40–23:15", "ligt op de brancard met ijs op de enkel, kan niet lopen"], ["23:15", "door twee vrijwilligers met de auto naar huis gebracht"]]) + '<p style="margin-top:8px">Brief van de notaris aan E. Dorgelo en E. Dinkla, 1 december 1996: <i>‘Over het huis van uw overleden moeder bent u het nog steeds niet eens. Wij stellen voor het huis te verkopen.’</i></p>' },
+      { t: "Huurkaarten van de schaatsenverhuur, zaterdag 21 december (laatste vijf)", d: tbl(["Kaart", "Naam", "Gehuurd", "Ingeleverd"], [["211", "fam. Ekkel", "20:02", "21:31"], ["214", "D. Elbers", "20:46", "22:24"], ["217", "<b>E. Fokkema</b>", "21:20", "<b>22:58</b>"], ["219", "R. Fikse", "21:42", "22:29"], ["220", "M. Eekhof", "21:55", "22:30"]]) + '<p style="margin-top:8px">De oude verhuurder (2026): <i>‘Na half elf kwam er bijna niemand meer. Vlak voor elven gooide nog één man zijn schaatsen op de toonbank. Hij liep snel weg, de markt op. Niet naar de bus.’</i></p>' },
+      { t: "Agenda van Eilert Dinkla", d: "<p><i>Zaterdag 21 december: ‘Kerstmarkt. Na sluiting Egon spreken. Hij komt langs bij de kraam.’</i></p><p><i>Maandag 23 december: ‘19:30 bestuur Winterpret. Kasboek! Er is ƒ 18.000 weg. Opnames door E.F. Politie?’</i></p>" },
+      { t: "Bankafschriften Stichting Winterpret, oktober en november 1996", d: tbl(["Datum", "Wat", "Bedrag"], [["14 okt", "opname, getekend E. Fokkema", "ƒ 6.000"], ["4 nov", "opname, getekend E. Fokkema", "ƒ 7.500"], ["25 nov", "opname, getekend E. Fokkema", "ƒ 4.500"]]) + '<p style="margin-top:8px">In het kasboek van de stichting staan deze drie opnames niet.</p>' },
+      { t: "De pook van de vuurkorf (onderzocht in 2026)", d: "<p>Ronde ijzeren staaf van 2 cm dik, 80 cm lang, met een haak. In de ring van het handvat zit bloed van Eilert Dinkla. In 1996 is de pook bewaard, maar niet onderzocht.</p>" }
+    ],
+    opts: {
+      dader: ["Engelien Dinkla", "Duco Eikelboom", "Fenko Duursma", "Dorith Fransema", "Egon Fokkema", "Elfriede Dorgelo"],
+      bewijs: ["De cassette van het kerstconcert", "De pinbon van Duco om 22:47", "De huurkaart van Egon: ingeleverd om 22:58", "De taxirit van Dorith", "Het logboek van de brandweerkazerne", "De kaart van de EHBO-post"],
+      motief: ["Een scheiding", "De plek van zijn kraam op de markt", "Een lening van ƒ 5.000", "Ontslagen om geld uit de kassa", "Ruzie over het huis van hun moeder", "Eilert ontdekte dat er ƒ 18.000 uit de kas van de stichting weg was"]
+    },
+    answer: { dader: 4, bewijs: [2], motief: 5 },
+    solution: [
+      { t: "Geen val", p: "Eilert had twee smalle, ronde wonden van 2 cm op zijn achterhoofd. De rand van de ijsbaan is een platte plank. Een val geeft geen twee ronde wonden. Ze passen wel bij de pook van de vuurkorf, en daar zit nog bloed van Eilert in. Dronken was hij ook niet: 0,3 promille." },
+      { t: "Na 22:44", p: "De kassarol laat zien dat Eilert om 22:36 en 22:44 zelf nog glühwein verkocht (E.D.). Dorith was toen al weg. Om 22:44 leefde hij dus nog." },
+      { t: "Voor 23:05", p: "Om 23:05 begon het te sneeuwen. Onder het lichaam lag geen sneeuw. Eilert lag er dus al voordat de sneeuw viel. Hij is gedood tussen 22:44 en 23:05." },
+      { t: "Wie was toen ergens anders?", p: "Engelien zong solo’s om 22:41, 22:52 en 23:03 in de Grote Kerk, 10 minuten lopen. Duco pinde om 22:47 bij een tankstation op een half uur rijden. Fenko was van 22:41 tot 23:09 bij de brandweerkazerne. Dorith zat van 22:38 tot 22:59 in de taxi naar Eemhoeve. Elfriede lag van 22:39 tot 23:15 met een verzwikte enkel op de brancard van de EHBO." },
+      { t: "Het gat in het alibi", p: "Egon zegt dat hij om 22:15 met de laatste bus naar huis ging. Maar zijn huurkaart is om 22:58 gestempeld. Hij leverde zijn schaatsen dus pas in vlak voor elven, een paar meter van de kraam, precies toen Eilert stierf. De verhuurder zag een man daarna de markt op lopen, niet naar de bus." },
+      { t: "Het motief", p: "Egon had als penningmeester ƒ 18.000 van de stichting opgenomen. Eilert ontdekte het en zou het maandag in het bestuur bespreken, misschien met de politie erbij. Na sluiting zou Egon nog langskomen bij de kraam." },
+      { t: "De andere leugens", p: "Engelien had wel ruzie: ze wilde scheiden. Duco maakte zijn kraam niet schoon, maar was al weg, tegen de regels in. Fenko stond niet op het ijs, maar dronk koffie bij de brandweer, en hij had een schuld bij Eilert. Dorith was ontslagen om geld uit de kassa. Elfriede was wel op de markt en had ruzie over het huis van hun moeder. Maar geen van hen kon tussen 22:44 en 23:05 bij de kraam zijn." }
+    ],
+    verdict: "‘Het was <b>Egon Fokkema</b>, met de <b>pook van de vuurkorf</b>, <b>achter glühweinkraam De Warme Ketel</b>.’"
+  },
+  {
+    id: "veenderij",
+    nr: "010",
+    title: "Wat het veen bewaarde",
+    level: "Moeilijk",
+    time: "60–90 min",
+    blurb: "In 1983 verdween een opzichter van de turfgraverij. Naar Canada, dacht iedereen. Tweeënveertig jaar later geeft het veen hem terug, met een bonnetje in zijn zak.",
+    rapport: '<p class="stamp-line">Proces-verbaal van bevinding · Zaaknummer 2025-0904-DV</p>\n   <p><b>Datum:</b> donderdag 4 september 2025, 10:15<br><b>Plaats:</b> voormalige Veenderij De Eerste Wijk, Hoofdwijk, Duunderveen</p>\n   <p>Bij werk voor natuurherstel stuit een graafmachine in het oude vak 14 op een lichaam. Het veen heeft het goed bewaard. Het is <b>Dowe Ettema</b>, in 1983 39 jaar oud, opzichter van de veenderij.</p>\n   <p><b>Het dossier van 1983:</b></p>\n   <ul><li>Dowe werd voor het laatst gezien op vrijdag 17 juni 1983, rond 20:40, toen hij café ’t Turfschip in Duunderveen verliet. Hij zou nog een ronde over de veenderij lopen. Lopend is dat 36 minuten.</li>\n   <li>Zaterdag 18 juni om 06:10 vond de stationschef van Fennenbrug zijn fiets in het rek bij het station.</li>\n   <li>Dowe had vaak gezegd dat hij naar Canada wilde. Zijn portemonnee en paspoort waren weg.</li>\n   <li>Langs de veenderij loopt de Hoofdwijk, een vaart voor de turfschepen. Van de sluis bij Duunderveen tot de loswal van de veenderij is het 2 km. Van de loswal tot de sluis bij Fennenbrug is het nog 4 km.</li></ul>\n   <p><b>Conclusie 1983:</b> vermist, vermoedelijk vrijwillig vertrokken naar het buitenland. Dossier gesloten.</p>\n   <p><b>2025:</b> het dossier is heropend als moordzaak.</p>',
+    verhoren: [
+      { name: "Diny Ettema", role: "35 in 1983, echtgenote", text: "<p>(1983) ‘Ik had die nacht dienst in het ziekenhuis in de stad. Om negen uur begon ik. Toen ik zaterdagochtend thuiskwam, was Dowe er niet.</p><p>Hij praatte al jaren over Canada. Maar dat hij zomaar zou gaan, zonder iets te zeggen… Wij waren gelukkig samen.’</p>" },
+      { name: "Egge Dolstra", role: "58 in 1983, eigenaar van de veenderij", text: "<p>(1983) ‘Vrijdagavond zat ik in de gemeenteraad in Fennenbrug. Ik ben raadslid. Het duurde tot ver na tienen.</p><p>Dowe was mijn beste opzichter. Die week had ik hem nauwelijks gesproken, het was druk. Over de toekomst van de veenderij hadden we het nooit.’</p>" },
+      { name: "Fietje Ellens", role: "31 in 1983, serveerster in café ’t Turfschip", text: "<p>(1983) ‘Ik stond die avond tot één uur achter de bar. Dowe at erwtensoep en dronk een pils. Om een uur of twintig voor negen ging hij weg. Hij zei niet waarheen.</p><p>Ik kende hem alleen als klant. Verder had ik niks met hem te maken.’</p>" },
+      { name: "Eltjo Feitsma", role: "27 in 1983, turfsteker in vak 14", text: "<p>(1983) ‘Om zes uur ben ik gestopt met steken. Mijn put was leeg, tot op de bodem. Mijn spade heb ik bij de put laten staan. Ik ben thuis gaan slapen, ik was kapot.</p><p>Zaterdagochtend om kwart over zeven gooide ik de bolster terug in de put, zoals altijd. Er stond een halve meter water in. Ik heb niks bijzonders gezien.’</p>" },
+      { name: "Flora Emmens", role: "48 in 1983, zus van Dowe", text: "<p>(1983) ‘Dat weekend lag ik ziek thuis, met griep. Ik heb Dowe die week niet gezien.</p><p>Wij hadden een goede band. Na de dood van moeder hebben we alles netjes geregeld.’</p>" },
+      { name: "Efraim Doorman", role: "50 in 1983, schipper van turfschip De Veenmol", text: "<p>(1983) ‘Ik had die middag geladen bij een andere veenderij. Vrijdagavond ben ik door de Hoofdwijk naar Fennenbrug gevaren, zonder te stoppen. Bij Fennenbrug heb ik de nacht aan de kade gelegen.</p><p>Dowe heb ik die dag niet gezien. Ik kocht al jaren turf bij De Eerste Wijk. Altijd netjes, nooit gedoe.’</p>" }
+    ],
+    plan: '<svg viewBox="0 0 340 230" role="img" aria-label="Plattegrond van de veenderij langs de Hoofdwijk">\n   <path class="thin" d="M10 34H330M10 50H330"/><text x="170" y="45" text-anchor="middle" class="sm">Hoofdwijk (vaart)</text>\n   <rect class="obj" x="12" y="22" width="20" height="40"/><text x="12" y="14" class="sm">← sluis Duunderveen 2 km</text>\n   <rect class="obj" x="308" y="22" width="20" height="40"/><text x="328" y="14" text-anchor="end" class="sm">sluis Fennenbrug 4 km →</text>\n   <rect class="obj" x="140" y="50" width="70" height="12"/><text x="175" y="76" text-anchor="middle" class="sm">Loswal</text>\n   <rect class="room" x="70" y="96" width="34" height="96"/><text x="87" y="206" text-anchor="middle" class="sm">vak 12</text>\n   <rect class="room" x="110" y="96" width="34" height="96"/><text x="127" y="206" text-anchor="middle" class="sm">vak 13</text>\n   <rect class="room" x="150" y="96" width="34" height="96"/><text x="167" y="206" text-anchor="middle" class="sm">vak 14</text>\n   <rect class="room" x="190" y="96" width="34" height="96"/><text x="207" y="206" text-anchor="middle" class="sm">vak 15</text>\n   <path class="x" d="M162 150l10 10M172 150l-10 10"/>\n   <rect class="obj" x="246" y="110" width="70" height="40"/><text x="281" y="134" text-anchor="middle" class="sm">Turfloods</text>\n   <text x="30" y="222" class="sm">↓ naar Duunderveen en café ’t Turfschip (3 km)</text>\n   '.concat(mk(184, 150, 1)).concat(mk(150, 128, 2)).concat(mk(232, 92, 3)).concat(mk(224, 56, 4)).concat(mk(270, 170, 5)).concat(mk(320, 96, 6), "\n  </svg>"),
+    photos: [
+      "Vak 14, september 2025. Onder 60 cm bolster (de losse bovenlaag die na het steken terug in de put gaat) lag Dowe op de bodem van de put.",
+      "Wat in het veen bij hem lag: een turfspade met het nummer 14 in de steel gebrand. Dat is de spade van Eltjo Feitsma.",
+      "De zakken van Dowe: een bonnetje van café ’t Turfschip, een sleutelbos, een aansteker en een leeg loonzakje. Geen portemonnee, geen paspoort.",
+      "De loswal aan de Hoofdwijk. Hier legden de turfschepen aan om te laden. Vak 14 ligt er vlak achter, op dertig passen.",
+      "De oude turfloods, met een stapel turf van 1983 die nooit is opgehaald.",
+      "De sluis bij Fennenbrug. Het station staat er tweehonderd meter vandaan."
+    ],
+    sectie: '<p class="stamp-line">Sectierapport · D. Ettema, 39 jaar (veenlijk)</p>\n   <p><b>Doodsoorzaak:</b> een zware klap op het hoofd.</p>\n   <p>In de schedel zit één rechte breuk van 12 cm, met een scherpe rand. Die past bij het blad van een turfspade, dat 12 cm breed is.</p>\n   <p><b>Maag:</b> door het zure veen is de maaginhoud bewaard gebleven: erwtensoep, half verteerd. Dowe is <b>1 tot 2 uur na zijn laatste maaltijd</b> gestorven.</p>\n   <p><b>Overig:</b> het lichaam lag op de bodem van de put, onder de bolster. Er zitten geen tekenen van een gevecht op de handen.</p>',
+    bewijs: [
+      { t: "Bonnetje uit de zak van Dowe", d: "<p>Café ’t Turfschip, Duunderveen. <b>17-06-83, 20:15</b>. 1× erwtensoep, 1× pils. ƒ 7,25. Bediend: F.E.</p>" },
+      { t: "Weekstaat turfstekers, week 24 (1983)", d: tbl(["Vak", "Steker", "Vrijdag 17 juni", "Zaterdag 18 juni"], [["12", "H.B.", "tot 17:30", "07:00 bolster in de put"], ["13", "J.K.", "tot 17:45", "07:10 bolster in de put"], ["14", "E. Feitsma", "<b>tot 18:00, put leeg</b>", "<b>07:15 bolster in de put</b>"], ["15", "W.T.", "tot 17:30", "07:20 bolster in de put"]]) + '<p style="margin-top:8px">De bolster is de losse bovenlaag van het veen. Als een put leeg gestoken is, gaat die laag er de volgende ochtend weer in.</p>' },
+      { t: "Logboek sluis Duunderveen, vrijdag 17 juni 1983 (richting Fennenbrug)", d: tbl(["Tijd uitvaren", "Schip"], [["19:40", "De Twee Gebroeders"], ["<b>21:05</b>", "<b>De Veenmol</b>"], ["22:20", "De Goede Verwachting"]]) },
+      { t: "Logboek sluis Fennenbrug, vrijdag 17 juni 1983 (aankomst)", d: tbl(["Tijd aankomst", "Schip"], [["20:52", "De Twee Gebroeders"], ["23:31", "De Goede Verwachting"], ["<b>23:35</b>", "<b>De Veenmol</b>"]]) + '<p style="margin-top:8px">De sluiswachter (1983): <i>‘Een turfschip vaart hier 5 km per uur. Harder mag niet in de wijk.’</i></p>' },
+      { t: "Verklaring schipper van De Goede Verwachting (2025, nu 81 jaar)", d: "<p><i>‘Die avond voer ik naar Fennenbrug. Bij de loswal van De Eerste Wijk lag een turfschip, zonder licht. Het was De Veenmol, dat zag ik aan de witte boeg. Er was niemand aan dek. Dat was een uur of kwart voor elf. Ik vond het raar, want er werd ’s avonds nooit geladen.’</i></p>" },
+      { t: "Rooster en medicijnlijst ziekenhuis, nacht 17 op 18 juni", d: tbl(["Tijd", "Wat"], [["20:52", "prikklok: D. Ettema in"], ["21:30", "medicijnronde afgetekend: D.E."], ["22:00", "medicijnronde afgetekend: D.E."], ["22:30", "medicijnronde afgetekend: D.E."], ["07:04", "prikklok: D. Ettema uit"]]) + '<p style="margin-top:8px">Het ziekenhuis ligt 25 km van Duunderveen. In de keukenla van Diny lagen brieven van een collega-verpleger: <i>‘Wanneer zeg je het hem eindelijk?’</i> Op Dowe stond een levensverzekering van ƒ 80.000.</p>' },
+      { t: "Notulen gemeenteraad Fennenbrug, vrijdag 17 juni 1983", d: tbl(["Tijd", "Wat"], [["20:00", "opening, alle raadsleden aanwezig"], ["21:08", "E. Dolstra over de busdienst"], ["21:20", "E. Dolstra over de begroting"], ["21:34", "E. Dolstra over de nieuwe brug"], ["21:46", "E. Dolstra over de vuilophaal"], ["21:59", "E. Dolstra over de kermis"], ["22:13", "E. Dolstra over de veenwegen"], ["22:40", "sluiting"]]) + '<p style="margin-top:8px">Het gemeentehuis ligt 10 minuten rijden van de veenderij.</p><p>Brief van de provincie aan E. Dolstra, 1 juni 1983: <i>‘Wij kopen het veen van De Eerste Wijk voor natuur. De turfwinning stopt per 1 januari 1984. Wij vragen u dit nog niet aan uw personeel te vertellen.’</i> In de agenda van Dowe: <i>‘Dolstra verkoopt! Iedereen moet het weten.’</i></p>' },
+      { t: "Bonnetjesrol café ’t Turfschip, vrijdag 17 juni", d: tbl(["Tijd", "Bediend"], [["20:15", "F.E."], ["21:12", "F.E."], ["21:24", "F.E."], ["21:33", "F.E."], ["21:47", "F.E."], ["21:58", "F.E."], ["22:09", "F.E."], ["22:20", "F.E."]]) + '<p style="margin-top:8px">Fietje fietste altijd; van het café naar de veenderij is 12 minuten fietsen.</p><p>Brief van Dowe aan Fietje, mei 1983, gevonden bij haar spullen: <i>‘Het is uit, Fietje. Ik blijf bij Diny. Vertel niemand over ons.’</i></p>' },
+      { t: "Cellenregister politiebureau Fennenbrug, 17 op 18 juni 1983", d: tbl(["Tijd", "Wat"], [["21:05", "E. Feitsma ingesloten na een vechtpartij op de kermis, dronken"], ["06:30", "E. Feitsma vrijgelaten"]]) + '<p style="margin-top:8px">Fennenbrug ligt 10 minuten rijden van de veenderij.</p><p>Brief van Dowe aan Eltjo, 10 juni 1983: <i>‘Nog één keer dronken op het werk en je bent ontslagen.’</i></p>' },
+      { t: "Deelnemerslijst busreis naar Lourdes, vertrek vrijdag 17 juni 1983", d: tbl(["Tijd", "Waar", "Afgevinkt"], [["21:00", "Kerkplein Duunderveen, vertrek", "F. Emmens ✓"], ["22:30", "pauze wegrestaurant", "F. Emmens ✓"]]) + '<p style="margin-top:8px">De bus reed zonder stoppen van 21:00 tot 22:30. Brief van Dowe aan Flora, april 1983: <i>‘De boerderij van moeder verkoop ik niet. Ook niet aan jou.’</i></p>' },
+      { t: "Vrachtbrieven turf van De Veenmol, mei en juni 1983", d: tbl(["Datum", "Op de vrachtbrief", "Getekend"], [["13 mei", "30 ton", "E. Doorman"], ["27 mei", "30 ton", "E. Doorman"], ["10 juni", "30 ton", "E. Doorman"]]) + '<p style="margin-top:8px">In het opschrijfboekje van Dowe, gevonden in zijn la: <i>‘De Veenmol ligt veel dieper dan 30 ton. Zelf geteld op 10 juni: 41 ton geladen. Doorman betaalt al maanden te weinig. Maandag naar Dolstra, en naar de politie.’</i></p>' }
+    ],
+    opts: {
+      dader: ["Diny Ettema", "Egge Dolstra", "Fietje Ellens", "Eltjo Feitsma", "Flora Emmens", "Efraim Doorman"],
+      bewijs: ["De tijden van De Veenmol in de logboeken van de twee sluizen", "De turfspade met nummer 14", "Het bonnetje met F.E. erop", "De verklaring van de schipper van De Goede Verwachting", "De medicijnlijst van het ziekenhuis", "De brief van de provincie"],
+      motief: ["Een verhouding en een levensverzekering", "Dowe wilde de verkoop van het veen bekendmaken", "Dowe had het uitgemaakt", "Dowe ontdekte dat er al maanden te weinig voor de turf werd betaald", "Dowe dreigde met ontslag", "Ruzie over de boerderij van hun moeder"]
+    },
+    answer: { dader: 5, bewijs: [0, 3], motief: 3 },
+    solution: [
+      { t: "Geen reis naar Canada", p: "Dowe lag op de bodem van de put in vak 14, met een breuk in zijn schedel van 12 cm: het blad van een turfspade. Wie zijn fiets naar het station van Fennenbrug bracht en zijn paspoort meenam, wilde laten denken dat hij gevlucht was." },
+      { t: "Het tijdstip", p: "Dowe at om 20:15 erwtensoep in het café. Hij stierf 1 tot 2 uur na die maaltijd: tussen 21:15 en 22:15. Dat past: om 20:40 liep hij weg, en na 36 minuten lopen was hij rond 21:16 bij de veenderij." },
+      { t: "De put", p: "Eltjo stak de put van vak 14 vrijdag tot 18:00 leeg. Zaterdag om 07:15 gooide hij de bolster erin, op het water. Het lichaam is er dus in die nacht in gelegd. De spade met nummer 14 stond bij de put, voor iedereen te pakken. Eltjo zelf zat van 21:05 tot 06:30 in de cel in Fennenbrug." },
+      { t: "Wie was tussen 21:15 en 22:15 ergens anders?", p: "Diny tekende om 21:30, 22:00 en 22:30 in het ziekenhuis, 25 km verderop. Egge sprak in de raad om 21:08, 21:20, 21:34, 21:46, 21:59 en 22:13: nooit langer dan 14 minuten stil, en heen en terug rijden kost 20 minuten. Fietje sloeg in het café nooit langer dan 14 minuten geen bon aan, en heen en terug fietsen kost 24 minuten. Flora zat van 21:00 tot 22:30 in de bus naar Lourdes. Eltjo zat in de cel." },
+      { t: "De sluizen rekenen", p: "Een turfschip vaart 5 km per uur, dus 6 km van sluis tot sluis duurt 72 minuten. De Twee Gebroeders deed er 72 minuten over, De Goede Verwachting 71. De Veenmol deed er van 21:05 tot 23:35 over: 150 minuten. Doorman zegt dat hij zonder stoppen doorvoer, maar hij lag 78 minuten ergens stil." },
+      { t: "Waar hij lag", p: "Na 2 km, om 21:29, kwam De Veenmol bij de loswal, dertig passen van vak 14. Om kwart voor elf zag de schipper van De Goede Verwachting De Veenmol daar liggen, zonder licht. Daarna nog 4 km (48 minuten): vertrek 22:47, aankomst 23:35. Doorman lag van 21:29 tot 22:47 bij de veenderij, precies toen Dowe stierf." },
+      { t: "De fiets", p: "De fiets van Dowe stond zaterdagochtend bij het station van Fennenbrug, tweehonderd meter van de kade waar De Veenmol die nacht lag. Doorman nam hem mee aan boord." },
+      { t: "Het motief", p: "Doorman liet op zijn vrachtbrieven 30 ton zetten, maar laadde 41 ton. Dowe had het zelf geteld en wilde maandag naar Dolstra en de politie." },
+      { t: "De andere leugens", p: "Diny had een verhouding. Egge had wel met Dowe te maken: Dowe wilde de geheime verkoop van het veen bekendmaken. Fietje had een relatie met Dowe gehad. Eltjo lag niet thuis te slapen, maar zat in de cel, en hij kon ontslagen worden. Flora lag niet ziek thuis, maar zat in de bus naar Lourdes, en ze had ruzie om de boerderij. Maar niemand van hen kon tussen 21:15 en 22:15 bij de veenderij zijn." }
+    ],
+    verdict: "‘Het was <b>Efraim Doorman</b>, met de <b>turfspade</b>, <b>bij de loswal van Veenderij De Eerste Wijk</b>.’"
+  }
+);
+Object.assign(CIMG, {
+  kerstmarkt: {
+    cover: ["night", ["kraam", 120, 182, 1.1], ["vuurkorf", 232, 190, 0.65], ["moon", 262, 34, 0.55]],
+    photos: [
+      ["ice", ["kraam", 110, 178, 0.8], ["sneeuwschop", 230, 192, 0.55], ["marker", 178, 190, 1, 1]],
+      ["night", ["kraam", 150, 182, 1.2], ["kookketel", 150, 150, 0.5], ["marker", 60, 190, 1, 2]],
+      ["night", ["vuurkorf", 110, 186, 1], ["pook", 196, 190, 0.8], ["marker", 250, 190, 1, 3]],
+      ["ice", ["skates", 150, 176, 1.3], ["marker", 60, 190, 1, 4]],
+      ["wall", ["shed", 150, 182, 1.2], ["ticket", 236, 186, 0.8], ["marker", 60, 190, 1, 5]],
+      ["night", ["church", 150, 150, 0.9], ["kraam", 60, 190, 0.55], ["kraam", 240, 190, 0.55], ["marker", 150, 192, 1, 6]]
+    ]
+  },
+  veenderij: {
+    cover: ["mud", ["turf", 100, 170, 1], ["turfspade", 210, 178, 0.8], ["moon", 258, 36, 0.5]],
+    photos: [
+      ["mud", ["turf", 220, 150, 0.6], ["marker", 120, 180, 1, 1]],
+      ["mud", ["turfspade", 150, 184, 1], ["marker", 60, 190, 1, 2]],
+      ["desk", ["receipt", 110, 170, 1], ["key", 200, 176, 0.9], ["marker", 260, 190, 1, 3]],
+      ["water", ["boat", 150, 150, 0.9], ["marker", 60, 190, 1, 4]],
+      ["day", ["shed", 110, 175, 1], ["turf", 230, 182, 0.7], ["marker", 40, 190, 1, 5]],
+      ["dusk", ["house", 230, 160, 0.7], ["boat", 110, 170, 0.8], ["marker", 40, 190, 1, 6]]
     ]
   }
 });
@@ -6578,6 +6953,68 @@ BCASES.push(
     verdict: "‘Het was <b>Gerco Ilbers</b>, met <b>een duw</b>, van het <b>bovenstation</b>.’"
   }
 );
+BCASES.push({
+  id: "kringloop",
+  title: "Geen tweede kans",
+  level: "Gemiddeld",
+  time: "45–60 min",
+  victim: "Geeske Heeringa",
+  code: "2051",
+  lock: { t: "08:15", d: "zondag 13 december" },
+  apps: ["berichten", "bellen", "fotos", "fotoboek", "mail", "notities", "agenda", "slot", "gezond"],
+  blurb: "De eigenaar van kringloopwinkel Tweede Kans ligt na sluitingstijd in het magazijn, onder een omgevallen stelling. Een ongeluk bij het opruimen, dacht iedereen. Maar wie kwam er om twintig voor acht door de achterdeur binnen?",
+  report: '<p class="stamp-line">Proces-verbaal van bevinding</p><p><b>Datum:</b> zaterdag 12 december, 22:55<br><b>Plaats:</b> Kringloopwinkel Tweede Kans, Zijlweg 64, Hollumerzijl</p>\n  <p>Heino Heeringa vindt zijn moeder <b>Geeske Heeringa (63)</b>, eigenaar van de kringloopwinkel, in het magazijn achter de winkel. Over haar heen ligt een omgevallen stelling met dozen servies, een naaimachine en <b>zes oude gietijzeren strijkbouten</b>. Ze heeft een zware wond aan haar slaap. Volgens de arts overleed ze zaterdagavond tussen 19:00 en 21:00.</p>\n  <p>De winkel sluit op zaterdag om 17:00. Die avond regende het hard. In de kassalade zat nog € 312. Haar telefoon lag naast haar op de vloer, op slot.</p>\n  <p><b>Conclusie toen:</b> Geeske ruimde na sluitingstijd alleen het magazijn op. De volle stelling viel om en een strijkbout trof haar aan het hoofd. <b>Nu:</b> haar telefoon ligt voor je.</p>',
+  extra: [
+    { t: "Verklaring van Heino Heeringa, zoon", d: "<p>‘Mams code? “Het jaar dat ik begon, plus mijn huisnummer,” zei ze altijd. Ze bedoelde de winkel, niet ons huis. Die winkel was haar echte thuis.’</p><p>‘Pa belde me om kwart voor tien. Mam nam niet meer op. Na het concert ben ik meteen gaan kijken. Om twintig voor elf deed ik met mijn reservesleutel de voordeur open.’</p>" },
+    { t: "Foto van de gevel", d: "<p>Op de gevel staat: <b>Kringloop Tweede Kans · sinds 1987 · Zijlweg 64 · Hollumerzijl</b>. Op een bordje bij de deur: <b>In dit pand sinds 1999 · Open di t/m za 10:00–17:00 · Giften brengen? Bel aan bij het magazijn.</b></p>", img: ["day", ["house", 150, 178, 1]] }
+  ],
+  notifs: ["<b>Ide</b> · Je neemt niet op. Ik vraag Heino even te kijken.", "<b>Gysbert</b> · Heino belde me. Ik kan het niet geloven.", "<b>Rommelroute</b> · Nieuw resultaat voor ‘zilveren suikerpot’"],
+  chats: [
+    { name: "Gysbert Hettema", sub: "bedrijfsleider", msgs: [["d", "dinsdag 1 december"], ["t", "10:25", "Doos van mevrouw Idema binnen. Alleen servies en boeken. Zet ik vanmiddag in de winkel."], ["d", "vrijdag 11 december"], ["m", "16:10", "Gysbert, waar is de zilveren suikerpot van mevrouw Idema gebleven?"], ["t", "16:40", "Suikerpot? Er zat geen suikerpot in die doos. Ik heb hem zelf uitgepakt."], ["d", "zaterdag 12 december"], ["m", "16:50", "Blijf je na sluiting even? Ik wil het met je over Rommelroute hebben."], ["t", "16:52", "Kan niet, om half acht pubquiz in De Zijlsluis. Maandag?"], ["m", "16:53", "Maandag om negen uur. Iebe van het bestuur komt er ook bij."], ["t", "19:31", "Quiz begint zo. Fijne avond, tot maandag!"], ["d", "zondag 13 december"], ["t", "07:50", "Heino belde me. Ik kan het niet geloven."]] },
+    { name: "Hindrik Glazenburg", sub: "oud-vrijwilliger", msgs: [["d", "maandag 7 december"], ["m", "11:00", "Hindrik, je hoeft niet meer te komen. Je hebt klanten uitgescholden en geld uit de fooienpot gehaald."], ["t", "11:30", "Dat geld leende ik maar. Twintig jaar heb ik voor niks gesjouwd."], ["d", "zaterdag 12 december"], ["t", "18:40", "Ik heb ingesproken."], ["t", "19:06", "Ik sta voor de deur. Doe open!"], ["t", "19:12", "Dan niet. Ik ga naar de bingo."]] },
+    { name: "Gretha Iwema", sub: "projectontwikkelaar", msgs: [["d", "woensdag 9 december"], ["t", "09:15", "Mijn bod op het pand: € 640.000. Er komen twaalf appartementen."], ["m", "09:40", "Tweede Kans blijft waar het is, Gretha."], ["t", "09:41", "Dat zien we nog wel. De gemeente is op mijn hand."], ["d", "zaterdag 12 december"], ["t", "18:20", "Laatste kans, Geeske. Ik zit op de boot, maar je kunt me bellen."]] },
+    { name: "Ide", sub: "man", msgs: [["d", "zaterdag 12 december"], ["t", "16:30", "Ik ben bij Gaitske. Ze is jarig, ik blijf eten."], ["m", "16:35", "Doe haar de groeten! Ik ruim nog even op."], ["m", "19:42", "Hoor ik daar de achterdeur? Iemand komt het magazijn in. Ik bel je zo terug."], ["t", "20:30", "Geeske? Je zou terugbellen."], ["t", "21:40", "Je neemt niet op. Ik vraag Heino even te kijken."]] },
+    { name: "Heino", sub: "zoon", msgs: [["d", "zaterdag 12 december"], ["t", "21:50", "Pa belde. Ik rijd na het concert even langs de winkel."], ["t", "22:20", "Over twintig minuten ben ik er. Neem eens op, mam!"]] }
+  ],
+  calls: [["21:41", "gemist", "Ide", "2 keer"], ["20:31", "gemist", "Ide", ""], ["19:41", "uit", "Ide", "1 min"], ["18:40", "gemist", "Hindrik Glazenburg", "voicemail"], ["16:20", "in", "Imkje Idema", "3 min"], ["vr 15:30", "uit", "Rommelroute klantenservice", "9 min"]],
+  voicemail: { from: "Hindrik", day: "za", time: "18:40", text: "Geeske, met Hindrik. Twintig jaar heb ik voor jou gesjouwd, en dan zet je me zo op straat? Vanavond kom ik mijn spullen halen. En dan hoor je nog van me." },
+  photos: [
+    { img: ["dark", ["shelf", 150, 184, 1.2]], t: "za 12 dec · 15:10", p: "Magazijn, Tweede Kans", note: "Een stelling vol dozen. Op de bovenste plank staan zeven gietijzeren strijkbouten op een rij. Bijschrift: ‘Zeven strijkbouten voor Gooitzen. Maandag opgehaald.’" },
+    { img: ["wall", ["laptop", 150, 166, 1.3]], t: "vr 11 dec · 14:55", p: "Schermfoto Rommelroute", note: "Een advertentie van verkoper ‘ZijlVintage’: ‘Antieke zilveren suikerpot, 1780. € 3.400. Verkocht.’ Op de achtergrond staat een groene deur met het bordje ‘Alleen personeel’. Bijschrift: ‘Dat is ónze magazijndeur!’" },
+    { img: ["desk", ["letter", 150, 170, 1.4]], t: "vr 11 dec · 15:05", p: "Innameregister, Tweede Kans", note: "‘Di 1 december · 10:20 · nalatenschap mevr. Idema · aangenomen door: Gysbert · inhoud: servies (2 dozen), boeken (1 doos).’ Over zilver staat er niets." },
+    { img: ["day", ["house", 150, 178, 1]], t: "za 3 okt · 11:00", p: "Zijlweg 64", note: "Bijschrift: ‘Dertig vrijwilligers, één grote familie.’" }
+  ],
+  feed: [
+    { who: "Gysbert Hettema", sub: "Café De Zijlsluis", t: "za 19:31", text: "Pubquiz! Team De Tweede Kansen gaat vanavond winnen.", img: ["dark", ["table", 150, 150, 1.3], ["glass", 120, 90, 1], ["glass", 180, 90, 1]], cm: "Gelmer: Gysbert, jij miste ronde 1 en 2! Pas om tien over acht schoof je aan, met een druipnatte jas. (22:20)" },
+    { who: "Hindrik Glazenburg", sub: "Dorpshuis Hollumerzijl", t: "za 19:20", text: "Geen winkel meer, dan maar bingo op zaterdagavond.", img: ["wall", ["card", 150, 150, 1.4]], cm: "Hotske: Hindrik zat van kwart over zeven tot tien uur naast mij. Geen rondje gemist, en niks gewonnen! (22:10)" },
+    { who: "Gretha Iwema", sub: "Veerboot naar Lauwerhaven", t: "za 18:35", text: "Terug van een mooie dag op het eiland.", img: ["water", ["boat", 150, 150, 1.1]], cm: "Gelske: Fijn dat je mee was! De hele overtocht samen in de kajuit, en om kwart over acht stonden we op de kade. (20:40)" },
+    { who: "Gaitske Imming", sub: "Hemmeldam", t: "za 19:45", text: "Jarig! De hele familie aan tafel. Ide snijdt de taart aan.", img: ["wall", ["table", 150, 150, 1.3], ["plate", 150, 104, 1]], cm: "Ide: Het was gezellig, zus. Ik bleef tot half elf. (23:00)" },
+    { who: "Heino Heeringa", sub: "Concertzaal Harlingerwold", t: "za 19:05", text: "Vanavond vooraan!", img: ["night", ["stage", 150, 170, 1]], cm: "Harke: Van zeven tot tien samen vooraan. Daarna moest Heino ineens weg. (22:15)" }
+  ],
+  mail: [
+    { box: "Concepten", from: "Aan: Iebe Galema, bestuur Tweede Kans", t: "za 17:20", s: "Giften verdwijnen", b: "Beste Iebe, sinds de zomer verdwijnen er dure spullen uit de giften. Op Rommelroute verkoopt ‘ZijlVintage’ ze door: de suikerpot van mevrouw Idema (€ 3.400), een tegeltableau (€ 1.250) en een Friese staartklok (€ 2.900). Samen € 7.550. Alle drie zijn ze in ons magazijn gefotografeerd, voor de groene deur. Alle drie zijn ze aangenomen door dezelfde persoon. Maandag praten we met hem, daarna gaan we naar de politie. Geeske" },
+    { box: "Inbox", from: "Imkje Idema", t: "wo 9 dec", s: "De spullen van mijn moeder", b: "Beste mevrouw Heeringa, dank dat u de spullen van mijn moeder hebt opgehaald. In de doos met servies zat ook haar zilveren suikerpot uit 1780. Ik hoop dat hij bij u een goed nieuw thuis vindt. Hartelijke groet, Imkje Idema" },
+    { box: "Inbox", from: "Rommelroute klantenservice", t: "vr 16:05", s: "Re: verkoper ZijlVintage", b: "Beste mevrouw Heeringa, wij mogen geen gegevens van verkopers delen. Wel kunnen wij zeggen dat ‘ZijlVintage’ alle spullen liet ophalen in Hollumerzijl, op zaterdagmiddag na vijf uur." }
+  ],
+  notes: [{ t: "sleutels", b: "Voordeur en achterdeur magazijn (elektronisch):\nSleutel 1 = ik\nSleutel 2 = Heino (reserve)\nSleutel 3 = Gysbert\nVrijwilligers hebben geen sleutel. Zij komen alleen binnen als een van ons er is." }, { t: "ZijlVintage", b: "Suikerpot Idema (dec): aangenomen door G.\nTegeltableau (aug): aangenomen door G.\nStaartklok (okt): aangenomen door G.\nAllemaal gefotografeerd voor onze groene magazijndeur.\nMa 9:00 praten, Iebe erbij." }, { t: "Gretha", b: "Bod € 640.000. Nee is nee." }],
+  agenda: [["ma 14 dec", "09:00", "Gesprek Gysbert, met Iebe (bestuur)"], ["ma 14 dec", "11:00", "Gooitzen haalt de 7 strijkbouten op"], ["za 19 dec", "10:00", "Kerstmarkt in de winkel"]],
+  slot: [["09:28", "Voordeur · open", "sleutel 1"], ["09:41", "Achterdeur magazijn · open", "sleutel 3"], ["17:00", "Voordeur · dicht en op slot", "sleutel 1"], ["17:12", "Achterdeur magazijn · dicht en op slot", "sleutel 3"], ["19:05", "Voordeur · er wordt aangebeld", "niet opengedaan"], ["19:40", "Achterdeur magazijn · open", "sleutel 3"], ["19:58", "Achterdeur magazijn · dicht en op slot", "sleutel 3"], ["22:38", "Voordeur · open", "sleutel 2"]],
+  gezond: { steps: [["17:00–19:39", "1.240 stappen", "opruimen en prijzen plakken"], ["19:40–19:50", "45 stappen", "in het magazijn"], ["19:51–22:40", "0 stappen", ""]], heart: [["19:30", "72"], ["19:39", "74"], ["19:44", "96"], ["19:48", "128"], ["19:50", "147"], ["19:51", "horloge meldt: harde val"], ["19:53", "geen meting meer"]] },
+  opts: {
+    dader: ["Hindrik Glazenburg", "Gysbert Hettema", "Gretha Iwema", "Ide Heeringa", "Heino Heeringa", "Een inbreker"],
+    bewijs: ["De voicemail van Hindrik", "De deurbel om 19:05", "Het slot: om 19:40 ging de achterdeur van het magazijn open met sleutel 3", "De verjaardagsfoto van Gaitske", "Het bod van Gretha op het pand", "De reactie van Gelmer onder de quizfoto"],
+    motief: ["Geeske ontdekte dat hij dure giften achterhield en via Rommelroute verkocht: samen € 7.550", "Ze had hem ontslagen", "Ze wilde het pand niet verkopen", "Een erfenis: het pand", "Ruzie over de openingstijden", "Ze wilde stoppen en de winkel sluiten"]
+  },
+  answer: { dader: 1, bewijs: [2, 5], motief: 0 },
+  solution: [
+    { t: "Geen ongeluk", p: "Om 19:39 was Geeske rustig aan het opruimen; haar hartslag was 74. Om 19:40 ging de achterdeur van het magazijn open en om 19:42 appte ze Ide dat er iemand binnenkwam. Daarna liep haar hartslag op: 96, 128, 147. Om 19:51 meldde haar horloge een harde val. Een stelling die vanzelf omvalt, maakt je eerst niet zo bang." },
+    { t: "Sleutel 3", p: "Volgens Geeskes notities zijn er drie sleutels: 1 van Geeske, 2 van Heino en 3 van Gysbert. Vrijwilligers hebben er geen. Om 19:40 ging de achterdeur open met sleutel 3, en om 19:58 deed sleutel 3 hem weer op slot: zeven minuten nadat Geeske viel." },
+    { t: "De quiz was een smoes", p: "Gysbert appte om 19:31 dat de quiz begon en zette een foto uit De Zijlsluis online. Maar volgens quizmaster Gelmer miste hij ronde 1 en 2 en schoof hij pas om tien over acht aan, met een druipnatte jas. Op de foto van die middag staan zeven strijkbouten; in het magazijn lagen er nog maar zes." },
+    { t: "De anderen", p: "Hindrik belde om 19:05 aan, maar Geeske deed niet open en hij had geen sleutel. Van kwart over zeven tot tien zat hij bij de bingo. Gretha zat tot kwart over acht op de veerboot. Ide was op de verjaardag van Gaitske in Hemmeldam en Heino stond tot tien uur bij het concert in Harlingerwold. Een inbreker had geen sleutel 3, en de € 312 in de kassalade was er nog." },
+    { t: "Het motief", p: "Gysbert nam de giften aan. Dure spullen schreef hij niet in het register: hij fotografeerde ze in het magazijn en verkocht ze als ‘ZijlVintage’ op Rommelroute, samen voor € 7.550. Geeske ontdekte het en wilde maandag met het bestuur en daarna met de politie praten. In het magazijn sloeg Gysbert haar met een oude strijkbout. Daarna trok hij de stelling om en nam hij de strijkbout mee." }
+  ],
+  verdict: "‘Het was <b>Gysbert Hettema</b>, met <b>een strijkbout</b>, in het <b>magazijn</b>.’"
+});
 let bd = store.get(BKEY) || { cur: null, cases: {} };
 if (!bd.cases) bd = { cur: null, cases: {} };
 const saveB = () => store.set(BKEY, bd);
@@ -8091,7 +8528,7 @@ const TSKIN = ["#f3cba8", "#ebba94", "#dca47c", "#c88a62", "#a8704b", "#7d5236"]
 const THC = ["#2a1d15", "#4a2f1c", "#6b4527", "#a0703a", "#d6b25e", "#a3a39c", "#b5502c", "#1f1a17"];
 const TTOP = ["#4f6475", "#7a3b32", "#3f5a45", "#4a4f6b", "#8a6a3a", "#5f6468", "#2f3a4a", "#6b3f5c", "#8a4f2a"];
 const TLEG = ["#2b2f36", "#3a3a3c", "#45403a", "#26303d", "#4b4237"];
-const TFEM = new Set("marjolijn amarins zwanet liselore greet sytske lysbeth orla annet ymkje petra wies pleun roosje mathilde myrthe meike magda ninke jeltje janneke lonneke irma ietske hilje giena haukje heiltje ilonka gesien fieke elly diede dianne berdien christel brechtje annemiek coby carlijn bets claartje ceciel bente pieternel paulien grada fiene ditte gertie fardau eelkje gesina gerlinde fronika didi gepke eefke jacintha klazien joanne ivanka jinte kayleigh ilja kaatje tjalda ulrika lisanne leida wietske anneloes dinanda roosmarijn madelon berendina annefleur bregje clasina dieneke elske florentine dorothea josien harmke inez juultje hermien koosje klasina janke ike marjolein leontien nicolien lieske nolda machteld liane priscilla suzanna sientje yolande lieneke tamar marlous annick floor hester nienke christa dorette herma inge geertje klaartje froukje aukje mieke corrie hiske karlijn ida afke sjoukje marrit antje klaske dieuwke renske grietje minke annerieke elsbeth dorien neeltje yfke annemijn ariane baukje clementia leonoor josefien jantje eva-lotte linde mientje marlou rosanne selma hedwig quinty gijsje lidewij rowena dirkje annelot jozefien floortje odilia wilmijn nynke djoeke evelien margreet femke-lot vera jildou hinke lize dineke mirabella wendolien silke mariska aleida fenneke mirte jorien hennie saartje agnes truida yvette quirine kirsten liselot annegien marijke imke leonie isaura wieteke rosalie ottelien dorine celine tessel marga henriëtte ylva margje annabel gonda fabienne riet lucienne mirella hanneke selina wendela nadine petronella jitske desirée desiree elodie rinske femmy brecht liesje ingeborg annemoon rixt celeste lotus jolanda ankie sabine adelheid bertha mirthe dewi noortje robin hendrika marlies cornelia tjitske fleur willemijn romy ottilie noa hilde zara juul gonnie saar fien isabella rosalind trui clementine fenna lieke merel femke esmee noor yara camille greta hanna lies marie margaretha lola jikke sterre isolde hendrikje annie liesbeth mevrouw juffrouw barones tante oma zuster moeder dochter zus weduwe mevr anouk ria lotte samira sanne mila lisa eva sophie anneke wilma agatha wilhelmina charlotte ilse esra ingrid marieke femke anna emma julia sara fleur iris noor tess linda petra ellen karin monique yvonne joke truus greet mien els annet margriet hanna saskia nadia fatima yara lieke jet roos kim naomi vera isa nina lena amira julia marloes ilona sylvia gerda bep dora fenna hilde jolien lieve maud nienke romy sanna tamara ymke zoë zoe evi demi sharon anja astrid carla dewi esther floor gwen hester ines jasmijn kiki liza mirjam nora olga pien rosa selma trees ursula veerle wendy aaltje aafke birgit cato daphne elise frida gea heleen joyce kaat loes maaike nelleke odette patricia rianne silvia tineke willemijn yasmin hannelore yolanthe philippa albertine gerdien rozemarijn wanda ietje mareike philomena quirien femmie trijntje annabella godelieve constance jolein geesje coosje".split(" "));
+const TFEM = new Set("marjolijn amarins zwanet liselore greet sytske lysbeth orla annet ymkje petra wies pleun roosje mathilde myrthe meike magda ninke jeltje janneke lonneke irma ietske hilje giena haukje heiltje ilonka gesien fieke elly diede dianne berdien christel brechtje annemiek coby carlijn bets claartje ceciel bente pieternel paulien grada fiene ditte gertie fardau eelkje gesina gerlinde fronika didi gepke eefke jacintha klazien joanne ivanka jinte kayleigh ilja kaatje tjalda ulrika lisanne leida wietske anneloes dinanda roosmarijn madelon berendina annefleur bregje clasina dieneke elske florentine dorothea josien harmke inez juultje hermien koosje klasina janke ike marjolein leontien nicolien lieske nolda machteld liane priscilla suzanna sientje yolande lieneke tamar marlous annick floor hester nienke christa dorette herma inge geertje klaartje froukje aukje mieke corrie hiske karlijn ida afke sjoukje marrit antje klaske dieuwke renske grietje minke annerieke elsbeth dorien neeltje yfke annemijn ariane baukje clementia leonoor josefien jantje eva-lotte linde mientje marlou rosanne selma hedwig quinty gijsje lidewij rowena dirkje annelot jozefien floortje odilia wilmijn nynke djoeke evelien margreet femke-lot vera jildou hinke lize dineke mirabella wendolien silke mariska aleida fenneke mirte jorien hennie saartje agnes truida yvette quirine kirsten liselot annegien marijke imke leonie isaura wieteke rosalie ottelien dorine celine tessel marga henriëtte ylva margje annabel gonda fabienne riet lucienne mirella hanneke selina wendela nadine petronella jitske desirée desiree elodie rinske femmy brecht liesje ingeborg annemoon rixt celeste lotus jolanda ankie sabine adelheid bertha mirthe dewi noortje robin hendrika marlies cornelia tjitske fleur willemijn romy ottilie noa hilde zara juul gonnie saar fien isabella rosalind trui clementine fenna lieke merel femke esmee noor yara camille greta hanna lies marie margaretha lola jikke sterre isolde hendrikje annie liesbeth mevrouw juffrouw barones tante oma zuster moeder dochter zus weduwe mevr anouk ria lotte samira sanne mila lisa eva sophie anneke wilma agatha wilhelmina charlotte ilse esra ingrid marieke femke anna emma julia sara fleur iris noor tess linda petra ellen karin monique yvonne joke truus greet mien els annet margriet hanna saskia nadia fatima yara lieke jet roos kim naomi vera isa nina lena amira julia marloes ilona sylvia gerda bep dora fenna hilde jolien lieve maud nienke romy sanna tamara ymke zoë zoe evi demi sharon anja astrid carla dewi esther floor gwen hester ines jasmijn kiki liza mirjam nora olga pien rosa selma trees ursula veerle wendy aaltje aafke birgit cato daphne elise frida gea heleen joyce kaat loes maaike nelleke odette patricia rianne silvia tineke willemijn yasmin hannelore yolanthe philippa albertine gerdien rozemarijn wanda ietje mareike philomena quirien femmie trijntje annabella godelieve constance jolein geesje coosje bettina cobie ciska clazien berber celia engelien dorith elfriede diny fietje flora geeske imkje gaitske gretha hotske gelske laila karolien kyra lienke liv tirza mette toosje sabrina valerie".split(" "));
 const TTITLE = {
   Baron: { hat: "top", mono: 1, f: 0, hair: "short" },
   Mevrouw: { f: 1, hair: "bun", pearls: 1 },
@@ -10128,6 +10565,112 @@ DBCASES.push(
     story: "Op 7 november reed chauffeur Joeri Kampinga ’s nachts op de Veerdijk een fietser aan. Hij reed door, en vertelde Laurens Klinkenberg dat hij een paaltje had geraakt. Op zaterdagavond bekeek Laurens de dashcam van taxi 7. Om 23:48 sms’te hij Joeri dat hij de beelden maandag naar de politie zou brengen. Joeri bedacht een alibi. Om 02:04 belde hij vanaf de taxistandplaats met een prepaid telefoon de centrale en bestelde een rit naar Lindenhoeve. Laurens gaf die rit aan taxi 7. Om 02:20 zette Joeri de meter aan, maar hij reed naar de Remiseweg. Hij parkeerde buiten het hek, ging met de chauffeurscode de garage in en pakte een moersleutel. In het kantoor sloeg hij Laurens neer en nam het geheugenkaartje mee. Om 03:08 zette hij de meter uit en betaalde de € 62 uit eigen zak. Hij vergat dat de kentekencamera’s hem wél zagen, en de camera op de Veerdijk niet."
   })
 );
+if (!PP.vleugel) PP.vleugel = () => '<ellipse cy="2" rx="78" ry="6" fill="#000" opacity=".3"/>\n <path d="M-62 -6L-58 0M60 -6L56 0M24 -6L22 0" stroke="#111" stroke-width="5" stroke-linecap="round"/>\n <path d="M-70 -58H40Q76 -58 76 -40V-22Q76 -8 58 -8H-70Z" fill="#17171a" stroke="#000" stroke-width="1.6"/>\n <path d="M-66 -52H38Q68 -52 70 -40" stroke="#4a4a52" stroke-width="2" fill="none"/>\n <path d="M-70 -58L58 -112L64 -104L-62 -58Z" fill="#232328" stroke="#000" stroke-width="1.4"/><path d="M8 -58L30 -96" stroke="#9a9aa2" stroke-width="2"/>\n <rect x="-76" y="-48" width="20" height="10" fill="#f4f1e8" stroke="#111" stroke-width="1"/>'.concat([0, 1, 2, 3].map((i) => '<rect x="'.concat(-75 + i * 5, '" y="-48" width="2.6" height="6" fill="#111"/>')).join(""), '\n <path d="M-62 -8L-62 -26H-56V-8" fill="#2a2a2e"/><circle cx="-6" cy="-14" r="2" fill="#c9a23a"/><circle cx="2" cy="-14" r="2" fill="#c9a23a"/>');
+if (!PP.kaasrek) PP.kaasrek = () => {
+  const cheese = (x, y) => '<g transform="translate('.concat(x, " ").concat(y, ')"><path d="M-13 0v-9q13 -4 26 0v9q-13 4 -26 0z" fill="#e8b94a" stroke="#7a5418" stroke-width="1.2"/><ellipse cy="-9" rx="13" ry="3" fill="#f3cf6a" stroke="#7a5418" stroke-width="1"/></g>');
+  let s = '<ellipse cy="2" rx="70" ry="5" fill="#000" opacity=".3"/><path d="M-64 0V-150M64 0V-150" stroke="#7a5a36" stroke-width="5"/>';
+  [0, 1, 2, 3].forEach((r) => {
+    const y = -4 - r * 38;
+    s += '<rect x="-66" y="'.concat(y, '" width="132" height="5" fill="#a07a4a" stroke="#5a3e20" stroke-width="1"/>');
+    [-44, -15, 14, 43].forEach((x, i) => {
+      if (!(r === 2 && i > 1)) s += cheese(x, y);
+    });
+  });
+  return s;
+};
+if (!PP.pekelbad) PP.pekelbad = () => '<ellipse cy="3" rx="112" ry="6" fill="#000" opacity=".3"/><path d="M-108 0V-34H108V0Z" fill="#c4ccd0" stroke="#4c5459" stroke-width="2"/>\n <path d="M-104 -30H104" stroke="#e6ecef" stroke-width="2"/><rect x="-104" y="-28" width="208" height="7" fill="#7fa7b5" opacity=".8"/>\n '.concat([-80, -46, -12, 22, 56, 86].map((x, i) => '<ellipse cx="'.concat(x, '" cy="').concat(-27 + i % 2 * 2, '" rx="13" ry="4" fill="#f0d27a" stroke="#7a5418" stroke-width="1"/>')).join(""), '\n <path d="M-108 -12H108" stroke="#8a9398" stroke-width="1.4"/><text x="0" y="-4" font-size="8" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" fill="#4c5459">PEKELBAD 2</text>');
+DBCASES.push(
+  dbCase({
+    id: "piano",
+    nr: "015",
+    town: "Lemmerwoude",
+    title: "Vals gestemd",
+    blurb: "Tussen de vleugels van een pianohandel ligt de eigenaar, met een stemhamer naast zich. De stemmer zat die avond in het dorpshuis. Zegt zijn telefoon.",
+    brief: dbBrief("dood Koenraad Lamoree, Lemmerwoude", "<p>Op vrijdag 4 december 2026 om 08:40 vond leerling-stemmer <b>Laila Joustra</b> de eigenaar van pianohandel en stemmerij <b>Klavier & Snaar</b>, <b>Koenraad Lamoree</b> (63), dood in de showroom aan de <b>Orgelstraat 12</b>. Hij lag tussen twee vleugels. Hij is op zijn hoofd geslagen met een stemhamer uit het rek in de werkplaats. Hij overleed op donderdag 3 december tussen 19:30 en 21:00.</p><p>Zijn telefoon, <b>06-41927305</b>, lag in de werkplaats. De winkel ging donderdag om 18:00 dicht.</p><p>Er hangen camera’s aan de voorkant, in de <b>Orgelstraat</b>, en achter, in de <b>Snaarsteeg</b>, bij de deur van de werkplaats.</p>"),
+    P: [
+      ["koenraad", "Koenraad Lamoree", "Overleden 03-12-2026", [["Geboren", "21 juni 1963 (63)"], ["Adres", "Orgelstraat 12, Lemmerwoude (woning boven de winkel)"], ["Telefoon", "06-41927305"], ["Functie", "Eigenaar Klavier & Snaar, pianohandel en stemmerij"], ["Voertuig", "LW-118-L, zwarte stationwagen"], ["Personeel", "Stemmer <b>Lorenz Jongeneel</b>; leerling-stemmer <b>Laila Joustra</b>"], ["Familie", "Dochter <b>Karolien Lamoree</b> (enige erfgenaam)"]]],
+      ["lorenz", "Lorenz Jongeneel", "Pianostemmer bij Klavier & Snaar", [["Geboren", "8 februari 1979 (47)"], ["Adres", "Hamerstraat 30, Lemmerwoude"], ["Telefoon", "06-58312946"], ["Voertuig", "Rijdt in de bedrijfsbus <b>LW-306-K</b> en neemt die mee naar huis"], ["Taken", "Stemt piano’s bij klanten thuis. Krijgt van klanten die niet thuis zijn soms een reservesleutel mee."]], ["4 december 2026 · 13:00", [["R", "Waar was u gisteravond tussen half acht en negen?"], ["S", "In Dorpshuis De Klinker in Langesloot. Daar staat een vleugel voor het concert van vrijdag. Ik was er van tien voor zeven tot tien uur."], ["R", "Bent u daar tussendoor weggeweest?"], ["S", "Nee. Stemmen doe je in één keer, anders ben je je gehoor kwijt. Kijk maar op mijn telefoon: die was de hele avond in Langesloot."], ["R", "U stemt ook bij mensen thuis, met hun sleutel."], ["S", "Soms. Als ze niet thuis zijn. Daar is nooit iets mee gebeurd."], ["R", "Wanneer sprak u Koenraad voor het laatst?"], ["S", "Gistermiddag. Over de planning. Niets bijzonders."]]]],
+      ["jules", "Jules Kremer", "Klant", [["Geboren", "15 oktober 1970 (56)"], ["Adres", "Kweldervaart 9, Lemmerwoude-Zuid"], ["Telefoon", "06-27640518"], ["Voertuig", "LW-772-J, rode stationwagen"], ["Let op", "Eist € 8.000 terug van Klavier & Snaar: zijn vleugel raakte bij de bezorging beschadigd. Schreef op 1 december: “Als ik mijn geld niet krijg, zul je het merken.”"]], ["4 december 2026 · 15:30", [["R", "U was gisteravond bij de winkel."], ["S", "Ja, om half zeven. Ik heb aangebeld en hij liet me binnen. Ik wilde mijn geld. We schreeuwden allebei. Na een kwartier ben ik weggegaan."], ["R", "En daarna?"], ["S", "Naar huis. Om vijf over zeven heb ik hem nog gebeld om sorry te zeggen. Hij zei dat hij geen tijd had, hij wachtte op iemand."], ["R", "Op wie?"], ["S", "Dat zei hij niet. Ik ben de hele avond thuis gebleven. Mijn vrouw kan het zeggen."]]]],
+      ["karolien", "Karolien Lamoree", "Dochter van het slachtoffer", [["Geboren", "2 april 1990 (36)"], ["Adres", "Klokkenlaan 5, Lemmerwoude-Noord"], ["Telefoon", "06-73185429"], ["Beroep", "Dirigent van Kamerkoor Lemmerwoude"], ["Let op", "Enige erfgenaam. Vroeg haar vader op 20 november om een lening van € 15.000; hij weigerde."]], ["4 december 2026 · 11:00", [["R", "Wanneer sprak u uw vader voor het laatst?"], ["S", "Woensdag. Hij was somber. Hij zei dat er iets niet klopte met de stemmerij, maar niet wat."], ["R", "U vroeg hem om geld."], ["S", "Ja, voor mijn koor. Hij zei nee. Dat was niet de eerste keer. Daar vermoord je je vader toch niet om?"], ["R", "Waar was u gisteravond?"], ["S", "Repetitie, in de kerk in Lemmerwoude-Noord. Van half acht tot tien. Dertig zangers hebben me gezien."]]]],
+      ["laila", "Laila Joustra", "Leerling-stemmer · vond het lichaam", [["Geboren", "30 augustus 2004 (22)"], ["Adres", "Ketelstraat 3, Lemmerwoude"], ["Telefoon", "06-19468237"], ["Voertuig", "geen, fiets"]], ["4 december 2026 · 09:30", [["R", "U vond hem vanochtend."], ["S", "Om twintig voor negen. De achterdeur van de werkplaats was niet op slot. Hij lag tussen de twee vleugels in de showroom."], ["R", "Mist er iets?"], ["S", "De stemagenda van dit jaar. Die ligt altijd op zijn bureau. En hij had gisteren een stapel papieren van de politie naast die agenda gelegd. Die is ook weg."], ["R", "Wie had er sleutels van klanten?"], ["S", "Die hangen in het sleutelkastje in de werkplaats. Lorenz nam ze mee als hij bij mensen thuis ging stemmen. Ik mag dat nog niet."], ["R", "Waar was u gisteravond?"], ["S", "Thuis. Ik heb geoefend op mijn eigen piano tot een uur of elf."]]]]
+    ],
+    K: [
+      ["LW-306-K", "Witte bestelbus met een stemvork op de zijkant", [["Eigenaar", "<b>Klavier & Snaar</b>"], ["Vaste bestuurder", "<b>Lorenz Jongeneel</b> (neemt de bus mee naar huis)"]], ["03-12 · 18:44 · Lemmerbrug, richting Langesloot", "03-12 · 19:50 · Lemmerbrug, richting Lemmerwoude-centrum", "03-12 · 20:44 · Lemmerbrug, richting Langesloot", "03-12 · 22:16 · Lemmerbrug, richting Lemmerwoude-centrum"]],
+      ["LW-772-J", "Rode stationwagen", [["Eigenaar", "<b>Jules Kremer</b>"]], ["03-12 · 18:19 · Zuidsingel, richting Lemmerwoude-centrum", "03-12 · 18:52 · Zuidsingel, richting Lemmerwoude-Zuid"]],
+      ["LW-118-L", "Zwarte stationwagen", [["Eigenaar", "<b>Koenraad Lamoree</b>"]], ["Geen registraties op 03-12"]]
+    ],
+    T: [
+      ["06-41927305", "Houder: Koenraad Lamoree", ["03-12 · 16:12 · inkomend gesprek van de familie Kalf (9 min)", "03-12 · 17:30 · sms naar <b>06-58312946</b>: “Ik heb je stemagenda naast de aangiftes gelegd. Kalf, Lohman, Leferink: bij alle drie werd ingebroken, een paar dagen nadat jij er was geweest. Geen braaksporen. Jij had hun sleutels. Morgen om negen uur ga ik naar de politie.”", "03-12 · 17:36 · sms van 06-58312946: “Koenraad, dat is toeval. Ik moet vanavond de vleugel in De Klinker stemmen. Daarna kom ik het uitleggen.”", "03-12 · 17:38 · sms naar 06-58312946: “Ik zit tot tien uur in de werkplaats.”", "03-12 · 19:05 · inkomend gesprek van 06-27640518 (1 min)", "03-12 · 20:07 · laatste contact · mast Lemmerwoude-centrum"]],
+      ["06-58312946", "Houder: Lorenz Jongeneel", ["03-12 · 17:36 · sms naar 06-41927305", "03-12 · 18:00 tot 18:40 · mast Lemmerwoude-centrum", "03-12 · 18:47 tot 22:10 · mast Langesloot", "03-12 · 22:20 tot 04-12 · 07:50 · mast Lemmerwoude-centrum"]],
+      ["06-27640518", "Houder: Jules Kremer", ["03-12 · 18:22 tot 18:48 · mast Lemmerwoude-centrum", "03-12 · 18:56 tot 04-12 · 08:00 · mast Lemmerwoude-Zuid", "03-12 · 19:05 · uitgaand gesprek naar 06-41927305 (1 min)"]],
+      ["06-73185429", "Houder: Karolien Lamoree", ["03-12 · 19:10 tot 22:20 · mast Lemmerwoude-Noord"]],
+      ["06-19468237", "Houder: Laila Joustra", ["03-12 · 18:15 tot 04-12 · 08:25 · mast Lemmerwoude-centrum (Ketelstraat)", "04-12 · 08:43 · gesprek met 112 (6 min)"]]
+    ],
+    A: [
+      [["Klavier & Snaar", "Klavier", "Orgelstraat 12", "Orgelstraat", "Pianohandel", "Stemmerij"], "Orgelstraat 12 · pianohandel en stemmerij", ["Winkel donderdag open tot 18:00. De werkplaatsdeur aan de Snaarsteeg heeft een gewoon slot; sleutels hebben Lamoree, Jongeneel en Joustra.", "In het rek in de werkplaats ontbreekt één stemhamer. Die lag naast het lichaam.", "Op het bureau ontbreken de stemagenda 2026 en een map met aangiftes.", "Sleutelkastje werkplaats: reservesleutels van 11 klanten. Van drie sleutels is een kopie gemaakt; op de labels staat <b>Kalf</b>, <b>Lohman</b> en <b>Leferink</b>."]],
+      [["Dorpshuis De Klinker", "De Klinker", "Klinker", "Langesloot"], "Dorpshuis De Klinker, Langesloot", ["Beheerder: “Ik liet Lorenz om tien voor zeven binnen en ging naar huis. Hij zou de achterdeur achter zich dichttrekken.”", "Deurcontact achterdeur 03-12: 19:44 · open · 20:50 · open · 22:08 · open", "Pianiste van het concert, vrijdagochtend: “De onderste helft van de vleugel was mooi gestemd. De bovenste drie octaven waren nog vals. Alsof hij halverwege was opgehouden.”"]],
+      [["Aangiftes inbraak", "Inbraak", "Lindedreef 7", "Lindedreef", "Kalf", "Lohman", "Leferink"], "Aangiftes inbraak · Lemmerwoude 2026", ["03-10 · familie Lohman, Wijde Gang 2: sieraden weg, geen braaksporen", "06-11 · familie Leferink, Molenwal 18: laptop en € 900 weg, geen braaksporen", "27-11 · familie Kalf, Lindedreef 7: sieraden en € 2.300 weg, geen braaksporen", "Verklaring Liv Kalf: “Op 24 november werd onze piano gestemd. Wij waren niet thuis. De stemmer had onze reservesleutel, van de winkel.”"]],
+      [["Kerk Lemmerwoude-Noord", "Kerk", "Kamerkoor", "Klokkenlaan"], "Kerk Lemmerwoude-Noord", ["Koster: “Het kamerkoor repeteerde van half acht tot tien. Karolien stond de hele tijd voor het koor. In de pauze om kwart voor negen dronk ze thee met de sopranen.”"]],
+      [["Kweldervaart 9", "Kweldervaart"], "Kweldervaart 9, Lemmerwoude-Zuid · woonhuis", ["Bewoner: Jules Kremer", "Zijn vrouw: “Jules kwam om zeven uur thuis, nog boos. Hij heeft hem gebeld om sorry te zeggen. Daarna zaten we samen voor de tv.”"]]
+    ],
+    C: [
+      [["Orgelstraat", "Voorkant", "Showroom", "Winkel"], "Camera Orgelstraat", "Voordeur en etalage Klavier & Snaar", ["18:00 · Koenraad Lamoree draait het bordje om naar GESLOTEN", "18:27 · een man in een rode jas belt aan; Koenraad laat hem binnen", "18:44 · de man in de rode jas komt naar buiten en slaat de deur hard dicht", "Daarna gaat tot de volgende ochtend niemand meer door de voordeur"], [[["night", ["vleugel", 150, 172, 1], ["text", 150, 40, 1, "18:27 · voordeur", 14]], "18:27 · showroom"]]],
+      [["Snaarsteeg", "Achterkant", "Werkplaats", "Werkplaatsdeur"], "Camera Snaarsteeg", "Achterdeur van de werkplaats", ["20:01 · een witte bestelbus met een stemvork op de zijkant stopt in de steeg, kenteken <b>LW-306-K</b>", "20:02 · een man in een donkere jas opent de werkplaatsdeur met een sleutel en gaat naar binnen", "20:33 · dezelfde man komt snel naar buiten met een stapel mappen onder zijn arm en rijdt weg", "08:38 · Laila Joustra zet haar fiets in de steeg"], [[["night", ["car", 150, 170, 1.1], ["text", 150, 40, 1, "20:01 · LW-306-K", 14]], "20:01 · bestelbus"]]]
+    ],
+    hints: ["Wie kwam er na het telefoontje van 19:05 nog bij de winkel? Kijk bij Camera op <b>Snaarsteeg</b>.", "Zoek het kenteken van de bestelbus op. Klopt dat met wat de bestuurder in zijn verhoor zegt? Zoek ook het adres <b>De Klinker</b> op.", "Waarom zou hij het doen? Lees de sms’jes op de telefoon van Koenraad en zoek bij Adres op <b>Kalf</b>."],
+    qs: [
+      { q: "Wie heeft Koenraad Lamoree vermoord?", o: ["Jules Kremer", "Lorenz Jongeneel", "Karolien Lamoree", "Laila Joustra"], a: 1, x: "Lorenz zei dat hij de hele avond in De Klinker was. Maar zijn bus reed om 19:50 over de Lemmerbrug naar het centrum, stond om 20:01 in de Snaarsteeg en reed om 20:44 terug. De achterdeur van De Klinker ging om 19:44 en 20:50 open." },
+      { q: "Welk spoor ontkracht zijn alibi?", o: ["Zijn telefoon bij de mast Langesloot", "Het telefoontje van Jules om 19:05", "De bus LW-306-K om 19:50 en 20:44 op de Lemmerbrug, en de achterdeur van De Klinker", "Het sleutelkastje in de werkplaats"], a: 2, x: "Zijn telefoon liet hij met opzet in De Klinker liggen. Maar de kentekencamera en het deurcontact laten zien dat hij een uur weg was. De pianiste vond de vleugel maar half gestemd." },
+      { q: "Wat was het motief?", o: ["Hij wilde de zaak overnemen", "Koenraad wilde hem ontslaan omdat hij slordig stemde", "Een ruzie over een beschadigde vleugel", "Koenraad had ontdekt dat er met de sleutels van klanten was ingebroken, en zou naar de politie gaan"], a: 3, x: "Om 17:30 sms’te Koenraad dat bij Kalf, Lohman en Leferink was ingebroken vlak nadat Lorenz er had gestemd, zonder braaksporen. Van hun sleutels was een kopie gemaakt." }
+    ],
+    story: "Pianostemmer Lorenz Jongeneel liet kopieën maken van de reservesleutels die klanten hem meegaven. Een paar dagen na het stemmen kwam hij terug, als niemand thuis was. Bij de families Lohman, Leferink en Kalf nam hij sieraden en geld mee. Koenraad Lamoree legde zijn stemagenda naast de aangiftes en zag het. Om 17:30 sms’te hij Lorenz dat hij de volgende ochtend naar de politie ging. Lorenz bedacht een alibi. Om tien voor zeven liet hij zich in Dorpshuis De Klinker binnenlaten en begon aan de vleugel. Zijn telefoon liet hij daar liggen. Om 19:44 glipte hij door de achterdeur naar buiten en reed naar de Snaarsteeg. In de werkplaats pakte hij een stemhamer uit het rek. Tussen de vleugels sloeg hij Koenraad neer. Hij nam de agenda en de aangiftes mee en reed terug. Maar de vleugel kreeg hij die avond niet meer goed gestemd."
+  }),
+  dbCase({
+    id: "zuivel",
+    nr: "016",
+    town: "Kollumerhoek",
+    title: "Moord in de pekel",
+    blurb: "In het pekelbad van een kaasmakerij drijft de ploegleider van de nachtploeg tussen de kazen. In de pauze zat iedereen in de kantine. Bijna iedereen.",
+    brief: dbBrief("dood Kiliaan Lutgens, Kollumerhoek", "<p>Op dinsdag 1 december 2026 om 05:55 vond kaasmaker <b>Lienke Kluivers</b> van de ochtendploeg <b>Kiliaan Lutgens</b> (48), ploegleider van de nachtploeg van zuivelfabriek <b>De Koeienbel</b>, dood in pekelbad 2. Hij is verdronken. Op zijn armen en nek zitten blauwe plekken: iemand heeft hem onder water gehouden. Hij overleed tussen 01:30 en 02:30.</p><p>Zijn telefoon, <b>06-36051874</b>, zat in de borstzak van zijn bodywarmer en werkt nog. De nachtploeg werkt van 22:00 tot 06:00, met pauze van 01:30 tot 02:00. Naar de fabriek loopt maar één weg: de <b>Kollumerdijk</b>.</p><p>Er hangen camera’s in de <b>kantine</b> en bij de <b>expeditie</b>.</p>"),
+    P: [
+      ["kiliaan", "Kiliaan Lutgens", "Overleden 01-12-2026", [["Geboren", "17 mei 1978 (48)"], ["Adres", "Kade 14, Kollumerhoek"], ["Telefoon", "06-36051874"], ["Functie", "Ploegleider nachtploeg De Koeienbel"], ["Voertuig", "KH-140-L, blauwe hatchback"], ["Nachtploeg 30-11", "<b>Jarno Krikke</b> (kaasmaker), <b>Kyra Lokhorst</b> (laborant), <b>Jitse Leurink</b> (heftruck en pakhuis)"], ["Leidinggevende", "Directeur <b>Jacques Lieftink</b>"]]],
+      ["jitse", "Jitse Leurink", "Heftruckchauffeur en pakhuis · nachtploeg", [["Geboren", "4 september 1991 (35)"], ["Adres", "Leliestraat 7, Kollumerhoek"], ["Telefoon", "06-52718390"], ["Voertuig", "KH-529-J, donkergrijze bestelbus"], ["Taken", "Haalt de kazen uit het pekelbad en zet ze in de rekken van het pakhuis"]], ["1 december 2026 · 10:00", [["R", "Waar was u in de pauze?"], ["S", "Buiten. Ik rook, en in de kantine mag dat niet. Ik heb de hele pauze in mijn bus op de parkeerplaats gezeten, met de radio aan."], ["R", "Bent u met uw bus weggeweest?"], ["S", "Nee. Waar moet je om half twee ’s nachts heen? Die bus heeft van tien tot zes op de parkeerplaats gestaan."], ["R", "Hebt u Kiliaan in de pauze gezien?"], ["S", "Nee. Ik ben om tien voor drie weer aan het werk gegaan. Ik dacht dat hij op kantoor zat."], ["R", "Er verdwijnen kazen uit het pakhuis."], ["S", "Daar weet ik niks van. Ik zet ze alleen in de rekken."]]]],
+      ["jarno", "Jarno Krikke", "Kaasmaker · nachtploeg", [["Geboren", "12 januari 1984 (42)"], ["Adres", "Weidelaan 21, Kollumerhoek"], ["Telefoon", "06-48263917"], ["Voertuig", "KH-367-K, witte stationwagen"], ["Let op", "Kreeg op 30-11 om 22:10 een officiële waarschuwing van Lutgens, omdat hij voor de derde keer te laat kwam. Riep volgens collega’s: “Dat zet ik je betaald.”"]], ["1 december 2026 · 08:30", [["R", "U kreeg gisteravond een waarschuwing."], ["S", "Ja. Tien minuten te laat, door de mist. Ik was woest, dat geef ik toe. Ik heb dingen geroepen die ik niet meende."], ["R", "Waar was u in de pauze?"], ["S", "In de kantine, met Kyra. Van half twee tot twee. Daarna stond ik bij de kaasvaten."], ["R", "Waar was Kiliaan?"], ["S", "Die kwam niet in de kantine. Hij zei aan het begin van de nacht dat hij in de pauze “iets wilde nakijken in het pakhuis”."]]]],
+      ["kyra", "Kyra Lokhorst", "Laborant · nachtploeg", [["Geboren", "29 juli 1996 (30)"], ["Adres", "Kade 3, Kollumerhoek"], ["Telefoon", "06-71590428"], ["Voertuig", "geen, fiets"]], ["1 december 2026 · 09:15", [["R", "Wat hebt u vannacht gezien?"], ["S", "In de pauze zat ik met Jarno in de kantine. Jitse pakte zijn jas en ging naar buiten, roken. Dat doet hij altijd."], ["R", "Hebt u iets gehoord?"], ["S", "Rond tien voor twee een bonk bij de expeditie, en een motor. Ik dacht: een vrachtwagen."], ["R", "Wanneer kwam Jitse terug?"], ["S", "Laat. Na twintig voor drie. Hij heeft heel lang staan wassen bij de wasbak, tot zijn ellebogen. Hij zei dat hij pekel op zijn mouwen had."]]]],
+      ["lienke", "Lienke Kluivers", "Kaasmaker · ochtendploeg · vond het lichaam", [["Geboren", "6 november 1988 (38)"], ["Adres", "Molenpad 2, Kollumerhoek"], ["Telefoon", "06-24839615"]], ["1 december 2026 · 07:30", [["R", "U vond hem."], ["S", "Om vijf voor zes. Ik ging de pekelbaden nakijken. Tussen de kazen in bad 2 dreef iets blauws. Zijn bodywarmer."], ["R", "Viel u nog iets op?"], ["S", "Op de vloer bij de deur naar de expeditie lag een kaas, kapot. En er stond een steekwagen die daar niet hoort."]]]],
+      ["jacques", "Jacques Lieftink", "Directeur De Koeienbel", [["Geboren", "3 maart 1966 (60)"], ["Telefoon", "06-63170582"], ["Let op", "Liet in oktober een telling doen in het pakhuis: sinds september ontbreken <b>118 kazen</b> van 12 kilo, tweejarige boerenkaas"]]]
+    ],
+    K: [
+      ["KH-529-J", "Donkergrijze bestelbus", [["Eigenaar", "<b>Jitse Leurink</b>"]], ["30-11 · 21:53 · Kollumerdijk, richting De Koeienbel", "01-12 · 01:58 · Kollumerdijk, richting Lindwerd", "01-12 · 02:30 · Kollumerdijk, richting De Koeienbel", "01-12 · 06:09 · Kollumerdijk, richting Kollumerhoek"]],
+      ["KH-367-K", "Witte stationwagen", [["Eigenaar", "<b>Jarno Krikke</b>"]], ["30-11 · 22:08 · Kollumerdijk, richting De Koeienbel", "01-12 · 06:07 · Kollumerdijk, richting Kollumerhoek"]],
+      ["KH-140-L", "Blauwe hatchback", [["Eigenaar", "<b>Kiliaan Lutgens</b>"]], ["30-11 · 21:41 · Kollumerdijk, richting De Koeienbel"]]
+    ],
+    T: [
+      ["06-36051874", "Houder: Kiliaan Lutgens", ["30-11 · 23:10 · sms naar <b>06-63170582</b>: “Weer 24 kazen weg uit rek 9. Het gebeurt altijd in nachten dat de hele nachtploeg er is. Vannacht houd ik in de pauze zelf het pakhuis in de gaten.”", "30-11 · 23:20 · sms van 06-63170582: “Goed. Maar niet zelf de held uithangen. Bel mij.”", "01-12 · 01:47 · sms naar 06-63170582: “Bestelbus achteruit bij de expeditiedeur. Ik ga kijken.”", "01-12 · 01:48 · laatste contact · mast Kollumerhoek"]],
+      ["06-52718390", "Houder: Jitse Leurink", ["30-11 · 21:45 tot 01-12 · 01:56 · mast Kollumerhoek", "01-12 · 02:03 tot 02:24 · mast Lindwerd", "01-12 · 02:28 tot 06:12 · mast Kollumerhoek"]],
+      ["06-48263917", "Houder: Jarno Krikke", ["30-11 · 22:00 tot 01-12 · 06:10 · mast Kollumerhoek"]],
+      ["06-71590428", "Houder: Kyra Lokhorst", ["30-11 · 21:50 tot 01-12 · 06:15 · mast Kollumerhoek"]],
+      ["06-63170582", "Houder: Jacques Lieftink", ["30-11 · 23:20 · sms naar 06-36051874", "30-11 · 22:30 tot 01-12 · 06:30 · mast Leeuwbergen (thuis, 30 km verderop)", "01-12 · 06:02 · inkomend gesprek van 06-24839615 (3 min)"]],
+      ["06-24839615", "Houder: Lienke Kluivers", ["01-12 · 05:40 · mast Kollumerhoek", "01-12 · 05:57 · gesprek met 112 (5 min)", "01-12 · 06:02 · uitgaand gesprek naar 06-63170582 (3 min)"]]
+    ],
+    A: [
+      [["De Koeienbel", "Koeienbel", "Zuivelfabriek", "Kaasmakerij", "Pakhuis", "Pekelhal"], "Kollumerdijk 40 · zuivelfabriek en kaasmakerij", ["Pekelhal: twee pekelbaden. De deur naar de expeditie zit er vlak naast.", "Pakhuis rek 9: tweejarige boerenkaas. Na de nacht van 30-11 ontbreken er nog eens 22.", "Op de vloer van de pekelhal: een kapotte kaas uit rek 9 en een steekwagen van het pakhuis.", "Prikklok nachtploeg: Lutgens 21:44 · Leurink 21:56 · Lokhorst 21:58 · Krikke 22:10"]],
+      [["Opslag Kerstens", "Kerstens", "Lindwerd", "Opslagbox"], "Industrieweg 4, Lindwerd · verhuur opslagboxen", ["Box 12 gehuurd door <b>J. Leurink</b> sinds 2 september 2026, contant betaald.", "Toegangscode box 12 gebruikt op 01-12 om 02:09.", "Bij doorzoeking op 01-12: <b>46 kazen</b> van 12 kilo met het merk van De Koeienbel, waarvan 22 met de datum van rek 9."]],
+      [["Leliestraat 7", "Leliestraat"], "Leliestraat 7, Kollumerhoek · woonhuis", ["Bewoner: Jitse Leurink", "Buurman: “Jitse verkoopt de laatste tijd kaas op markten in de stad. Hele kazen, voor de helft van de prijs.”"]]
+    ],
+    C: [
+      [["Kantine", "Pauze", "Koffie"], "Camera kantine", "Kantine nachtploeg", ["01:30 · Jarno Krikke en Kyra Lokhorst gaan aan tafel zitten met koffie", "01:33 · Jitse Leurink pakt zijn jas en gaat naar buiten", "02:00 · Jarno Krikke en Kyra Lokhorst gaan weer aan het werk", "02:41 · Jitse Leurink komt binnen en wast lang zijn handen en onderarmen bij de wasbak"], [[["wall", ["table", 150, 175, 1.2], ["text", 150, 40, 1, "01:30 · kantine", 14]], "01:30 · kantine"]]],
+      [["Expeditie", "Expeditiedeur", "Laadperron", "Dock"], "Camera expeditie", "Expeditiedeur naast de pekelhal", ["01:35 · bestelbus <b>KH-529-J</b> rijdt achteruit tegen de expeditiedeur", "01:37 tot 01:45 · iemand in witte fabriekskleding met haarnetje rijdt met een steekwagen kazen naar de bus; het gezicht is niet te zien", "01:49 · een man in een blauwe bodywarmer loopt vanuit het pakhuis naar de expeditiedeur", "01:57 · de persoon in witte kleding gooit de achterdeuren dicht en rijdt weg", "Daarna geen beweging tot 05:30"], [[["night", ["car", 150, 170, 1.1], ["text", 150, 40, 1, "01:35 · KH-529-J", 14]], "01:35 · expeditie"]]]
+    ],
+    hints: ["Kiliaan zag om 01:47 een bestelbus bij de expeditiedeur. Kijk bij Camera op <b>Expeditie</b>.", "Van wie is die bus? Vergelijk zijn kenteken en zijn telefoon met wat hij in zijn verhoor zegt.", "Waar gingen de kazen heen? Zoek bij Adres op <b>Lindwerd</b>."],
+    qs: [
+      { q: "Wie heeft Kiliaan Lutgens vermoord?", o: ["Jarno Krikke", "Kyra Lokhorst", "Jitse Leurink", "Lienke Kluivers"], a: 2, x: "Jitse zei dat hij de hele pauze in zijn bus op de parkeerplaats zat. Maar zijn bus stond om 01:35 bij de expeditiedeur, reed om 01:58 over de Kollumerdijk naar Lindwerd en kwam om 02:30 terug." },
+      { q: "Welk spoor laat zien dat de dader in de pauze wegreed?", o: ["De bus KH-529-J op de Kollumerdijk om 01:58 en 02:30, en zijn telefoon bij de mast Lindwerd", "De waarschuwing die Jarno om 22:10 kreeg", "Het sms’je van Kiliaan om 23:10", "De kapotte kaas op de vloer van de pekelhal"], a: 0, x: "De kentekencamera zag zijn bus wegrijden en terugkomen. Zijn telefoon zat van 02:03 tot 02:24 bij de mast Lindwerd, en om 02:09 ging zijn opslagbox daar open." },
+      { q: "Wat was het motief?", o: ["Een ruzie over te laat komen", "Kiliaan betrapte hem toen hij kazen stal", "Hij wilde zelf ploegleider worden", "Hij had een schuld bij Kiliaan"], a: 1, x: "Al maanden verdwenen er kazen uit rek 9. Om 01:47 zag Kiliaan de bus bij de expeditiedeur en ging kijken. In de opslagbox van Jitse lagen 46 kazen van De Koeienbel." }
+    ],
+    story: "Sinds september stal heftruckchauffeur Jitse Leurink kazen uit het pakhuis van De Koeienbel. In de nachtpauze, als iedereen in de kantine zat, reed hij zijn bus naar de expeditiedeur. Hij bracht de kazen naar een opslagbox in Lindwerd en verkocht ze op markten. Directeur Jacques Lieftink zag dat er kazen misten. Ploegleider Kiliaan Lutgens besloot die nacht zelf op te letten. Om 01:33 ging Jitse “roken”. Om 01:47 sms’te Kiliaan dat hij een bus bij de expeditiedeur zag, en liep erheen. Bij het pekelbad betrapte hij Jitse met de steekwagen. Ze vochten. Een kaas viel kapot op de vloer. Jitse duwde Kiliaan in het pekelbad en hield hem onder. Om 01:57 reed hij weg met de kazen, alsof er niets was gebeurd. Om 02:41 waste hij in de kantine de pekel van zijn armen. Hij vergat dat de Kollumerdijk een kentekencamera heeft."
+  })
+);
 let dbd = store.get(DBKEY) || { cur: null, cases: {} };
 if (!dbd.cases) dbd = { cur: null, cases: {} };
 const saveDb = () => store.set(DBKEY, dbd);
@@ -11060,6 +11603,155 @@ BRCASES.push(
       ok: ["Dat denk ik ook. Ik ga naar de politie.", "Dank je. Ik maak zijn winkel open, zoals hij wilde. 📚"],
       bad: ["Hmm, dat klopt niet. Kijk nog eens naar de brieven."],
       story: "Dianne Feringa kocht bij papierrestaurateur Ekko Duijm 40 lege vellen papier uit de 17e eeuw. Daarop liet ze een nep Stadsboek van Ommerwijk schrijven, dat uit 1462 zou komen. Ze wilde het voor € 240.000 veilen, “namens een onbekende verzamelaar”. Boekbinder Eduard Fokkens moest het boek taxeren. Hij hield een blad tegen het licht en zag het watermerk van Molen Ommerwijk, uit 1688 of later. Hij vond ook de bon van het papier. Woensdag om vier uur kwam Dianne het rapport halen. Eduard zei dat hij naar de politie ging. Toen hij het rapport uit de pers haalde, deed ze rattengif in zijn thee. Daarna appte ze Diede dat ze had afgezegd. Maar Eduard had zijn agenda in het theeblik verstopt, en om 16:12 appte hij dat zijn bezoek er was."
+    }
+  }
+);
+const brUwKlokken = (T, big) => {
+  const n = T.length, cols = n > 1 ? 2 : 1, rows = Math.ceil(n / cols);
+  return '<svg viewBox="0 0 '.concat(cols * 110, " ").concat(rows * 118, '" class="br-svg" role="img" aria-label="').concat(n > 1 ? "Vier stilgezette klokken" : "De omgevallen klok", '" style="max-width:').concat(big ? 240 : 340, 'px;width:100%">').concat(T.map(([h, m], i) => {
+    const cx = 55 + i % cols * 110, cy = 52 + Math.floor(i / cols) * 118, ha = (h % 12 + m / 60) * 30 * Math.PI / 180, ma = m * 6 * Math.PI / 180;
+    return '<circle cx="'.concat(cx, '" cy="').concat(cy, '" r="46" fill="#fbf6e9" stroke="#3a2a1a" stroke-width="3"/>').concat([...Array(12)].map((_, k) => {
+      const a = (k + 1) * 30 * Math.PI / 180;
+      return '<text x="'.concat((cx + Math.sin(a) * 36).toFixed(1), '" y="').concat((cy - Math.cos(a) * 36 + 4).toFixed(1), '" text-anchor="middle" font-size="11" font-family="Georgia,serif" fill="#3a2a1a">').concat(k + 1, "</text>");
+    }).join(""), '\n    <path d="M').concat(cx, " ").concat(cy, "L").concat((cx + Math.sin(ha) * 20).toFixed(1), " ").concat((cy - Math.cos(ha) * 20).toFixed(1), '" stroke="#1d1a16" stroke-width="5" stroke-linecap="round"/><path d="M').concat(cx, " ").concat(cy, "L").concat((cx + Math.sin(ma) * 33).toFixed(1), " ").concat((cy - Math.cos(ma) * 33).toFixed(1), '" stroke="#1d1a16" stroke-width="2" stroke-linecap="round"/><circle cx="').concat(cx, '" cy="').concat(cy, '" r="3" fill="#1d1a16"/>\n    ').concat(big ? '<path d="M'.concat(cx - 30, " ").concat(cy - 30, "L").concat(cx - 6, " ").concat(cy - 12, "L").concat(cx - 14, " ").concat(cy + 8, "L").concat(cx + 10, " ").concat(cy + 30, "M").concat(cx - 6, " ").concat(cy - 12, "L").concat(cx + 22, " ").concat(cy - 20, '" stroke="#7a6a58" stroke-width="1.2" fill="none" opacity=".8"/>') : '<text x="'.concat(cx, '" y="').concat(cy + 62, '" text-anchor="middle" font-size="12" font-family="Georgia,serif" font-weight="700" fill="currentColor">').concat("ABCD"[i], "</text>"));
+  }).join(""), "</svg>");
+};
+const brUwMorse = () => brCard("Morsekaart uit de werkplaats", '<span style="font-family:monospace;line-height:1.7">'.concat("ABCDEFGHIJKLMNOPQRSTUVWXYZ".split("").map((c) => '<span style="white-space:nowrap;display:inline-block;min-width:4.6em">'.concat(c, " ").concat(BRE.morse(c), "</span>")).join(" "), "</span>"));
+const brWerfRooster = () => '<div class="br-card"><b>Het rooster van de werf</b>'.concat(brTable(["", "1", "2", "3", "4", "5"], [["1", "A", "B", "C", "D", "E"], ["2", "F", "G", "H", "I/J", "K"], ["3", "L", "M", "N", "O", "P"], ["4", "Q", "R", "S", "T", "U"], ["5", "V", "W", "X", "Y", "Z"]]), "<p>Eerst de rij, dan de kolom. Een schuine streep is een nieuw woord.</p></div>");
+const brDiepgang = () => {
+  const RN = ["I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX"], B = [["Zeekraai", 7], ["Wadloper", 4], ["Kluut", 9], ["Grutto", 5]];
+  return '<svg viewBox="0 0 320 200" class="br-svg" role="img" aria-label="De achtersteven van vier boten aan de werfsteiger, met diepgangsmerken" style="max-width:100%"><rect width="320" height="200" fill="#e9eef0"/>'.concat(B.map(([nm, d], i) => {
+    const x = 12 + i * 78, wy = 42 + d * 15 + 5;
+    return '<path d="M'.concat(x, " 20H").concat(x + 66, "L").concat(x + 60, " 196H").concat(x + 6, 'Z" fill="#6b4a2e" stroke="#2a1d12" stroke-width="1.5"/><text x="').concat(x + 33, '" y="15" text-anchor="middle" font-size="11" font-family="Georgia,serif" font-weight="700" fill="#1d1a16">').concat(nm, "</text>").concat(RN.map((r, k) => '<text x="'.concat(x + 33, '" y="').concat(42 + (k + 1) * 15, '" text-anchor="middle" font-size="12" font-family="Georgia,serif" font-weight="700" fill="#f4ecd8">').concat(r, "</text>")).join(""), '<rect x="').concat(x - 4, '" y="').concat(wy, '" width="74" height="').concat(200 - wy, '" fill="#2f5f7a"/><path d="M').concat(x - 4, " ").concat(wy, 'q9 -4 18 0t18 0t18 0t18 0" stroke="#bcd6e4" stroke-width="2" fill="none"/>');
+  }).join(""), '</svg><p class="hint">Diepgangsmerken staan in Romeinse cijfers op de achtersteven.</p>');
+};
+BRCASES.push(
+  {
+    id: "uurwerk",
+    title: "De klok sloeg dertien",
+    level: "Gemiddeld",
+    time: "3 afleveringen · ± 20 min elk",
+    hero: "Tirza Ottema",
+    heroShort: "Tirza",
+    blurb: "Klokkenmaker Meinte ligt dood onder een omgevallen staande klok in Het Slingerwerk. Een ongeluk, zegt de politie. Dan krijgt zijn kleindochter Tirza brieven zonder afzender.",
+    eps: [
+      {
+        t: "Een brief zonder naam",
+        letter: '<p>Beste Tirza,</p><p>Je kent mij niet goed, en mijn naam kan ik niet zeggen. Nog niet. Maar ik weet dit: je opa Meinte is niet zomaar onder die klok terechtgekomen.</p><p>Je opa leerde iedereen in de werkplaats zijn geheimschrift: <b>elke letter vier plaatsen verder</b> in het alfabet. Schuif ze dus vier plaatsen terug.</p><p class="br-code">'.concat(BRE.caesar("OPEN DE SLINGERKAST", 4), "</p><p>Er zit een cijferslot op. De vier klokken boven de werkbank zijn stilgezet. De code: <b>lees bij elke klok het cijfer waar de grote wijzer naar wijst</b>, van A naar D.</p><p>Een vriend van Het Slingerwerk</p>"),
+        att: [["De vier klokken boven de werkbank", () => brUwKlokken([[10, 40], [3, 15], [7, 5], [1, 30]])]],
+        steps: [
+          { ask: ["Ik heb een brief gekregen. Zonder naam erop. 😟", "Hij is in opa’s geheimschrift. Wat moet ik doen?"], ans: ["OPENDESLINGERKAST", "DESLINGERKAST", "SLINGERKAST"], ok: ["De slingerkast! Het kastje onderin de grote klok in de etalage, waar de slinger hangt.", "Er zit een klein cijferslot op."], hint: ["Vier plaatsen terug: W wordt S (V, U, T, S).", "Het eerste woord is OPEN. Het laatste woord is het kastje waar de slinger van een klok in hangt."] },
+          { ask: ["Welke code? Ik sta bij de vier klokken boven de werkbank."], ans: ["8316"], ok: ["Klik! 🔓", "In de slingerkast ligt een foto van een uurwerk. En een nieuwe envelop, weer zonder naam. Morgen lees ik verder."], hint: ["De grote wijzer is de lange, dunne wijzer. Let niet op de korte.", "Bij klok A wijst de grote wijzer naar de 8."] }
+        ]
+      },
+      {
+        t: "De gravure",
+        letter: '<p>Tirza,</p><p>Op de foto zie je het uurwerk van <b>De Mopperdammer</b>, de beroemde staande klok van het stadhuis. Hij stond in Het Slingerwerk voor een grote beurt. Je opa zou hem in december terugbrengen.</p><p>Drie mensen konden bij die klok komen: <b>Ulco Tammeling</b>, de compagnon van je opa. <b>Teake Uildriks</b>, de leerling. En <b>Mette Torenbeek</b>, die de antiekzaak hiernaast heeft en vaak oude onderdelen kwam brengen.</p><p>Wat er mis is, schrijf ik in morse:</p><p class="br-code">'.concat(BRE.morse("LEES DE GRAVURE"), "</p><p>Een vriend</p>"),
+        att: [
+          ["Morsekaart", brUwMorse],
+          ["Foto van het uurwerk in De Mopperdammer", () => brCard("Gravure op de achterplaat", '<span class="hand">Ulrich Ongering · Mopperdam · 1794</span><br>Het messing is glanzend en nieuw. Er zit geen enkele kras op.')],
+          ["Uit het stadsarchief", () => brCard("Stadsarchief Mopperdam", "<b>De Mopperdammer</b>, staande klok van het stadhuis. Gemaakt in <b>1781</b> door klokkenmaker <b>Ulrich Ongering (1738 – 1789)</b>. Op de achterplaat van elk uurwerk graveerde hij zijn naam, de stad en het jaar.")],
+          ["Advertentie van Antiekhandel Torenbeek", () => brCard("Antiekhandel Torenbeek", "Te koop: origineel uurwerk van Ulrich Ongering, Mopperdam 1781. Uit particulier bezit. <b>€ 64.000</b>.")],
+          ["De inkoopbon van Mette", () => brCard("Antiekhandel Torenbeek · inkoop", '12 november · 1 uurwerk, Ongering 1781<br>Betaald: € 21.000 op rekening <b>0471 2209 13</b><br>De verkoper wilde onbekend blijven.<br><span class="hand">Ik vertrouwde het niet helemaal. M.T.</span>')],
+          ["Rekeningen uit de administratie van Het Slingerwerk", () => brTable(["Rekening", "Van wie"], [["0417 2209 13", "Het Slingerwerk (zakelijk)"], ["0471 2290 13", "T. Uildriks (loon)"], ["0714 2209 13", "M. Ottema (privé)"], ["0471 2209 13", "U. Tammeling (privé)"]])]
+        ],
+        steps: [
+          { ask: ["De tweede brief. Weer zonder naam. Dit keer in morse.", "Wat moet ik doen?"], ans: ["LEESDEGRAVURE", "DEGRAVURE", "GRAVURE"], ok: ["De gravure! Op de achterplaat van het uurwerk staat een naam, een stad en een jaar.", "Ik heb het stadsarchief erbij gezocht."], hint: ["Gebruik de morsekaart. Een schuine streep is een nieuw woord.", "Het eerste woord is LEES. Het laatste woord begint met een G."] },
+          { ask: ["Volgens de gravure is dit uurwerk van Ulrich Ongering. Maar klopt dat wel?", "Hoeveel jaar ná zijn dood zou hij dit uurwerk gemaakt hebben?"], ans: ["5", "VIJF"], ok: ["Vijf jaar! Ongering stierf in 1789. Op de gravure staat 1794. 😮", "En De Mopperdammer is uit 1781. Dit uurwerk is een kopie. Het echte is weg.", "Mette van de antiekzaak schrok toen ik het vertelde. Ze liet me meteen haar inkoopbon zien."], hint: ["Kijk in het stadsarchief: van wanneer tot wanneer leefde Ongering?", "Op de gravure staat 1794. Ongering stierf in 1789. Hoeveel is het verschil?"] },
+          { ask: ["Mette kocht het echte uurwerk en betaalde op een rekening. Van wie is die rekening? Typ de voornaam."], ans: ["ULCO"], ok: ["0471 2209 13. Dat is de privérekening van Ulco. 😡", "Opa’s eigen compagnon. € 21.000 voor de klok van de stad.", "Mette zegt dat ze het niet vertrouwde, maar toch kocht. Ze heeft nu zelf de politie gebeld."], hint: ["Zoek het rekeningnummer van de bon op in de lijst van Het Slingerwerk.", "De nummers lijken veel op elkaar. Vergelijk ze cijfer voor cijfer."] }
+        ]
+      },
+      {
+        t: "Een klok die valt",
+        letter: '<p>Tirza,</p><p>Nu weet je waarom je opa moest sterven. Hij had de gravure gezien. Vrijdag om zes uur zei hij in de werkplaats tegen iemand: “Vanavond wil ik met je praten. Over De Mopperdammer.” Ik hoorde het. Daarna ging ik naar de film.</p><p>Zaterdagochtend vond ik iets bij de omgevallen klok. Ik heb het verstopt waar niemand kijkt. Zelfde geheimschrift als de eerste keer:</p><p class="br-code">'.concat(BRE.caesar("ONDER HET AAMBEELD", 4), "</p><p>Kijk ook goed naar de klok die op je opa viel. Een klok die valt, blijft staan.</p><p>Een vriend</p>"),
+        att: [
+          ["Rapport van de politie", () => brCard("Politie Mopperdam", "Meinte Ottema (71) zaterdag om 08:15 gevonden in zijn atelier, onder een omgevallen staande klok. Eerst leek het een ongeluk. Maar de lijkschouwer zag een ronde wond op zijn hoofd, van een zwaar voorwerp. Overleden <b>vrijdag tussen 19:30 en 20:30</b>. Op het loodje van de omgevallen klok zat bloed.")],
+          ["Foto van de omgevallen klok", () => brUwKlokken([[8, 14]], 1) + '<p class="hint">Het glas is gebarsten. De wijzers staan sinds de val stil.</p>'],
+          ["Wat onder het aambeeld lag", () => brCard("Parkeergarage Mopperdam-Centrum", 'Parkeerkaartje · ingang<br>Vrijdag <b>19:51</b><br>Kenteken: <b>37-TNR-4</b><br><span class="hand">gevonden naast de klok, zaterdag 07:40</span>')],
+          ["Auto’s in de administratie", () => brTable(["Kenteken", "Van wie"], [["73-TNR-4", "bestelbus van Het Slingerwerk (Meinte)"], ["37-TNR-4", "Ulco Tammeling"], ["37-TRN-4", "Mette Torenbeek"]])],
+          ["Appje van Ulco aan Tirza", () => brCard("Ulco", "“Tirza, wat een drama. Ik ben vrijdag om zes uur naar huis gegaan en heb de hele avond thuis gezeten. Ik kan het nog steeds niet geloven.”")],
+          ["Waar waren de anderen?", () => brCard("Nagevraagd door Tirza", "<b>Mette Torenbeek</b> stond vrijdag van 17:00 tot 23:00 met haar kraam op de Antiekbeurs in Oudewaal. Dat zegt de organisatie.<br><b>Teake Uildriks</b> zat in Filmhuis Mopperdam, voorstelling 19:45 – 22:10. Hij staat op de camera bij de ingang.")]
+        ],
+        steps: [
+          { ask: ["De laatste brief. Iemand heeft iets verstopt in de werkplaats.", "Waar moet ik kijken?"], ans: ["ONDERHETAAMBEELD", "HETAAMBEELD", "AAMBEELD"], ok: ["Onder het aambeeld! Het kleine ijzeren blok op opa’s werkbank.", "Er ligt een parkeerkaartje onder. En ik heb de foto van de omgevallen klok erbij gepakt."], hint: ["Vier plaatsen terug, net als in de eerste brief. S wordt O.", "Het laatste woord is AAMBEELD. Wat staat er vóór?"] },
+          { ask: ["De omgevallen klok staat stil sinds hij viel. Hoe laat was dat? Het was avond."], ans: ["2014", "0814", "814"], ok: ["Veertien over acht ’s avonds. 20:14.", "Precies in de tijd dat opa stierf. Iemand heeft die klok op hem laten vallen."], hint: ["De korte wijzer staat net voorbij de 8. Waar wijst de lange wijzer?", "De lange wijzer staat bijna op de 3. Dat is iets minder dan een kwartier over. Het was avond, dus tel er twaalf uur bij."] },
+          { ask: ["Om 19:51 reed er een auto de garage naast de winkel in. Van wie is die auto? Typ de voornaam."], ans: ["ULCO"], ok: ["37-TNR-4. De auto van Ulco. 😡", "Hij zegt dat hij de hele avond thuis zat. Maar zijn kaartje lag naast de klok.", "Mette stond op de beurs en de leerling zat in de film. Wacht… de leerling. Teake?"], hint: ["Zoek het kenteken van het kaartje op in de lijst met auto’s.", "Let goed op de letters en de cijfers. Ze lijken veel op elkaar."] }
+        ]
+      }
+    ],
+    final: {
+      intro: ["Ik heb alle brieven gelezen. Ze liggen naast opa’s klokken.", "Wat denk jij?"],
+      qs: [
+        { q: "Wie doodde Meinte Ottema?", o: ["Mette Torenbeek", "Ulco Tammeling", "Teake Uildriks"], a: 1 },
+        { q: "Waarom?", o: ["Hij wilde de zaak alleen hebben", "Ruzie over het loon van de leerling", "Meinte ontdekte dat hij het echte uurwerk van De Mopperdammer had verkocht"], a: 2 },
+        { q: "Hoe deed de dader het?", o: ["Hij sloeg hem met het loodje van een klok en duwde de klok op hem", "Gif in zijn koffie", "Een duw van de trap naar de zolder"], a: 0 }
+      ],
+      ok: ["Dat denk ik ook. Ik bel de politie.", "Er lag vanochtend nog één envelop op de mat. “Het spijt me dat ik mijn naam niet durfde te zeggen. Teake.”", "Dank je. Opa’s klokken lopen weer. 🕰️"],
+      bad: ["Hmm, nee. Lees de brieven nog eens."],
+      story: "Compagnon Ulco Tammeling verkocht in november het echte uurwerk van De Mopperdammer, de staande klok van het stadhuis, voor € 21.000 aan Antiekhandel Torenbeek. In de klok liet hij een kopie zetten, met een gravure uit 1794. Maar klokkenmaker Ulrich Ongering was toen al vijf jaar dood. Meinte Ottema zag het. Vrijdag om zes uur zei hij dat hij ’s avonds wilde praten. Ulco deed alsof hij naar huis ging, maar om 19:51 zette hij zijn auto in de parkeergarage naast de winkel. In het atelier sloeg hij Meinte met het loodje van een staande klok. Daarna duwde hij de klok om, zodat het een ongeluk leek. De klok bleef staan op 20:14. Bij de klok viel zijn parkeerkaartje uit zijn jaszak. Leerling Teake Uildriks vond het zaterdagochtend en verstopte het onder het aambeeld. Hij was bang voor zijn baas en schreef Tirza daarom brieven zonder naam, in het geheimschrift van Meinte."
+    }
+  }
+);
+BRCASES.push(
+  {
+    id: "werf",
+    title: "De haven viel droog",
+    level: "Gemiddeld",
+    time: "3 afleveringen · ± 20 min elk",
+    hero: "Morten Napjus",
+    heroShort: "Morten",
+    blurb: "Werfbaas Otmar drijft in de haven van Oostermeerzijl, naast zijn botter in aanbouw. Uitgegleden, zegt iedereen. Maar de notaris stuurt zijn kleinzoon Morten elke week een brief van opa.",
+    eps: [
+      {
+        t: "De eerste envelop",
+        letter: '<p>Beste Morten,</p><p>Als de notaris je deze envelop stuurt, ben ik er niet meer. Dan ben ik niet uitgegleden. Ik loop al vijftig jaar over die steiger.</p><p>Wat ik weet, heb ik op de werf verstopt. Ik schrijf in het spiegelalfabet, zoals op de oude werftekeningen: <b>A wordt Z, B wordt Y, C wordt X</b>, en zo verder.</p><p class="br-code">'.concat(BRE.atbash("KIST IN HET VOORONDER"), "</p><p>Op de kist zit een cijferslot. Kijk naar de <b>diepgangsmerken</b> op de achtersteven van de vier boten aan de werfsteiger. Neem bij elke boot <b>het onderste merk dat nog boven water uitkomt</b>, van links naar rechts. Dat is de code.</p><p>Je opa Otmar</p>"),
+        att: [["Foto van de vier boten aan de werfsteiger", brDiepgang]],
+        steps: [
+          { ask: ["De notaris heeft me een envelop gestuurd. Van opa. 😢", "Hij schrijft in het spiegelalfabet. Waar moet ik zoeken?"], ans: ["KISTINHETVOORONDER", "INHETVOORONDER", "HETVOORONDER", "VOORONDER"], ok: ["Het vooronder! Het kleine hok voorin de botter op de helling.", "Daar staat een oude scheepskist met een cijferslot."], hint: ["A wordt Z en Z wordt A. Dus P wordt K.", "Het eerste woord is KIST. Het laatste woord is het hok voorin een boot."] },
+          { ask: ["Welke code? Ik sta op de steiger bij de vier boten."], ans: ["7495"], ok: ["Open! 🔓", "In de kist liggen opa’s factuurboek en een overzicht van de stichting. En een tweede envelop. Die lees ik morgen."], hint: ["De merken zijn Romeinse cijfers. V is 5, IX is 9.", "Bij de Zeekraai is VII het onderste merk boven water."] }
+        ]
+      },
+      {
+        t: "De facturen",
+        letter: '<p>Morten,</p><p>De botter <b>Morgenrood</b> bouw ik voor de <b>Stichting Oostermeerzijler Botter</b>. De stichting betaalt de werf per factuur. Vorige week kreeg ik van de voorzitter het overzicht van alle betalingen. Toen schrok ik.</p><p>Drie mensen hebben met dat geld te maken: <b>Toosje Mellema</b>, de penningmeester van de stichting. <b>Unico Oosterloo</b>, die op de werf de facturen maakt. En <b>Tewis Olthof</b>, mijn scheepstimmerman, die het hout bestelt.</p><p>Wat je moet doen, schrijf ik in het rooster van de werf: <b>elke letter is twee cijfers, eerst de rij en dan de kolom</b>.</p><p class="br-code">'.concat(BRE.poly("VERGELIJK DE FACTUREN"), "</p><p>Opa</p>"),
+        att: [
+          ["Het rooster van de werf", brWerfRooster],
+          ["Opa’s factuurboek", () => brTable(["Factuur", "Wat", "Bedrag"], [["2026-01", "kiel en steven", "€ 24.600"], ["2026-02", "eiken spanten", "€ 31.200"], ["2026-03", "huidplanken", "€ 18.300"], ["2026-04", "kalfaten en teer", "€ 6.900"], ["2026-05", "dek en luiken", "€ 22.450"]])],
+          ["Betalingen van de stichting aan Werf Nijverheid", () => brTable(["Datum", "Factuur", "Bedrag"], [["12 feb", "2026-01", "€ 24.600"], ["3 apr", "2026-02", "€ 31.200"], ["29 apr", "2026-02b", "€ 12.400"], ["20 mei", "2026-03", "€ 18.300"], ["18 jun", "2026-04", "€ 6.900"], ["1 jul", "2026-06", "€ 8.750"], ["9 sep", "2026-05", "€ 22.450"], ["14 okt", "2026-07", "€ 15.900"]])],
+          ["Regels van de stichting", () => brCard("Stichting Oostermeerzijler Botter", "Alleen de penningmeester kan betalen.<br>Is een bedrag hoger dan € 20.000? Dan moet de voorzitter meetekenen.")],
+          ["Briefje van Unico", () => brCard("Unico Oosterloo", "“Otmar, ik heb alle facturen nog eens nagekeken. Ik maak ze op de computer van de werf en stuur ze per post naar de stichting. Een factuur 2026-02b heb ik nooit gemaakt. Wij zetten geen letters in de nummers.”")]
+        ],
+        steps: [
+          { ask: ["De tweede envelop. Dit keer allemaal cijfers.", "Wat moet ik doen?"], ans: ["VERGELIJKDEFACTUREN", "VERGELIIKDEFACTUREN", "DEFACTUREN", "FACTUREN"], ok: ["Vergelijk de facturen! Opa’s factuurboek en het overzicht van de stichting.", "Ik heb ze naast elkaar gelegd."], hint: ["15 is rij 1, kolom 5: een E. Let op: I en J staan in hetzelfde vakje.", "Het laatste woord is FACTUREN. Wat staat er vóór?"] },
+          { ask: ["In het overzicht staan betalingen die niet in opa’s boek staan.", "Hoeveel geld is er in totaal betaald voor facturen die opa nooit stuurde? Typ het bedrag in euro’s."], ans: ["37050"], ok: ["€ 37.050! Drie valse facturen: 2026-02b, 2026-06 en 2026-07.", "Opa’s boek stopt bij 2026-05. En alle drie de bedragen zijn net lager dan € 20.000…", "Dan hoeft de voorzitter niet mee te tekenen. Iemand wist precies hoe dat werkt."], hint: ["Zoek in het overzicht de factuurnummers die niet in opa’s factuurboek staan.", "Het zijn er drie. Eén ervan is 2026-02b. Tel de drie bedragen op."] }
+        ]
+      },
+      {
+        t: "Tij",
+        letter: '<p>Lieve Morten,</p><p>Ik heb de penningmeester, de boekhouder en de timmerman alle drie gesproken. Zaterdagavond om kwart voor zeven komt er iemand naar de werf om het uit te leggen. Ik ben benieuwd.</p><p>Als het misgaat: iedereen in Oostermeerzijl weet dat het water hier de baas is. Ik schrijf het nog één keer in het spiegelalfabet:</p><p class="br-code">'.concat(BRE.atbash("LEES DE GETIJTAFEL"), "</p><p>Wie liegt over het water, liegt over alles.</p><p>Opa</p>"),
+        att: [
+          ["Rapport van de politie", () => brCard("Politie Oostermeerzijl", "Otmar Napjus (74) zondag om 07:30 gevonden in het water bij de werfsteiger. Verdronken. Hij heeft een blauwe plek op zijn borst, alsof iemand hem een harde duw gaf. Overleden <b>zaterdag tussen 18:30 en 19:30</b>. Zijn sloep lag zondagochtend gewoon vast aan de steiger.")],
+          ["Getijtafel van de haven, zaterdag", () => brTable(["Getij", "Tijd"], [["hoog water", "03:48"], ["laag water", "10:00"], ["hoog water", "16:12"], ["laag water", "22:24"]]) + "<p>Van de havenmeester: <b>van twee uur vóór tot twee uur ná laag water ligt de haven van Oostermeerzijl droog.</b> Dan kan er geen boot in of uit.</p>"],
+          ["Appje van Toosje aan Morten", () => brCard("Toosje Mellema", "“Morten, wat erg. Ik fietste zaterdagavond om tien over tien over de kade. Toen zag ik je opa nog in zijn sloep de haven uitvaren. Hij zwaaide naar me. Hij zal wel op zee zijn verongelukt…”")],
+          ["Appje van Tewis aan Morten", () => brCard("Tewis Olthof", "“Ik ben zaterdag om vijf uur van de werf gegaan. Van zes tot elf zat ik op het jaarfeest van de reddingsbrigade, met zestig man. Ik snap er niks van.”")],
+          ["Appje van Unico aan Morten", () => brCard("Unico Oosterloo", "“Ik was zaterdag de hele dag bij mijn zus in Noordhoorn. Ik ben pas zondagmiddag teruggekomen. Wat vreselijk, Morten.”")]
+        ],
+        steps: [
+          { ask: ["De laatste envelop van opa. 😢", "Weer het spiegelalfabet. Wat moet ik doen?"], ans: ["LEESDEGETIJTAFEL", "DEGETIJTAFEL", "GETIJTAFEL"], ok: ["De getijtafel! Die hangt bij de havenmeester aan de muur.", "Ik heb de tafel van zaterdag gefotografeerd. En iedereen heeft me geappt."], hint: ["A wordt Z, dus O wordt L.", "Het laatste woord is een lijst die laat zien wanneer het hoog en laag water is."] },
+          { ask: ["Iemand liegt over zaterdagavond. Wie? Typ de voornaam."], ans: ["TOOSJE"], ok: ["Toosje! Om tien over tien was het bijna laag water. De haven lag droog. Geen boot kon eruit. 😡", "En opa’s sloep lag zondag gewoon aan de steiger.", "Ze wilde dat iedereen dacht dat hij op zee verongelukt was. Maar toen was opa al lang dood."], hint: ["Lees de appjes. Wie zegt iets over een boot?", "Om 22:24 is het laag water. Wat zegt de havenmeester over de twee uur daarvoor?"] }
+        ]
+      }
+    ],
+    final: {
+      intro: ["Ik heb alle drie de brieven van opa gelezen.", "Wat denk jij?"],
+      qs: [
+        { q: "Wie duwde Otmar in het water?", o: ["Toosje Mellema", "Tewis Olthof", "Unico Oosterloo"], a: 0 },
+        { q: "Waarom?", o: ["Ruzie over de planning van de botter", "Otmar ontdekte haar valse facturen: € 37.050 van de stichting", "Ze wilde de werf kopen"], a: 1 },
+        { q: "Hoe weten we dat ze loog?", o: ["Haar voetstappen stonden op de helling", "Een camera op de kade zag haar", "Om 22:10 lag de haven droog: geen boot kon uitvaren"], a: 2 }
+      ],
+      ok: ["Dat denk ik ook. Ik ga naar de politie.", "Dank je. De Morgenrood wordt afgebouwd, dat beloof ik opa. ⛵"],
+      bad: ["Hmm, nee. Lees de brieven nog eens."],
+      story: "Penningmeester Toosje Mellema van de Stichting Oostermeerzijler Botter maakte drie valse facturen op naam van Werf Nijverheid. Ze hield de bedragen net onder de € 20.000, zodat de voorzitter niet hoefde mee te tekenen, en betaalde ze aan zichzelf uit: samen € 37.050. Werfbaas Otmar Napjus kreeg het overzicht van de betalingen en zag drie facturen die hij nooit had gestuurd. Zaterdag om kwart voor zeven kwam Toosje naar de werf. Op de steiger zei Otmar dat hij naar de politie ging. Toosje gaf hem een harde duw. Hij viel in het water en verdronk. Later appte ze Morten dat ze Otmar om 22:10 nog had zien uitvaren. Maar toen lag de haven droog, en zijn sloep lag gewoon aan de steiger."
     }
   }
 );
@@ -13392,6 +14084,42 @@ Object.assign(PP, {
   vuurkorf: () => '<path d="M-22 0l8 -18M22 0l-8 -18" stroke="'.concat(PK.K, '" stroke-width="5"/><path d="M-34 -62h68l-12 44h-44z" fill="').concat(PK.D, '" stroke="').concat(PK.K, '" stroke-width="3"/>').concat([-20, -6, 8, 22].map((x) => '<path d="M'.concat(x, " -62l").concat(-x * 0.15, ' 44" stroke="').concat(PK.K, '" stroke-width="2"/>')).join(""), '<path d="M-30 -62q4 -30 16 -18q4 -34 16 -8q8 -30 16 -4q6 -18 12 4z" fill="#ff7a00" opacity=".9"/><path d="M-16 -62q4 -16 10 -6q4 -18 10 -2q4 -12 8 4z" fill="#ffd400"/>'),
   oliebollen: () => '<path d="M-44 -18h88q-6 18 -44 18t-44 -18z" fill="'.concat(PK.L, '" stroke="').concat(PK.K, '" stroke-width="2.4"/>').concat([[-26, -24], [-8, -28], [10, -26], [28, -22], [-16, -38], [4, -42], [20, -36]].map(([x, y]) => '<circle cx="'.concat(x, '" cy="').concat(y, '" r="11" fill="#a8641e" stroke="#5a3a1a" stroke-width="2"/><circle cx="').concat(x - 3, '" cy="').concat(y - 4, '" r="4" fill="#fff" opacity=".9"/>')).join(""))
 });
+Object.assign(STL, {
+  siemen: stLk({ skin: TSKIN[1], top: "#e8202a", hc: THC[2], hair: "curly", beard: true, legs: "#1f5a2a" }),
+  sabrina: stLk({ f: true, skin: TSKIN[2], top: "#19e6d2", hc: THC[0], hair: "bob", legs: "#1c1c1c" }),
+  valerie: stLk({ f: true, skin: TSKIN[4], top: "#19e6d2", hc: THC[4], hair: "long", legs: "#1c1c1c" })
+});
+const STI5 = {
+  muts: '<path d="M-17 -120q0 -30 17 -30t17 30z" fill="#19e6d2" stroke="#0a5a55" stroke-width="2.6"/><rect x="-19" y="-126" width="38" height="9" rx="4" fill="#0fb8a8" stroke="#0a5a55" stroke-width="2"/><circle cx="0" cy="-153" r="8" fill="#e8202a" stroke="#7a0a10" stroke-width="2"/>',
+  trompet: '<g transform="translate(29 -58)"><path d="M-10 0h44" stroke="#c8961a" stroke-width="6" stroke-linecap="round"/><path d="M-10 0h44" stroke="#f2c21a" stroke-width="3.4" stroke-linecap="round"/><path d="M32 -3l18 -10v26l-18 -10z" fill="#f2c21a" stroke="#7a5a10" stroke-width="2.4"/><circle cx="8" cy="-6" r="3" fill="#f2c21a" stroke="#7a5a10" stroke-width="1.4"/><circle cx="16" cy="-6" r="3" fill="#f2c21a" stroke="#7a5a10" stroke-width="1.4"/></g>',
+  tas: '<g transform="translate(34 -48) rotate(-24)"><rect x="-8" y="-72" width="16" height="82" rx="5" fill="#1c1c1c" stroke="#000" stroke-width="2"/><circle cx="0" cy="-82" r="9" fill="#f2c21a" stroke="#7a5a10" stroke-width="2.4"/><path d="M-5 -89L0 -122L5 -89z" fill="#f2c21a" stroke="#7a5a10" stroke-width="2.4"/></g>',
+  tang: '<path d="M29 -53l30 -22M31 -48l30 -20" stroke="#3a3a3c" stroke-width="4" stroke-linecap="round"/>'
+};
+const stKerstboom = (x, y, top = true) => '<g transform="translate('.concat(x, " ").concat(y, ')"><rect x="-5" y="-12" width="10" height="12" fill="#6b4a2e" stroke="#3a2a1a"/><rect x="-11" y="-6" width="22" height="8" fill="#c8302a" stroke="#5a1a10"/>').concat([[-30, -10, -36], [-25, -30, -54], [-19, -48, -70]].map(([w, b, t]) => '<path d="M'.concat(w, " ").concat(b, "L0 ").concat(t, "L").concat(-w, " ").concat(b, 'z" fill="#2f7a3a" stroke="#1a4a22" stroke-width="1.6"/>')).join("")).concat([[-20, -14, "#f2c21a"], [-6, -20, "#e8202a"], [10, -16, "#3a8ac8"], [22, -13, "#f2c21a"], [-14, -34, "#3a8ac8"], [4, -38, "#f2c21a"], [16, -33, "#e8202a"], [-8, -52, "#e8202a"], [8, -54, "#3a8ac8"], [0, -62, "#f2c21a"]].map(([a, b, c]) => '<circle cx="'.concat(a, '" cy="').concat(b, '" r="2.6" fill="').concat(c, '" stroke="#222" stroke-width=".5"/>')).join("")).concat(top ? '<circle cx="0" cy="-74" r="3.4" fill="#f2c21a" stroke="#7a5a10"/><path d="M-2 -76L0 -90L2 -76z" fill="#f2c21a" stroke="#7a5a10" stroke-width=".8"/>' : '<path d="M0 -70v-8" stroke="#6b4a2e" stroke-width="2"/>', "</g>");
+const stGlitter = (pts) => pts.map(([a, b]) => '<path d="M'.concat(a, " ").concat(b - 2.4, 'l1 1.4 1.4 1-1.4 1-1 1.4-1-1.4-1.4-1 1.4-1z" fill="#f2c21a" stroke="#7a5a10" stroke-width=".4"/>')).join("");
+STCASES.push(
+  {
+    id: "piek",
+    nr: "012",
+    title: "De gestolen kerstpiek",
+    level: "Gemiddeld",
+    blurb: "Op de kerstmarkt is de gouden piek van de grote kerstboom gestolen. Onder de boom ligt de boomversierder, dood. Volg de vrouw in de turkooizen jas.",
+    intro: "Het is de week voor kerst. Op de markt staat de grote kerstboom van de stad, met bovenin een honderd jaar oude piek van echt goud. Vanochtend vroeg is boomversierder Siemen Veltkamp dood onder de boom gevonden. Zijn ladder ligt om en de piek is weg. Een marktkoopman zag gisteravond een vrouw in een turkooizen jas wegrennen met iets goudkleurigs. Pas op: de kerstfanfare loopt ook in turkooizen jassen door de stad.",
+    steps: [
+      { q: "Op de markt staat de grote kerstboom. Zoek de boomversierder.", x: 690, y: 625, r: 44, ok: "Onder de kerstboom ligt Siemen Veltkamp in de sneeuw. Zijn ladder ligt naast hem op de grond. Bovenin de boom steekt alleen nog een kaal stokje uit: de gouden piek is weg. Kleine gouden glitters van de piek liggen in de sneeuw. Ze gaan naar het westen." },
+      { q: "Waar raakte de dader op de vlucht iets kwijt?", x: 410, y: 650, r: 40, h1: "in de straat tussen de markt en het woonblok ten westen ervan", ok: "Bij een lantaarnpaal ligt een turkooizen muts met een rode pompon in de sneeuw. Er zit gouden glitter op. De dader liep vanaf hier dus zonder muts verder." },
+      { q: "Een agent heeft een vrouw in een turkooizen jas aangehouden. Ze had iets goudkleurigs bij zich. Waar?", x: 410, y: 990, r: 40, h1: "in de straat tussen de school en de apotheek", ok: "De agent houdt Valerie Ruigrok van de kerstfanfare aan. Het goudkleurige ding is haar trompet. En ze heeft haar turkooizen muts met rode pompon gewoon op. Zij is het niet. Valerie zag wel een vrouw zonder muts naar het zuiden rennen." },
+      { q: "Waar loopt de vrouw in de turkooizen jas zonder muts?", x: 530, y: 1250, r: 40, h1: "in de straat langs de zuidkant van de apotheek", ok: "Hier loopt een vrouw in een turkooizen jas, zonder muts. Uit haar lange zwarte tas steekt een gouden punt met een gouden bol eronder. Een jongetje wijst ernaar. Zij loopt snel door naar het westen." },
+      { q: "Waar wil de dader de piek laten verdwijnen?", x: 100, y: 1612, r: 44, h1: "op de kade bij de haven, aan de westkant", ok: "Aan de kade staat een werkplaats met het bord GOUDSMID. In een gloeiende smeltkroes ligt de gouden piek. Sabrina Zilverberg staat ernaast met een tang, in haar turkooizen jas en zonder muts. Net op tijd. Gearresteerd!" }
+    ],
+    draw: () => "".concat(stSnow(676, 652, 40, 8)).concat(stKerstboom(680, 650, false)).concat(stFig(STL.siemen, 716, 652, { s: 0.2, rot: -84 }), '<g transform="translate(742 640) rotate(-8)"><path d="M-22 -3H22M-22 3H22" stroke="#8a6a3a" stroke-width="2"/>').concat([0, 1, 2, 3, 4, 5].map((i) => '<path d="M'.concat(-19 + i * 7.6, ' -3v6" stroke="#8a6a3a" stroke-width="1.6"/>')).join(""), "</g>").concat(stGlitter([[652, 636], [640, 630], [628, 640], [616, 632]]), "\n   ").concat(stSnow(406, 662, 18, 5)).concat(STO.lamp(426, 664), '<g transform="translate(404 660) rotate(-70) scale(.26) translate(0 136)">').concat(STI5.muts, "</g>").concat(stGlitter([[394, 664], [416, 668]]), "\n   ").concat(STO.lamp(426, 1004)).concat(stFig(STL.agent, 396, 996, { s: 0.2 })).concat(stFig(STL.valerie, 420, 996, { s: 0.2, flip: true, item: STI5.trompet + STI5.muts }), "\n   ").concat(stFig(STL.sabrina, 532, 1256, { s: 0.2, flip: true, item: STI5.tas })).concat(stFig(stLk({ top: "#f2c21a", hc: THC[3], hair: "short", legs: "#26303d" }), 556, 1258, { s: 0.14, item: '<path d="M-29 -53l-34 -26" stroke="#d8a888" stroke-width="7" stroke-linecap="round"/>' }), "\n   ").concat(STO.sign(64, 1556, "GOUDSMID", "#7a5a10"), '<rect x="66" y="1590" width="44" height="14" fill="#8a6a3a" stroke="#3a2a1a"/>').concat(stVuurkorf(86, 1590), '<ellipse cx="86" cy="1569" rx="6" ry="3" fill="#ff7a00" stroke="#7a2a10"/><path d="M84 1569l2 -10 2 10z" fill="#f2c21a" stroke="#7a5a10" stroke-width=".6"/>').concat(stFig(STL.sabrina, 118, 1614, { s: 0.2, flip: true, item: STI5.tang })).concat(stFig(STL.agent, 142, 1614, { s: 0.2, flip: true })).concat(stSnow(70, 1620, 16, 4)),
+    story: "Goudsmid Sabrina Zilverberg zat diep in de schulden. Ze wist dat de piek op de kerstboom van de markt van echt goud was. Laat op de avond, toen de kerstmarkt dicht was, stond boomversierder Siemen Veltkamp op zijn ladder om de piek te poetsen. Sabrina eiste de piek. Siemen weigerde. Ze gaf de ladder een harde duw en Siemen viel naar beneden. Ze pakte de piek, stopte hem in een lange zwarte tas en rende naar het westen. Bij een lantaarnpaal verloor ze haar turkooizen muts. Even later hield een agent Valerie Ruigrok van de kerstfanfare aan: ook een turkooizen jas en iets van goud. Maar dat was haar trompet, en haar muts had ze gewoon op. Sabrina liep langs de apotheek naar haar werkplaats aan de kade. Daar wilde ze de piek omsmelten tot goudklompjes. De politie was net op tijd."
+  }
+);
+Object.assign(TLOOK, { "Siemen Veltkamp": STL.siemen, "Sabrina Zilverberg": STL.sabrina, "Valerie Ruigrok": STL.valerie, "slachtoffer De gestolen kerstpiek": STL.siemen });
+if (!PP.marktboom) PP.marktboom = (top) => '<rect x="-9" y="-24" width="18" height="24" fill="#6b4a2e"/><rect x="-22" y="-14" width="44" height="16" fill="#c8302a"/>'.concat([[-70, -20, -90], [-58, -74, -136], [-44, -122, -180]].map(([w, b, t]) => '<path d="M'.concat(w, " ").concat(b, "L0 ").concat(t, "L").concat(-w, " ").concat(b, 'z" fill="#2f7a3a"/>')).join("")).concat([[-44, -30, "#f2c21a"], [-14, -44, "#e8202a"], [22, -36, "#3a8ac8"], [50, -28, "#f2c21a"], [-30, -86, "#3a8ac8"], [8, -96, "#f2c21a"], [36, -84, "#e8202a"], [-16, -132, "#e8202a"], [16, -138, "#3a8ac8"], [0, -160, "#f2c21a"]].map(([a, b, c]) => '<circle cx="'.concat(a, '" cy="').concat(b, '" r="6" fill="').concat(c, '"/>')).join("")).concat(top ? '<circle cx="0" cy="-186" r="8" fill="#f2c21a"/><path d="M-6 -190L0 -222L6 -190z" fill="#f2c21a"/>' : '<path d="M0 -178v-14" stroke="#6b4a2e" stroke-width="4"/>');
+if (!PP.piek) PP.piek = () => '<rect x="-10" y="-14" width="20" height="14" rx="3" fill="#c8961a"/><circle cx="0" cy="-34" r="20" fill="#f2c21a"/><circle cx="-7" cy="-41" r="6" fill="#fff6c8" opacity=".8"/><path d="M-12 -50L0 -130L12 -50z" fill="#f2c21a"/><path d="M-2 -60L0 -118" stroke="#fff6c8" stroke-width="3" opacity=".7"/>';
+if (!PP.smeltkroes) PP.smeltkroes = () => '<path d="M-30 0l8 -24M30 0l-8 -24" stroke="'.concat(PK.K, '" stroke-width="5"/><path d="M-40 -70h80l-12 46h-56z" fill="').concat(PK.D, '"/><path d="M-36 -70q8 -26 18 -10q8 -28 18 -6q10 -26 18 -4q8 -16 14 6z" fill="#ff7a00" opacity=".9"/><path d="M-22 -96h44l-6 30h-32z" fill="').concat(PK.M, '"/><ellipse cx="0" cy="-96" rx="22" ry="6" fill="#ffb020"/><circle cx="0" cy="-104" r="7" fill="#f2c21a"/><path d="M-4 -108L0 -136L4 -108z" fill="#f2c21a"/>');
 const STADKEY = "md-stad";
 let std = store.get(STADKEY) || { cur: null, cases: {} };
 if (!std.cases) std = { cur: null, cases: {} };
@@ -19812,6 +20540,164 @@ Object.assign(SCR.stad, {
 Object.assign(SCREND.stad, {
   oliebol: [["t", "Zo is het gebeurd", "gebeurd", "De laatste oliebol"], ["s", "De oliebollentest", ["day", ["oliebollen", 150, 176, 1.2]], "Al drie jaar won Siebrand de oliebollentest van de krant. Pleun Smakman werd steeds tweede. Ze wilde zijn geheime recept."], ["s", "Bij de kraam", ["day", ["kraam", 258, 176, 0.6]], "Ze trok het laatje open, maar Siebrand betrapte haar. Ze greep een sneeuwschop en sloeg toe.", { hit: "metaal", act: "strike", x: 150, snow: true, why: [["v", "Hé! Dat laatje is van mij!"], ["a", "Drie jaar op rij win jij. Dat is niet eerlijk."], ["v", "Dat recept is van mijn opa. Geef terug!"], ["a", "Dit jaar win ik. Met jouw recept."]] }], ["s", "Bij de garage", ["day", ["sneeuwschop", 150, 178, 1]], "De sneeuwschop gooide ze in een sneeuwhoop. Daarbij verloor ze een van haar felgroene wanten.", { snow: true }], ["s", "Naast de markt", ["dusk", ["vuurkorf", 150, 176, 1]], "Ze scheurde de bladzijde met het recept eruit en gooide de rest van het schriftje in een vuurkorf. Daarna ging ze gewoon oliebollen bakken.", { snow: true }], ["x", "Pleun Smakman", "een sneeuwschop", "de kade"]]
 });
+Object.assign(SCR.speur, {
+  kerstboom: [
+    ["t", "Groen van nijd", "nijd", "Een zaak voor Inspecteur Snoek"],
+    ["s", "Bramelo · december", SIMG.kerstboom.cover, "Op de drukste zaterdag van het jaar staat de parkeerplaats van kwekerij De Groene Punt vol. Een koor zingt kerstliedjes."],
+    ["s", "Een kaartje aan de boom", SIMG.kerstboom.ch[0], "Oprichter Andries Boerema hangt een kaartje aan de boom van Inspecteur Snoek. ‘Niet hier lezen.’"],
+    ["p", "De netloods", SIMG.kerstboom.ch[7], "De kweker", "Om 14:10 ligt Andries naast de netmachine. Iemand sloeg hem met een kapbijl."],
+    ["e", "Wat zit er in de kluit?", "Begin met hoofdstuk 1"]
+  ],
+  papiermolen: [
+    ["t", "Tegen het licht", "licht", "Een zaak voor Inspecteur Snoek"],
+    ["s", "Aaldersveen · Molendag", SIMG.papiermolen.cover, "Aan de Vlinderbeek draait het rad van papiermolen De Witte Vlinder. Vandaag wordt er papier geschept voor iedereen."],
+    ["s", "Een vel papier", SIMG.papiermolen.ch[0], "Meester-schepper Clazien Bonsma geeft Inspecteur Snoek een vel. ‘Thuis tegen het licht houden.’"],
+    ["p", "De molenkolk", SIMG.papiermolen.ch[8], "De meester-schepper", "Om 14:45 ligt Clazien in het water onder het rad. Het rad staat stil."],
+    ["e", "Welk jaartal liegt er?", "Begin met hoofdstuk 1"]
+  ]
+});
+Object.assign(SCREND.speur, {
+  kerstboom: [
+    ["t", "Zo is het gebeurd", "gebeurd", "Groen van nijd"],
+    ["s", "Het Achterveld · november", SIMG.kerstboom.ch[3], "Adrie Bakels verkocht de echte kluitbomen contant aan een tuincentrum over de grens, voor € 52 per boom."],
+    ["s", "De schuur", SIMG.kerstboom.ch[2], "In de schuur maakte hij nepkluiten: een stuk gezaagde stam in een zak jute vol potgrond."],
+    ["s", "13:55 · de netloods", ["wall", ["netmachine", 238, 184, 0.55]], "Adrie zette zijn trekker stil en liep naar de netloods. Iedereen stond bij het koor.", { hit: "metaal", act: "strike", x: 130, why: [["v", "Er zitten geen wortels in, Adrie. Alleen potgrond."], ["a", "Het is maar een boom, Andries."], ["v", "Ik kweek hier al vijftig jaar. Ik ga naar Snoek."], ["a", "Dat laat ik niet gebeuren."]] }],
+    ["s", "Op het plastic", SIMG.kerstboom.ch[6], "Andries leefde nog even. Met zijn vinger schreef hij een naam in het beslagen plastic: ADRIE."],
+    ["x", "Adrie Bakels", "de kapbijl", "de netloods"]
+  ],
+  papiermolen: [
+    ["t", "Zo is het gebeurd", "gebeurd", "Tegen het licht"],
+    ["s", "’s Avonds · de schepkamer", SIMG.papiermolen.ch[4], "Aris Commandeur haalde het schepraam van 1789 uit de vitrine en schepte in het geheim 150 vellen."],
+    ["s", "De valse akte", SIMG.papiermolen.ch[2], "Hij schreef een akte uit 1752 en verkocht hem via Cyril aan de stichting. Zijn deel: € 13.200."],
+    ["s", "14:25 · het waterrad", ["water", ["papiermolen", 225, 186, 0.6]], "Aris riep Clazien naar het waterrad. Daar duwde hij haar in de kolk.", { hit: "duw", act: "drown", x: 150, y: 142, s: 0.42, why: [["v", "Een vlinder uit 1789 op een akte uit 1752, Aris?"], ["a", "Niemand kijkt zo goed als jij, Clazien."], ["v", "Snoek wel. Ik heb hem een vel gegeven."], ["a", "Dan is het nu te laat."]] }],
+    ["s", "Een berichtje", SIMG.papiermolen.ch[7], "Om 14:24 begon Clazien nog een berichtje aan Snoek, met natte vingers: JRY OD STOD."],
+    ["x", "Aris Commandeur", "een duw in de molenkolk", "het waterrad"]
+  ]
+});
+Object.assign(SCR.koud, {
+  kerstmarkt: [
+    ["t", "Glühwein op het ijs", "ijs", "Dossier 009 · Vreeswijkerveld, 1996"],
+    ["s", "22 december 1996 · 06:41", CIMG.kerstmarkt.cover, "Op het Marktplein ligt verse sneeuw. IJsmeester Fenko Duursma komt de ijsbaan openmaken.", { snow: true }],
+    ["p", "Het slachtoffer", CIMG.kerstmarkt.photos[0], "Eilert Dinkla, 58", "De man van de glühweinkraam ligt achter zijn kraam, onder de sneeuw. Uitgegleden, zei de politie."],
+    ["l", "Zes verhoren", [["Engelien", "echtgenote"], ["Duco", "oliebollenkraam"], ["Fenko", "ijsmeester"], ["Dorith", "medewerker"], ["Egon", "penningmeester"], ["Elfriede", "zus"]], "Zes mensen. Niemand was na half elf bij de kraam, zeggen ze."],
+    ["e", "Waarom lag er geen sneeuw onder hem?", "Open het dossier"]
+  ],
+  veenderij: [
+    ["t", "Wat het veen bewaarde", "bewaarde", "Dossier 010 · Duunderveen, 1983"],
+    ["s", "4 september 2025", CIMG.veenderij.cover, "Een graafmachine werkt in het oude veen van De Eerste Wijk. In vak 14 stuit hij op iets."],
+    ["p", "Het slachtoffer", CIMG.veenderij.photos[0], "Dowe Ettema, 39", "In 1983 verdwenen. Naar Canada, dacht iedereen. Het veen heeft hem 42 jaar bewaard."],
+    ["l", "Zes verhoren", [["Diny", "echtgenote"], ["Egge", "veenbaas"], ["Fietje", "serveerster"], ["Eltjo", "turfsteker"], ["Flora", "zus"], ["Efraim", "schipper"]], "Zes verklaringen uit 1983. Niemand zag Dowe na 20:40."],
+    ["e", "Waar lag De Veenmol die avond stil?", "Open het dossier"]
+  ]
+});
+Object.assign(SCREND.koud, {
+  kerstmarkt: [
+    ["t", "Zo is het gebeurd", "gebeurd", "Dossier 009 · Glühwein op het ijs"],
+    ["s", "ƒ 18.000", ["desk", ["letter", 150, 175, 1.5]], "Egon Fokkema had als penningmeester geld van de stichting opgenomen. Eilert ontdekte het."],
+    ["s", "21:20", ["ice", ["skates", 150, 176, 1.2]], "Egon huurde schaatsen en reed zijn rondjes. Na sluiting zou hij Eilert spreken bij de kraam."],
+    ["s", "Tussen 22:44 en 23:05", ["night", ["kraam", 110, 182, 0.9], ["vuurkorf", 230, 190, 0.6]], "Achter de kraam pakte Egon de pook van de vuurkorf en sloeg toe.", { hit: "metaal", act: "strike", x: 160, why: [["v", "Maandag hoort het hele bestuur het, Egon."], ["a", "Ik betaal het terug, echt waar."], ["v", "Achttienduizend gulden? Nee. Dit gaat naar de politie."], ["a", "Dat laat ik niet gebeuren, Eilert."]] }],
+    ["s", "22:58", ["wall", ["shed", 150, 182, 1.1], ["ticket", 236, 186, 0.8]], "Hij gooide zijn schaatsen op de toonbank. De prikklok stempelde de tijd. Om 23:05 begon het te sneeuwen.", { snow: true }],
+    ["x", "Egon Fokkema", "de pookstaaf", "achter de glühweinkraam"]
+  ],
+  veenderij: [
+    ["t", "Zo is het gebeurd", "gebeurd", "Dossier 010 · Wat het veen bewaarde"],
+    ["s", "41 ton", ["water", ["boat", 150, 150, 0.9]], "Efraim Doorman laadde 41 ton turf, maar betaalde voor 30. Dowe had het zelf geteld."],
+    ["s", "21:29", ["dusk", ["boat", 110, 165, 0.8], ["turf", 230, 182, 0.6]], "Na de sluis legde Doorman De Veenmol aan bij de loswal. Zonder licht."],
+    ["s", "Bij vak 14", ["mud", ["turf", 230, 160, 0.6]], "Dowe kwam terug van zijn ronde. Doorman pakte de spade die bij de put stond.", { hit: "metaal", act: "strike", x: 160, why: [["v", "Maandag ga ik naar Dolstra, Efraim."], ["a", "Het gaat om een paar ton turf, man."], ["v", "Elf ton per vracht. Al maanden. En naar de politie."], ["a", "Dan ga jij nergens meer heen."]] }],
+    ["s", "22:47", ["night", ["boat", 150, 160, 0.8], ["moon", 250, 40, 0.5]], "Hij legde Dowe in de put en nam de fiets mee aan boord. In Fennenbrug zette hij hem bij het station."],
+    ["x", "Efraim Doorman", "de turfspade", "bij vak 14, aan de loswal"]
+  ]
+});
+Object.assign(SCR.bericht, {
+  kringloop: [
+    ["t", "Geen tweede kans", "kans", "Een telefoon vol geheimen"],
+    ["s", "Tweede Kans · zaterdag 22:40", ["night", ["house", 150, 178, 1], ["lantern", 58, 150, 1]], "Zoon Heino vindt eigenaar Geeske Heeringa in het magazijn van de kringloopwinkel.", { rain: true }],
+    ["p", "In het magazijn", ["wall", ["shelf", 95, 184, 1], ["phone", 205, 186, 0.8]], "Haar telefoon", "Over haar heen ligt een omgevallen stelling. Haar telefoon ligt ernaast, op slot."],
+    ["e", "Wie kwam er na sluitingstijd door de achterdeur?", "Pak de telefoon"]
+  ]
+});
+Object.assign(SCREND.bericht, {
+  kringloop: [
+    ["t", "Zo is het gebeurd", "gebeurd", "Geen tweede kans voor Geeske"],
+    ["s", "ZijlVintage", ["wall", ["table", 150, 176, 1.3], ["laptop", 150, 128, 1]], "Gysbert Hettema hield dure giften achter en verkocht ze online. Samen € 7.550."],
+    ["s", "19:40 · de achterdeur", ["night", ["door", 150, 180, 1]], "Hij zei dat hij op de pubquiz zat. Maar met zijn eigen sleutel ging hij het magazijn in.", { rain: true }],
+    ["s", "19:50 · het magazijn", ["dark", ["shelf", 255, 184, 0.9]], "Geeske wilde naar het bestuur. Gysbert greep een oude strijkbout en sloeg toe.", { hit: "metaal", act: "strike", x: 130, why: [["v", "De suikerpot van mevrouw Idema, Gysbert."], ["a", "Er zat geen suikerpot in die doos."], ["v", "Hij staat op Rommelroute. Voor onze deur."], ["a", "Dat vertel je maandag aan niemand."]] }],
+    ["s", "19:58", ["night", ["door", 150, 180, 1]], "Hij trok de stelling om en nam de strijkbout mee. Om tien over acht zat hij nat op de quiz.", { rain: true }],
+    ["x", "Gysbert Hettema", "een strijkbout", "het magazijn"]
+  ]
+});
+Object.assign(SCR.databank, {
+  piano: [
+    ["t", "Vals gestemd", "gestemd", "Politiedatabase · zaak 015 · Lemmerwoude"],
+    ["s", "Vrijdag · 08:40", ["dark", ["vleugel", 150, 178, 1.1]], "In de showroom van Klavier & Snaar staan de vleugels in het halfdonker. Tussen twee vleugels ligt eigenaar Koenraad Lamoree."],
+    ["s", "De werkplaats", ["wall", ["toolrack", 150, 160, 1], ["phone", 235, 178, 1]], "In het rek ontbreekt een stemhamer. Op het bureau ontbreekt de stemagenda."],
+    ["l", "In het systeem", [["Lorenz", "stemmer"], ["Jules", "klant"], ["Karolien", "dochter"], ["Laila", "leerling"]], "Namen, kentekens, telefoons, twee camera’s en een dorpshuis met een vleugel."],
+    ["e", "Je hebt toegang. Begin met zoeken.", "Naar de melding"]
+  ],
+  zuivel: [
+    ["t", "Moord in de pekel", "pekel", "Politiedatabase · zaak 016 · Kollumerhoek"],
+    ["s", "Dinsdag · 05:55", ["dark", ["pekelbad", 150, 182, 1.1]], "In zuivelfabriek De Koeienbel drijft iets blauws tussen de kazen in pekelbad 2. Het is de bodywarmer van ploegleider Kiliaan Lutgens."],
+    ["s", "Het pakhuis", ["wall", ["kaasrek", 150, 186, 1]], "Al maanden verdwijnen er kazen uit rek 9. Vannacht wilde Kiliaan zelf opletten."],
+    ["l", "In het systeem", [["Jitse", "pakhuis"], ["Jarno", "kaasmaker"], ["Kyra", "laborant"]], "Namen, kentekens, telefoons, één dijk met een camera en een kantine waar iedereen pauze hield."],
+    ["e", "Je hebt toegang. Begin met zoeken.", "Naar de melding"]
+  ]
+});
+Object.assign(SCREND.databank, {
+  piano: [
+    ["t", "Zo is het gebeurd", "gebeurd", "Vals gestemd"],
+    ["s", "17:30", ["desk", ["phone", 150, 172, 1.3]], "Koenraad sms’te Lorenz: bij drie klanten is ingebroken, vlak nadat hij er stemde. Morgen gaat hij naar de politie."],
+    ["s", "19:44 · De Klinker", ["night", ["house", 150, 172, 1]], "Lorenz liet zijn telefoon bij de halfgestemde vleugel liggen en glipte door de achterdeur naar buiten."],
+    ["s", "20:05 · de showroom", ["dark", ["vleugel", 205, 178, 0.9]], "Met een stemhamer uit de werkplaats sloeg hij Koenraad neer, tussen de vleugels.", { hit: "metaal", act: "strike", x: 120, why: [["v", "Drie keer ingebroken, Lorenz. Met mijn sleutels."], ["a", "Het is toeval, Koenraad. Echt."], ["v", "Morgen om negen uur ligt alles bij de politie."], ["a", "Nee. Dat gaat niet gebeuren."]] }],
+    ["s", "20:44 · Lemmerbrug", ["night", ["car", 150, 170, 1.1]], "De kentekencamera zag zijn bus terugrijden. En de bovenste drie octaven bleven vals."],
+    ["x", "Lorenz Jongeneel", "de stemhamer", "de pianohandel"]
+  ],
+  zuivel: [
+    ["t", "Zo is het gebeurd", "gebeurd", "Moord in de pekel"],
+    ["s", "01:35 · de expeditie", ["night", ["car", 150, 170, 1.1]], "In de pauze reed Jitse zijn bus achteruit tegen de expeditiedeur en laadde kazen in."],
+    ["s", "01:49 · de pekelhal", ["dark", ["pekelbad", 150, 170, 1.1]], "Kiliaan betrapte hem. Ze vochten. Jitse duwde hem in het pekelbad en hield hem onder.", { hit: "duw", act: "drown", x: 150, y: 142, s: 0.42, why: [["v", "Jitse! Dus jij neemt de kazen mee."], ["a", "Ga terug naar de kantine, Kiliaan."], ["v", "De directeur weet het zo meteen."], ["a", "Niemand weet het."]] }],
+    ["s", "02:09 · Lindwerd", ["night", ["kaasrek", 150, 186, 0.9]], "In zijn opslagbox lagen 46 kazen van De Koeienbel. Om 02:41 waste hij in de kantine de pekel van zijn armen."],
+    ["x", "Jitse Leurink", "een duw in het pekelbad", "de pekelhal"]
+  ]
+});
+Object.assign(SCR.brieven, {
+  uurwerk: [
+    ["t", "De klok sloeg dertien", "dertien", "Brievenreeks · Klokkenmakerij Het Slingerwerk"],
+    ["s", "Mopperdam · zaterdag 08:15", ["wall", ["gclock", 60, 184, 0.9], ["clockfall", 190, 178, 1], ["marker", 120, 190, 1, 1], ["gclock", 268, 184, 0.8]], "In Het Slingerwerk tikken honderd klokken. Eén staande klok ligt op de vloer."],
+    ["s", "Onder de klok", ["wall", ["workbench", 150, 182, 1], ["gclock", 40, 184, 0.8]], "Daar lag klokkenmaker Meinte Ottema. Een ongeluk, zegt de politie."],
+    ["s", "Een week later", ["desk", ["envelope", 150, 172, 1.4]], "Zijn kleindochter Tirza krijgt een brief. Er staat geen afzender op."],
+    ["e", "Wie schreef deze brief?", "Open de envelop"]
+  ],
+  werf: [
+    ["t", "De haven viel droog", "droog", "Brievenreeks · Scheepswerf Nijverheid"],
+    ["s", "Oostermeerzijl · zondag 07:30", ["water", ["steiger", 150, 150, 1], ["walpaal", 60, 141, 0.8], ["marker", 200, 168, 1, 1]], "Bij de werfsteiger drijft werfbaas Otmar Napjus. Verdronken."],
+    ["s", "Op de helling", ["day", ["boat", 150, 172, 1]], "Achter de steiger staat zijn laatste botter, de Morgenrood. Nog zonder mast."],
+    ["s", "Een week later", ["desk", ["envelope", 150, 172, 1.4]], "De notaris stuurt zijn kleinzoon Morten een envelop. Met opa’s handschrift erop."],
+    ["e", "Lees de eerste brief.", "Open de envelop"]
+  ]
+});
+Object.assign(SCREND.brieven, {
+  uurwerk: [
+    ["t", "Zo is het gebeurd", "gebeurd", "De klok sloeg dertien"],
+    ["s", "€ 21.000", ["wall", ["gclock", 110, 184, 1.1], ["money", 220, 176, 1]], "Compagnon Ulco Tammeling verkocht het echte uurwerk van de stadhuisklok. In de klok kwam een kopie."],
+    ["s", "Vrijdag · 19:51", ["night", ["car", 150, 170, 1.1]], "Hij zei dat hij naar huis ging. Maar hij zette zijn auto in de garage naast de winkel."],
+    ["s", "20:10 · het atelier", ["wall", ["gclock", 250, 184, 0.8]], "Meinte zei dat hij alles wist. Ulco greep het loodje van een staande klok en sloeg toe.", { hit: "metaal", act: "strike", x: 130, why: [["v", "Die gravure klopt niet, Ulco. Het uurwerk is nep."], ["a", "Niemand ziet het verschil, Meinte."], ["v", "Ik wel. Vanavond nog bel ik het stadhuis."], ["a", "Dat doe je niet."]] }],
+    ["s", "20:14", ["wall", ["clockfall", 170, 178, 1]], "Hij duwde de klok om, zodat het een ongeluk leek. Maar de klok bleef staan op 20:14."],
+    ["x", "Ulco Tammeling", "het loodje van een staande klok", "het atelier"]
+  ],
+  werf: [
+    ["t", "Zo is het gebeurd", "gebeurd", "De haven viel droog"],
+    ["s", "€ 37.050", ["desk", ["receipt", 150, 165, 1.3]], "Penningmeester Toosje Mellema betaalde drie valse facturen. Het geld ging naar haar eigen rekening."],
+    ["s", "Zaterdag · 18:50 · de werfsteiger", ["water", ["steiger", 150, 150, 1]], "Otmar liet haar de facturen zien. Toosje gaf hem een harde duw.", { hit: "duw", act: "drown", x: 150, y: 142, s: 0.42, why: [["v", "Drie facturen die ik nooit stuurde, Toosje."], ["a", "Een foutje van de bank, Otmar."], ["v", "Alle drie net onder de twintigduizend? Nee."], ["a", "Als jij praat, ben ik alles kwijt."]] }],
+    ["s", "22:10", ["night", ["steiger", 150, 170, 1], ["moon", 250, 38, 0.6]], "Later zei ze dat ze Otmar nog had zien uitvaren. Maar toen lag de haven droog."],
+    ["x", "Toosje Mellema", "een duw in het water", "de werfsteiger"]
+  ]
+});
+Object.assign(SCR.stad, {
+  piek: [["t", "De gestolen kerstpiek", "kerstpiek", "Stadsplattegrond · zaak 012"], ["s", "Kerstmarkt op het plein", ["night", ["marktboom", 150, 192, 0.82, 1], ["moon", 255, 38, 0.5]], "Op de markt staat de grote kerstboom van de stad. Bovenin glanst de piek: echt goud, al honderd jaar oud.", { snow: true }], ["s", "Een kale top", ["night", ["marktboom", 130, 192, 0.82, 0], ["footprints", 230, 190, 1]], "Vanochtend ligt boomversierder Siemen Veltkamp dood onder de boom. Zijn ladder ligt om. De gouden piek is weg.", { snow: true }], ["l", "Wie liep er in het turkoois?", [["Sabrina Zilverberg", "goudsmid"], ["Valerie Ruigrok", "trompettiste van de kerstfanfare"]], "Een marktkoopman zag een vrouw in een turkooizen jas wegrennen met iets van goud. Maar de kerstfanfare loopt ook in het turkoois."], ["e", "Wie stal de piek?", "Naar de plattegrond"]]
+});
+Object.assign(SCREND.stad, {
+  piek: [["t", "Zo is het gebeurd", "gebeurd", "De gestolen kerstpiek"], ["s", "Een gouden plan", ["dark", ["piek", 150, 186, 1.1]], "Goudsmid Sabrina Zilverberg zat diep in de schulden. En de piek op de kerstboom was van echt goud."], ["s", "Onder de kerstboom", ["night", ["marktboom", 130, 194, 0.8, 1], ["ladder", 205, 196, 1.05]], "Laat op de avond stond Siemen op zijn ladder om de piek te poetsen. Sabrina wilde de piek hebben.", { hit: "duw", act: "fall", top: [232, 62], bottom: [250, 192], s: 0.36, snow: true, why: [["a", "Geef mij die piek. Nu."], ["v", "Die is van de stad! Ga weg bij mijn ladder."], ["a", "Ik heb dat goud harder nodig dan de stad."], ["v", "Ik bel de politie."]] }], ["s", "De muts", ["night", ["lantern", 150, 190, 1.2], ["footprints", 90, 192, 1]], "Op de vlucht verloor ze haar turkooizen muts. Een agent hield Valerie van de fanfare aan, maar die had haar muts nog op. Het gouden ding was haar trompet.", { snow: true }], ["s", "Aan de kade", ["dark", ["smeltkroes", 150, 190, 1]], "In haar werkplaats aan de kade wilde Sabrina de piek omsmelten tot goudklompjes. De politie was net op tijd."], ["x", "Sabrina Zilverberg", "een duw tegen de ladder", "de kerstmarkt"]]
+});
 function endOk(game2, id) {
   try {
     if (game2 === "koud") {
@@ -22982,7 +23868,7 @@ function start(data) {
 }
 ((_b = (_a = window.claude) == null ? void 0 : _a.hot) == null ? void 0 : _b.ready) ? window.claude.hot.ready(start) : start((_e = (_d = (_c = window.claude) == null ? void 0 : _c.hot) == null ? void 0 : _d.data) != null ? _e : {});
 </script>
-<script>const APPV = "20261202114942";
+<script>const APPV = "20261208051944";
 if ("serviceWorker" in navigator) {
   addEventListener("load", () => navigator.serviceWorker.register("sw.js").catch(() => {
   }));

@@ -1,18 +1,22 @@
 {
- "reveal": "2026-12-14T19:00:00+01:00",
- "release": "2026-12-15T06:00:00+01:00",
- "planEnc": "Nj8QVFNCTFNTQ1oWQVZvHGkUT1RARFJcGUYeAm8adhNBXVRBH0YeAm8adhNWQkJHBAFAEh4EcB1pD1NGBAFEVVwUAQBvAWoWHhBTVBAaHGxv",
+ "reveal": "2026-12-21T19:00:00+01:00",
+ "release": "2026-12-22T06:00:00+01:00",
+ "planEnc": "Nj8QUldERFJaWRAdXzkeaxBSTEVTT1NfBkYeAm8adhNBWVNVT0gAbR5tD0JCSEdDT0gAbR5tD1pdWFYTQVVvHGkUSV5BXltUH0YeAW9r",
  "lock": {
-  "q": "Ik ben een code van vier cijfers: het aantal minuten in een etmaal, plus het aantal weken in een jaar.",
-  "hint": "Een etmaal heeft 24 uur van elk 60 minuten, en een jaar heeft 52 weken.",
-  "early": "VVVNU1NVV1k="
+  "q": "Ik ben een code van vier cijfers: het aantal dagen in een schrikkeljaar keer vijf, plus het aantal maanden in een jaar.",
+  "hint": "Een schrikkeljaar heeft 366 dagen en een jaar heeft 12 maanden.",
+  "early": "QkxVVg=="
  },
  "prev": {
-  "reveal": "2026-12-07T19:00:00+01:00",
-  "release": "2026-12-08T06:00:00+01:00",
+  "reveal": "2026-12-14T19:00:00+01:00",
+  "release": "2026-12-15T06:00:00+01:00",
   "plan": [
    [
     "databank",
+    2
+   ],
+   [
+    "bericht",
     2
    ],
    [
@@ -20,16 +24,12 @@
     2
    ],
    [
-    "koud",
+    "dossier",
     2
-   ],
-   [
-    "bericht",
-    1
    ],
    [
     "brieven",
-    2
+    1
    ],
    [
     "stad",

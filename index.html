@@ -1151,6 +1151,11 @@ body.kiosk-join .tv-jform .btn.primary{font-size:22px;padding:16px}
  .ep-page{page-break-after:always;break-after:page;padding:0 4mm}.ep-page .ec-doc{font-size:14pt}.ep-page .ec-dh h4{font-size:18pt}.ep-page .ec-doc{box-shadow:none;background:#fff;border:1px solid #999}
  .ep-cover h1,.ep-env h1{font:800 32px Georgia,serif;margin-top:30mm}.ep-env{text-align:center}.ep-env h1{margin-top:80mm;border:4px double #000;padding:10mm}}
 /* [LANTAARNMOORDEN] */
+.lt-plain .lt-letter,.lt-plain .lt-hw{font-family:Georgia,'Times New Roman',serif;font-size:18px}
+.lt-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.lt-alt{margin-top:4px;font-size:14px}.lt-alt summary{cursor:pointer;color:var(--lm);font-style:italic}.lt-alt p{margin:4px 0 0!important}
+@media (prefers-reduced-motion:reduce){.lt-shake{animation:none}}
+
 .lt-book{--lp:#f1e6cc;--li:#2a1f16;--lm:#6b5a45;--lr:#8a1c1c;--lr2:#c9b48c;color:var(--li);font-family:Georgia,'Times New Roman',serif;max-width:720px;margin:0 auto}
 .lt-cover{background:#1d1610;border-radius:6px 6px 0 0;padding:14px 14px 18px;text-align:center;box-shadow:inset 0 0 0 3px #3a2d20,inset 0 0 0 5px #b8975a}
 .lt-cover .lt-svg{border:2px solid #b8975a}
@@ -1200,7 +1205,7 @@ body.kiosk-join .tv-jform .btn.primary{font-size:22px;padding:16px}
 .lt-hint{background:#f3e3c0;border-left:3px solid var(--lr2);padding:6px 10px;margin:8px 0 0!important;font-size:15px}
 .lt-qbar{display:flex;grid-gap:8px;gap:8px;flex-wrap:wrap;margin-top:10px;align-items:center}
 .lt-shake{animation:ltShake .35s}@keyframes ltShake{25%{transform:translateX(-6px)}75%{transform:translateX(6px)}}
-.lt-stars{text-align:center;font-size:32px;color:#b8862a;margin:6px 0 0!important;letter-spacing:4px}.lt-small{text-align:center;font-size:14px;color:var(--lm);font-style:italic}
+.lt-stars{text-align:center;font-size:32px;color:#8a5f12;margin:6px 0 0!important;letter-spacing:4px}.lt-small{text-align:center;font-size:14px;color:var(--lm);font-style:italic}
 .lt-end .lt-qbar{justify-content:center}
 .lt-dos{background:#faf3df;border:1.5px solid var(--li);padding:10px 14px;margin:10px 0 14px}
 .lt-dos h3{margin:0 0 6px;font-size:19px}.lt-dos h4{margin:10px 0 4px;font-size:15px}
@@ -1211,7 +1216,7 @@ body.kiosk-join .tv-jform .btn.primary{font-size:22px;padding:16px}
 .lt-tab{width:100%;border-collapse:collapse;background:#faf3df;font-size:15px;border:1.5px solid var(--li)}
 .lt-tab caption{font-weight:700;font-variant:small-caps;letter-spacing:1px;padding:4px 0 6px;text-align:left}
 .lt-tab th,.lt-tab td{border:1px solid #b8a27a;padding:5px 7px;text-align:left;vertical-align:top}.lt-tab th{background:#e8d9b8}
-.lt-trh td{background:#efe2c2;font-style:italic;font-weight:700}
+.lt-trh th{background:#efe2c2;font-style:italic;font-weight:700}
 .lt-num p{font-family:Georgia,serif;font-size:16px;line-height:2.1}.lt-num span{white-space:nowrap}.lt-num sup{font-size:10px;color:var(--lr);font-weight:700;margin-right:2px}
 .lt-hws{display:grid;grid-gap:10px;gap:10px}
 .lt-hwf{margin:0;background:#faf3df;border:1px solid #c9b48c;padding:8px 12px}.lt-hwf figcaption{font-size:12px;letter-spacing:1px;text-transform:uppercase;color:var(--lr);font-weight:700}
@@ -24607,7 +24612,7 @@ const LTCASES = [
       {
         t: "Het sleutelboek",
         text: "<p>Opzichter <b>Didericus Craeyvanger</b> ontvangt jullie in zijn kantoor. Een lange, magere man in een zwarte jas, met inkt aan zijn vingers. ‘Alles wat u zoekt, staat in het sleutelboek,’ zegt hij, en hij schuift het grote boek over het bureau. ‘Elke sleutel die de deur uitgaat, wordt opgeschreven. Daar sta ik op.’</p>\n<p>De sleutels hangen ’s nachts aan genummerde haken in de lampenkamer. Alleen sleutel 1 niet: die draagt de opzichter zelf, aan zijn horlogeketting. De meeste opstekers halen hun sleutel om vier uur, brengen hem om zes uur terug en halen hem ’s ochtends om zes uur opnieuw om de lantaarns te doven. Kesteloo schrijft alleen de regels over die afwijken. Alle tijden zijn van de fabrieksklok, die precies gelijk loopt.</p>",
-        doc: '<table class="lt-tab"><caption>Sleutelboek lantaarndienst · afwijkende regels</caption><tr><th>Sleutel</th><th>Naam</th><th>Uit</th><th>In</th><th>Paraaf</th></tr><tr class="lt-trh"><td colspan="5">Nacht van vrijdag 11 op zaterdag 12 december</td></tr><tr><td>2</td><td>T. Stokvis</td><td>02:15</td><td>03:20</td><td>T.S.</td></tr><tr><td>4</td><td>P. Molegraaf</td><td>03:30</td><td>07:40</td><td>+++</td></tr><tr><td>7</td><td>E. Brandaris</td><td>05:10</td><td>07:35</td><td>E.B.</td></tr><tr><td>9</td><td>reserve · P. Molegraaf</td><td>06:00</td><td>07:45</td><td>+++</td></tr><tr class="lt-trh"><td colspan="5">Donderdag 17 december</td></tr><tr><td>2</td><td>T. Stokvis</td><td>16:05</td><td>23:50</td><td>T.S.</td></tr><tr><td>4</td><td>P. Molegraaf</td><td>21:40</td><td>22:30</td><td>+++</td></tr><tr><td>7</td><td>E. Brandaris</td><td>19:00</td><td>21:50</td><td>E.B.</td></tr></table>',
+        doc: '<table class="lt-tab"><caption>Sleutelboek lantaarndienst · afwijkende regels</caption><thead><tr><th>Sleutel</th><th>Naam</th><th>Uit</th><th>In</th><th>Paraaf</th></tr></thead><tbody><tr class="lt-trh"><th colspan="5" scope="rowgroup">Nacht van vrijdag 11 op zaterdag 12 december</th></tr><tr><td>2</td><td>T. Stokvis</td><td>02:15</td><td>03:20</td><td>T.S.</td></tr><tr><td>4</td><td>P. Molegraaf</td><td>03:30</td><td>07:40</td><td>+++</td></tr><tr><td>7</td><td>E. Brandaris</td><td>05:10</td><td>07:35</td><td>E.B.</td></tr><tr><td>9</td><td>reserve · P. Molegraaf</td><td>06:00</td><td>07:45</td><td>+++</td></tr></tbody><tbody><tr class="lt-trh"><th colspan="5" scope="rowgroup">Donderdag 17 december</th></tr><tr><td>2</td><td>T. Stokvis</td><td>16:05</td><td>23:50</td><td>T.S.</td></tr><tr><td>4</td><td>P. Molegraaf</td><td>21:40</td><td>22:30</td><td>+++</td></tr><tr><td>7</td><td>E. Brandaris</td><td>19:00</td><td>21:50</td><td>E.B.</td></tr></tbody></table>',
         q: {
           q: "Wie had op allebei de moordmomenten een lantaarnsleutel bij zich: zaterdag 12 december om 03:45 én donderdag 17 december om 22:00?",
           o: ["Tiberius Stokvis", "Elias Brandaris", "Popko Molegraaf", "Niemand"],
@@ -24640,7 +24645,7 @@ const LTCASES = [
           h: ["De portiersklok loopt een kwartier vóór. Haal van elke tijd in het poortboek 15 minuten af.", "Wie was er op 12 december om 03:30 én op 17 december om 21:40 echt binnen? Die tijden komen uit het sleutelboek."],
           x: "Haal van elke tijd in het poortboek een kwartier af. Op 12 december was Nolke binnen van 02:55 tot 03:10, en Brandaris van 03:25 tot 03:40. Om 03:30 ging sleutel 4 mee: alleen Brandaris was er. Op 17 december was Brandaris binnen van 21:35 tot 21:50, en om 21:40 ging de sleutel weer mee. Nolke kwam pas om 22:05. Wolfaert laat Brandaris oppakken."
         },
-        facts: ["Voorman Elias Brandaris was beide keren binnen toen sleutel 4 werd meegenomen. Hij wordt opgepakt.", "Craeyvanger woont op het terrein en komt dus nooit in het poortboek."]
+        facts: ["Voorman Elias Brandaris was beide keren binnen toen sleutel 4 werd meegenomen. Hij wordt opgepakt.", "Craeyvanger woont op het terrein en komt dus nooit in het poortboek.", "Sleutel 4 kwam op 17 december om 22:30 terug, toen Brandaris en Nolke allebei al weg waren."]
       }
     ],
     end: "<p>Brandaris zweert dat hij in de lampenkamer alleen lampolie kwam halen. ‘Ik heb geen sleutel aangeraakt!’ Wolfaert laat hem in de cel zetten.</p><p>Maar ’s avonds bladert hij nog eens door het sleutelboek, met zijn voeten op het bureau. ‘Sleutel 4 kwam op de 17e om half elf terug,’ mompelt hij. ‘Brandaris was toen allang de poort uit, en Nolke vijf minuten eerder ook. Wie heeft hem dan teruggehangen?’</p>"
@@ -24712,7 +24717,7 @@ const LTCASES = [
           h: ["Wat stond er in de krant, en wat niet?", "Waar zag jij spijkers, en wie wist dat?"],
           x: "Hoed, stok en zwarte jas stonden allemaal in de krant. Maar de spijkerlaarzen kent alleen de politie, van het spoor in de sneeuw op het stationsplein. Dat hebben jullie geheimgehouden. Wie dit beeld heeft laten maken, weet meer dan de krant."
         },
-        facts: ["Het wassen beeld in het Panopticum heeft spijkerlaarzen. Dat stond nooit in de krant."]
+        facts: ["Dinsdag 22 december om 16:00 stond je met Wolfaert in het Panopticum. Het wassen beeld heeft spijkerlaarzen; dat stond nooit in de krant."]
       },
       {
         t: "Het model",
@@ -24981,7 +24986,6 @@ const LTCASES = [
   }
   // [EINDE LANTAARN-ZAKEN]
 ];
-const LTPLAN = ["Dertig sleutels", "De nachttrein van 23:10", "Het wassenbeeldenkabinet", "Kamer 9 van logement De Zwaan", "De apotheek in de Molensteeg", "Het lijkhuis", "De verdwenen kaart", "De Lantaarnman"];
 const LTB = "Heren. Uw krant liegt. Ik heb geen glas gebroken; ik ben geen dief in de nacht. Ik draai het licht uit, netjes, zoals het hoort, en de nacht doet de rest. Zij had het koud, daarna niet meer. Tel de lantaarns, hoofdinspecteur.";
 function ltHW(items) {
   return '<div class="lt-hws">'.concat(items.map(([lab, txt, lean, cap2]) => '<figure class="lt-hwf"><figcaption>'.concat(lab, '</figcaption><p class="lt-hw lt-hw-').concat(lean, '">').concat(txt, "</p><small>").concat(cap2, "</small></figure>")).join(""), "</div>");
@@ -25004,6 +25008,11 @@ LTIMG.kaart = () => {
   return '<svg viewBox="0 0 360 290" class="lt-svg" role="img" aria-label="Kladkaart van Grauwhaven met de vier moordlantaarns op een lijn en drie lantaarns met nummer 5"><defs>'.concat(ltHatch("lth5", "#9fb6be", 0), '</defs><rect width="360" height="290" fill="#efe4c8"/>\n <path d="M0 250Q120 230 200 262T360 250V290H0z" fill="url(#lth5)" opacity=".7"/><text x="300" y="276" font-family="Georgia,serif" font-size="10" font-style="italic" fill="').concat(LTINK, '">de haven</text>\n <g stroke="#c9b48c" stroke-width="7" fill="none" opacity=".7"><path d="M0 60H360M0 140H360M0 215H360M90 0V290M190 0V290M290 0V290"/></g>\n <text x="350" y="20" text-anchor="end" font-family="Georgia,serif" font-size="11" font-weight="700" letter-spacing="1" fill="').concat(LTINK, '">GRAUWHAVEN</text>\n <path d="M60 40L210 160" stroke="').concat(LTRED, '" stroke-width="1.6" stroke-dasharray="5 4"/>\n ').concat(pts.map((p) => L(...p, "#f6c9b8")).join(""), "\n ").concat(L(310, 95, 5, "Markt")).concat(L(260, 200, 5, "Gasthuis")).concat(L(36, 180, 5, "Lijnbaanskade")).concat(L(310, 240, 2, "", "#e8e0cc"), '<text x="297" y="244" text-anchor="end" font-family="Georgia,serif" font-size="10.5" fill="').concat(LTINK, '">politiebureau</text>\n <text x="12" y="280" font-family="Georgia,serif" font-size="9.5" font-style="italic" fill="').concat(LTINK, '">rood = moordplek · geel = lantaarn 5</text></svg>');
 };
 TFEM && ["johanna", "lijsbeth", "klazina", "louisa", "emerentia", "geertruida", "josina"].forEach((n) => TFEM.add(n));
+const LTALT = {
+  zegels: "De afdruk in de lak: een lantaarn, een sleutel er schuin doorheen van linksonder naar rechtsboven, en daaronder een gewone, leesbare G. Stempel A: sleutel van linksonder naar rechtsboven, G leesbaar. Stempel B: sleutel van rechtsonder naar linksboven, G in spiegelbeeld. Stempel C: sleutel van rechtsonder naar linksboven, G leesbaar. Stempel D: sleutel van linksonder naar rechtsboven, G in spiegelbeeld.",
+  kaart: "Op de kaart liggen de vier moordlantaarns op één schuine lijn van linksboven naar rechtsonder: 17 (Ketelkade), 14 (visafslag), 11 (stationsplein), 8 (De Zwaan), steeds even ver naar rechts en naar beneden. Lantaarn 5 op de Markt ligt rechtsboven, ver van de lijn. Lantaarn 5 op de Lijnbaanskade ligt links, halverwege. Lantaarn 5 bij het Gasthuis ligt rechtsonder: één stap verder in precies dezelfde richting. Nog een stap verder staat lantaarn 2 bij het politiebureau.",
+  plan: "Plattegrond van de visafslag. Links onder de voordeur. In het midden drie plekken op een rij: links het kantoortje, in het midden de veilingklok, rechts de weegschaal. Kantoortje en weegschaal liggen direct naast de veilingklok. Achterin de gasmeter en daarnaast de ijskelder, met een achterdeur naar de kade."
+};
 function ltStars(cs) {
   const n = cs.h.reduce((a, b) => a + b, 0) + cs.w.reduce((a, b) => a + b, 0);
   return n === 0 ? 3 : n <= 2 ? 2 : 1;
@@ -25015,12 +25024,12 @@ function ltOpen(i) {
 }
 function ltStrook(k) {
   const A = "ABCDEFGHIJKLMNOPQRSTUVWXYZ";
-  return '<div class="lt-strook" aria-label="Schuifstrook"><div class="lt-sk"><button type="button" class="btn small" data-lk="-1" aria-label="Eén plaats terug">−</button><span>Schuif <b>'.concat(k, '</b></span><button type="button" class="btn small" data-lk="1" aria-label="Eén plaats verder">+</button></div><div class="lt-row"><i>geheim</i>').concat([...A].map((c) => "<span>".concat(c, "</span>")).join(""), '</div><div class="lt-row lt-pl"><i>gewoon</i>').concat([...A].map((c, j) => "<span>".concat(A[(j - k + 26) % 26], "</span>")).join(""), "</div></div>");
+  return '<div class="lt-strook" aria-label="Schuifstrook"><div class="lt-sk"><button type="button" class="btn small" data-lk="-1" aria-label="Eén plaats terug">−</button><span aria-live="polite">Schuif <b>'.concat(k, '</b><span class="lt-sr">: geheime letter A wordt ').concat(A[(26 - k) % 26], ", B wordt ").concat(A[(27 - k) % 26], '</span></span><button type="button" class="btn small" data-lk="1" aria-label="Eén plaats verder">+</button></div><div class="lt-row" aria-hidden="true"><i>geheim</i>').concat([...A].map((c) => "<span>".concat(c, "</span>")).join(""), '</div><div class="lt-row lt-pl" aria-hidden="true"><i>gewoon</i>').concat([...A].map((c, j) => "<span>".concat(A[(j - k + 26) % 26], "</span>")).join(""), "</div></div>");
 }
 function ltPartHTML(c, i, cs, cur) {
   const p = c.parts[i], solved = cs.p > i;
   let h = '<section class="lt-part" id="ltp'.concat(i, '"><header class="lt-ph"><span>Deel ').concat(i + 1, " van ").concat(c.parts.length, "</span><h3>").concat(p.t, "</h3></header>");
-  if (p.img && LTIMG[p.img]) h += '<figure class="lt-fig">'.concat(LTIMG[p.img](), "</figure>");
+  if (p.img && LTIMG[p.img]) h += '<figure class="lt-fig">'.concat(LTIMG[p.img]()).concat(LTALT[p.img] ? '<details class="lt-alt"><summary>Beschrijving van de tekening</summary><p>'.concat(LTALT[p.img], "</p></details>") : "", "</figure>");
   h += '<div class="lt-text">'.concat(p.text, "</div>");
   if (p.cipher) h += '<div class="lt-letter lt-cipher"><p>Hoofdinspecteur.</p><p>U hebt mijn brief bewaard, dat is netjes. Nu een spelletje. Weet u nog waar zij lag? Tel zoveel letters terug in het alfabet, en lees:</p><p class="lt-code">'.concat(p.cipher, '</p><p class="lt-sig">De Lantaarnman</p></div>');
   if (p.after) h += '<div class="lt-text">'.concat(p.after, "</div>");
@@ -25029,10 +25038,10 @@ function ltPartHTML(c, i, cs, cur) {
   if (p.letters) h += '<div class="lt-letters">'.concat(p.letters.map(([l, t]) => '<div class="lt-letter"><b class="lt-ll">Brief '.concat(l, "</b><p>").concat(t, '</p><p class="lt-sig">De Lantaarnman</p></div>')).join(""), "</div>");
   const q = p.q;
   if (solved) {
-    h += '<div class="lt-q lt-ok"><p class="lt-qq">❧ '.concat(q.q, "</p><p><b>✓ ").concat(q.o[q.a], "</b></p><p>").concat(q.x, "</p></div>");
+    h += '<div class="lt-q lt-ok"><p class="lt-qq"><span aria-hidden="true">❧ </span>'.concat(q.q, "</p><p><b>✓ ").concat(q.o[q.a], "</b></p><p>").concat(q.x, "</p></div>");
   } else if (cur) {
     const sh = cs.h[i];
-    h += '<div class="lt-q"><p class="lt-qq">❧ '.concat(q.q, '</p><div class="lt-opts">').concat(q.o.map((o, j) => '<button type="button" class="lt-opt" data-la="'.concat(j, '">').concat(o, "</button>")).join(""), "</div>").concat(cs.msg ? '<p class="lt-msg" role="status">'.concat(cs.msg, "</p>") : "").concat(sh ? q.h.slice(0, sh).map((t, j) => '<p class="lt-hint"><b>Hint '.concat(j + 1, ".</b> ").concat(t, "</p>")).join("") : "", '<div class="lt-qbar">').concat(sh < q.h.length ? '<button type="button" class="btn small" id="ltHint">Hint '.concat(sh + 1, " van ").concat(q.h.length, "</button>") : "").concat(cs.w[i] >= 3 ? '<button type="button" class="btn small" id="ltShow">Toon het antwoord</button>' : "", "</div></div>");
+    h += '<div class="lt-q"><p class="lt-qq"><span aria-hidden="true">❧ </span>'.concat(q.q, '</p><div class="lt-opts">').concat(q.o.map((o, j) => '<button type="button" class="lt-opt" data-la="'.concat(j, '">').concat(o, "</button>")).join(""), "</div>").concat(cs.msg ? '<p class="lt-msg" role="alert">'.concat(cs.msg, "</p>") : "").concat(sh ? q.h.slice(0, sh).map((t, j) => '<p class="lt-hint"><b>Hint '.concat(j + 1, ".</b> ").concat(t, "</p>")).join("") : "", '<div class="lt-qbar">').concat(sh < q.h.length ? '<button type="button" class="btn small" id="ltHint">Hint '.concat(sh + 1, " van ").concat(q.h.length, "</button>") : "").concat(cs.w[i] >= 3 ? '<button type="button" class="btn small" id="ltShow">Toon het antwoord</button>' : "", "</div></div>");
   }
   return h + "</section>";
 }
@@ -25044,7 +25053,7 @@ function renderLantaarn() {
     P.innerHTML = '<div class="lt-book"><div class="lt-cover">'.concat(LTIMG.cover(), '<h2>De Lantaarnmoorden</h2><p class="lt-sub">Moorddossiers · Grauwhaven 1891</p></div>\n  <div class="lt-paper"><p class="lt-drop">Het is de winter van 1891. Drie jaar na de laatste moord is de Lantaarnman terug in de mistige havenstad Grauwhaven. Samen met hoofdinspecteur Wolfaert en zijn speciale eenheid probeer je de waarheid te vinden voordat er meer slachtoffers vallen.</p>\n  <p>Tien zaken, elk in drie delen. Aan het eind van elk deel staat een vraag. Pas als je die goed hebt, lees je verder. Alles wat je ontdekt, komt in het <b>dossier</b>.</p>\n  <p class="lt-warn">Let op: dit boek bevat macabere details over moorden.</p>\n  <div class="lt-tabs"><button type="button" class="btn small" data-lv="dossier">📁 Dossier</button><button type="button" class="btn small" data-lv="notities">✎ Notities</button><span>').concat(done, " van 10 zaken opgelost</span></div>\n  ").concat(LTS.tab === "dossier" ? ltDossierHTML() : LTS.tab === "notities" ? ltNotesHTML() : "", '\n  <ol class="lt-toc">').concat(LTCASES.map((c, i) => {
       const cs = LTS.c[c.id], op = ltOpen(i);
       return '<li><button type="button" class="lt-tc" data-lc="'.concat(i, '" ').concat(op ? "" : "disabled", '><span class="lt-n">').concat(c.n, '</span><span class="lt-tt"><b>').concat(c.title, "</b><small>").concat(c.date, '</small></span><span class="lt-st">').concat(cs && cs.done ? "★".repeat(ltStars(cs)) + "☆".repeat(3 - ltStars(cs)) : cs && cs.p ? "deel ".concat(cs.p + 1, "/3") : op ? "Begin" : "🔒", "</span></button></li>");
-    }).join(""), "\n  ").concat(LTPLAN.slice(LTCASES.length - 2).map((t, j) => '<li><div class="lt-tc lt-lock"><span class="lt-n">'.concat(LTCASES.length + j + 1, '</span><span class="lt-tt"><b>').concat(t, '</b><small>in voorbereiding</small></span><span class="lt-st">🔒</span></div></li>')).join(""), "</ol></div></div>");
+    }).join(""), "\n</ol></div></div>");
   } else {
     const i = LTS.cur - 1, c = LTCASES[i];
     if (!c) {
@@ -25055,11 +25064,18 @@ function renderLantaarn() {
     const cs = ltCs(c.id);
     let body = '<div class="lt-intro">'.concat(c.intro, "</div>");
     for (let k = 0; k <= Math.min(cs.p, c.parts.length - 1); k++) body += ltPartHTML(c, k, cs, k === cs.p);
-    if (cs.done) body += '<section class="lt-part lt-end"><header class="lt-ph"><span>Einde van zaak '.concat(c.n, '</span><h3>Zaak gesloten</h3></header><div class="lt-text">').concat(c.end, '</div><p class="lt-stars" aria-label="').concat(ltStars(cs), ' van 3 sterren">').concat("★".repeat(ltStars(cs))).concat("☆".repeat(3 - ltStars(cs)), '</p><p class="lt-small">').concat(ltStars(cs) === 3 ? "Zonder hints en zonder fouten. Wolfaert knikt goedkeurend." : "Minder hints en fouten geeft meer sterren.", '</p><div class="lt-qbar">').concat(LTCASES[i + 1] ? '<button type="button" class="btn primary" data-lc="'.concat(i + 1, '">Verder met zaak ').concat(c.n + 1, "</button>") : c.n >= 10 ? '<p class="lt-small">❦ Einde van het boek ❦</p>' : '<p class="lt-small">Zaak '.concat(c.n + 1, " is nog in voorbereiding.</p>"), '<button type="button" class="btn small" id="ltHome">Inhoud</button></div></section>');
-    P.innerHTML = '<div class="lt-book"><div class="lt-bar"><button type="button" class="btn small" id="ltHome">← Inhoud</button><span>Zaak '.concat(c.n, " · ").concat(c.date, '</span><button type="button" class="btn small" data-lv="dossier">📁</button><button type="button" class="btn small" data-lv="notities">✎</button></div>\n  <div class="lt-paper"><p class="lt-kicker">Zaak ').concat(c.n, '</p><h2 class="lt-title">').concat(c.title, "</h2>").concat(LTS.tab === "dossier" ? ltDossierHTML() : LTS.tab === "notities" ? ltNotesHTML() : "").concat(body, "</div></div>");
+    if (cs.done) body += '<section class="lt-part lt-end"><header class="lt-ph"><span>Einde van zaak '.concat(c.n, '</span><h3>Zaak gesloten</h3></header><div class="lt-text">').concat(c.end, '</div><p class="lt-stars"><span aria-hidden="true">').concat("★".repeat(ltStars(cs))).concat("☆".repeat(3 - ltStars(cs)), '</span><span class="lt-sr">').concat(ltStars(cs), ' van 3 sterren</span></p><p class="lt-small">').concat(ltStars(cs) === 3 ? "Zonder hints en zonder fouten. Wolfaert knikt goedkeurend." : "Minder hints en fouten geeft meer sterren.", '</p><div class="lt-qbar">').concat(LTCASES[i + 1] ? '<button type="button" class="btn primary" data-lc="'.concat(i + 1, '">Verder met zaak ').concat(c.n + 1, "</button>") : c.n >= 10 ? '<p class="lt-small">❦ Einde van het boek ❦</p>' : '<p class="lt-small">Zaak '.concat(c.n + 1, " is nog in voorbereiding.</p>"), '<button type="button" class="btn small" id="ltHome">Inhoud</button></div></section>');
+    P.innerHTML = '<div class="lt-book'.concat(LTS.plain ? " lt-plain" : "", '"><div class="lt-bar"><button type="button" class="btn small" id="ltHome">← Inhoud</button><span>Zaak ').concat(c.n, " · ").concat(c.date, '</span><button type="button" class="btn small" id="ltPlain" aria-pressed="').concat(!!LTS.plain, '" title="Gewone letters in plaats van handschrift">Aa</button><button type="button" class="btn small" data-lv="dossier" aria-label="Dossier">📁</button><button type="button" class="btn small" data-lv="notities" aria-label="Notities">✎</button></div>\n  <div class="lt-paper"><p class="lt-kicker">Zaak ').concat(c.n, '</p><h2 class="lt-title">').concat(c.title, "</h2>").concat(LTS.tab === "dossier" ? ltDossierHTML() : LTS.tab === "notities" ? ltNotesHTML() : "").concat(body, "</div></div>");
   }
   ltWire(P);
 }
+function ltFocus(sel) {
+  const e = $("pLantaarn") && $("pLantaarn").querySelector(sel);
+  if (!e) return;
+  if (!/^(BUTTON|TEXTAREA)$/.test(e.tagName)) e.tabIndex = -1;
+  e.focus({ preventScroll: true });
+}
+const LTMOVE = () => !(window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches);
 function ltDossierHTML() {
   const f = [];
   LTCASES.forEach((c) => {
@@ -25069,10 +25085,10 @@ function ltDossierHTML() {
       if (cs.p > i) (p.facts || []).forEach((t) => f.push([c.n, t]));
     });
   });
-  return '<div class="lt-dos"><h3>📁 Dossier Lantaarnman</h3>'.concat(f.length ? "<ul>".concat(f.map(([n, t]) => "<li><span>Zaak ".concat(n, "</span>").concat(t, "</li>")).join(""), "</ul>") : "<p>Nog leeg. Los het eerste deel op.</p>", '<h4>De eenheid en bekenden</h4><ul class="lt-cast">').concat(LTCAST.map(([n, r]) => "<li><b>".concat(n, "</b> · ").concat(r, "</li>")).join(""), '</ul><button type="button" class="btn small" data-lv="">Sluit</button></div>');
+  return '<div class="lt-dos"><h3><span aria-hidden="true">📁 </span>Dossier Lantaarnman</h3>'.concat(f.length ? "<ul>".concat(f.map(([n, t]) => "<li><span>Zaak ".concat(n, "</span>").concat(t, "</li>")).join(""), "</ul>") : "<p>Nog leeg. Los het eerste deel op.</p>", '<h4>De eenheid en bekenden</h4><ul class="lt-cast">').concat(LTCAST.map(([n, r]) => "<li><b>".concat(n, "</b> · ").concat(r, "</li>")).join(""), '</ul><button type="button" class="btn small" data-lv="">Sluit</button></div>');
 }
 function ltNotesHTML() {
-  return '<div class="lt-dos"><h3>✎ Notities</h3><textarea id="ltNotes" rows="6" placeholder="Schrijf hier je vermoedens op…">'.concat((LTS.notes || "").replace(/</g, "&lt;"), '</textarea><button type="button" class="btn small" data-lv="">Sluit</button></div>');
+  return '<div class="lt-dos"><h3><span aria-hidden="true">✎ </span>Notities</h3><textarea id="ltNotes" rows="6" aria-label="Notities" placeholder="Schrijf hier je vermoedens op…">'.concat((LTS.notes || "").replace(/&/g, "&amp;").replace(/</g, "&lt;"), '</textarea><button type="button" class="btn small" data-lv="">Sluit</button></div>');
 }
 function ltWire(P) {
   P.querySelectorAll("[data-lc]").forEach((b) => b.onclick = () => {
@@ -25081,20 +25097,32 @@ function ltWire(P) {
     LTS.k = 0;
     ltSave();
     renderLantaarn();
-    P.scrollIntoView && window.scrollTo(0, 0);
+    window.scrollTo(0, 0);
+    ltFocus(".lt-title");
   });
   P.querySelectorAll("#ltHome").forEach((b) => b.onclick = () => {
+    const n = LTS.cur - 1;
     LTS.cur = null;
     LTS.tab = "";
     ltSave();
     renderLantaarn();
     window.scrollTo(0, 0);
+    ltFocus('[data-lc="'.concat(n, '"]'));
   });
   P.querySelectorAll("[data-lv]").forEach((b) => b.onclick = () => {
-    LTS.tab = LTS.tab === b.dataset.lv ? "" : b.dataset.lv;
+    const v = b.dataset.lv, old = LTS.tab;
+    LTS.tab = old === v ? "" : v;
     ltSave();
     renderLantaarn();
+    ltFocus(LTS.tab === "notities" ? "#ltNotes" : LTS.tab === "dossier" ? ".lt-dos h3" : '[data-lv="'.concat(old || v, '"]'));
   });
+  const pl = $("ltPlain");
+  if (pl) pl.onclick = () => {
+    LTS.plain = !LTS.plain;
+    ltSave();
+    renderLantaarn();
+    ltFocus("#ltPlain");
+  };
   const nt = $("ltNotes");
   if (nt) nt.oninput = () => {
     LTS.notes = nt.value;
@@ -25105,8 +25133,10 @@ function ltWire(P) {
     ltSave();
     const s = P.querySelector(".lt-strook");
     if (s) {
-      s.outerHTML = ltStrook(LTS.k);
-      ltWire(P);
+      const t = document.createElement("div");
+      t.innerHTML = ltStrook(LTS.k);
+      s.querySelector(".lt-sk [aria-live]").innerHTML = t.querySelector(".lt-sk [aria-live]").innerHTML;
+      s.querySelector(".lt-pl").innerHTML = t.querySelector(".lt-pl").innerHTML;
     }
   });
   if (!LTS.cur) return;
@@ -25119,9 +25149,11 @@ function ltWire(P) {
     ltSave();
     renderLantaarn();
     if (typeof mdSnd === "function") mdSnd("ding");
+    const sel = cs.done ? ".lt-end h3" : "#ltp".concat(cs.p, " h3");
+    ltFocus(sel);
     setTimeout(() => {
-      const e = $("ltp" + (cs.done ? i : cs.p)) || P.querySelector(".lt-end");
-      if (e && e.scrollIntoView) e.scrollIntoView({ behavior: "smooth", block: "start" });
+      const e = P.querySelector(sel);
+      if (e && e.scrollIntoView) e.scrollIntoView({ behavior: LTMOVE() ? "smooth" : "auto", block: "start" });
     }, 60);
   };
   P.querySelectorAll("[data-la]").forEach((b) => b.onclick = () => {
@@ -25129,12 +25161,14 @@ function ltWire(P) {
     else {
       cs.w[i]++;
       cs.msg = ["Nee, dat klopt niet. Lees nog eens goed.", "Ook niet. Kijk naar de tijden en de details.", "Weer mis. Neem een hint, of laat het antwoord zien."][Math.min(cs.w[i] - 1, 2)];
+      const j = b.dataset.la;
       ltSave();
       renderLantaarn();
+      ltFocus('[data-la="'.concat(j, '"]'));
       if (typeof mdSnd === "function") mdSnd("buzz");
       const q = P.querySelector(".lt-q:not(.lt-ok)");
       if (q) {
-        q.classList.add("lt-shake");
+        if (LTMOVE()) q.classList.add("lt-shake");
         q.scrollIntoView && q.scrollIntoView({ block: "center" });
       }
     }
@@ -25144,6 +25178,7 @@ function ltWire(P) {
     cs.h[i]++;
     ltSave();
     renderLantaarn();
+    ltFocus(".lt-hint:last-of-type");
     const q = P.querySelector(".lt-q:not(.lt-ok)");
     if (q && q.scrollIntoView) q.scrollIntoView({ block: "center" });
   };
@@ -25468,7 +25503,7 @@ function start(data) {
 }
 ((_b = (_a = window.claude) == null ? void 0 : _a.hot) == null ? void 0 : _b.ready) ? window.claude.hot.ready(start) : start((_e = (_d = (_c = window.claude) == null ? void 0 : _c.hot) == null ? void 0 : _d.data) != null ? _e : {});
 </script>
-<script>const APPV = "20261215063618";
+<script>const APPV = "20261218091107";
 if ("serviceWorker" in navigator) {
   addEventListener("load", () => navigator.serviceWorker.register("sw.js").catch(() => {
   }));
